@@ -5,9 +5,9 @@
 本仓库保存文档类交付物（交付说明、端到端演示、项目总结、兼容问题清单、1D 勘察与实验日志）。
 四个可运行 app 的源码与判据脚本在 `rcore-os/tgoskits` 的 `apps/starry/` 下，随 PR 提交：
 
-- PR：`__PR_URL__`
+- PR：<https://github.com/rcore-os/tgoskits/pull/3485>
 - 四个 app：`apps/starry/ros2-minimal`、`apps/starry/ros2-crossproc`、`apps/starry/yolo-detect`、`apps/starry/yolo-ros2`
-- 进度总结 Issue：`__ISSUE_URL__`
+- 进度总结 Issue：<https://github.com/rcore-os/tgoskits/issues/3486>
 
 ## 阅读顺序（给评阅人）
 
@@ -29,7 +29,7 @@
 | `适配记录/1D传感器驱动可行性勘察.md` | 1D 三条设备通路逐条判定（相机 V4L2/UVC、串口、网络）与补验路径 |
 | `适配记录/张量契约.md` | ONNX 输入输出张量契约与预处理口径 |
 | `适配记录/GitHub可用材料调研.md` | 上游可复用资产调研 |
-| `适配记录/日志/` | 25 份原始实验日志（含失败轮现场） |
+| `适配记录/日志/` | 31 份原始实验日志（25 份 12-02 + 6 份 12-21 在 `dev e7d8bd0cf` 上的复验，含失败轮现场） |
 | `资产来源.md` | 老项目资产的来源与复用边界（只读引用，未回写） |
 | `zigros-sources/` | 四个静态节点的 ZigROS 源码副本（基于 `zig-robotics/zigros@37a16f2`）与构建命令 |
 
@@ -38,3 +38,19 @@
 - **四条链路在 StarryOS（riscv64 / QEMU）上跑通并脚本化验收**：同进程 ROS2（`ros2-minimal`）、跨进程 ROS2 与 QoS/规模（`ros2-crossproc`）、ncnn 静态单文件 YOLO（`yolo-detect`）、图像话题 → 推理 → 检测结果话题三进程多帧（`yolo-ros2`，3 帧 / 15 检测 / 0 丢帧，与基线逐字节一致）。
 - **兼容问题清单 38 条**，按「应用 → 运行时 → 内核 → 工具链与宿主」四级分层，无一条上升为内核需求（遵循选题说明「不改内核、做上层」的边界）。
 - **未开展的项**（详见总结报告第 7 节）：1D 传感器驱动（QEMU 无 UVC 模型、无第二路串口 → 登记为环境受限，并附获得板卡后的四步补验路径）；1B SLAM（依赖顺序 1A → 1C / 1D → 1B，以 1D 话题为输入，1D 未具备条件）；ACT 模仿学习（选题说明列为扩展参考）。
+
+## 复验记录（2026-12-21，`dev` `e7d8bd0cf`）
+
+提交 PR 前在 rebase 后的最新 `dev` 上把四条链路重跑一遍，全部通过：
+
+| app | 判据 | 整轮耗时 | 退出码 |
+|---|---|---|---:|
+| `ros2-minimal` | `ROS2_MINIMAL_COUNTS time=15 service=14` → `ROS2_MINIMAL_TEST_PASSED` | `done (49.80s)` | 0 |
+| `ros2-crossproc` | 七组用例全过 → `ROS2_CROSSPROC_TEST_PASSED`（`two_proc rx=21` / `three_proc rx=20 svc=19` / `best_effort rx=10` / `incompatible rx=0 + 1 事件` / `deadline rx=5 + 12 事件` / `scale rx=34/15/11` / `auto_index rx=10`） | `done (195.76s)` | 0 |
+| `yolo-detect` | `det_count=5 bus_count=1 best_score=0.8352 repeatable=yes`，`total=7173.13 ms` → `YOLO_TEST_PASSED` | `done (28.86s)` | 0 |
+| `yolo-ros2` | `multi_source_pub=3 detector_rx=3 det_lines=15 drops=0 det_matches_baseline=yes` → `YOLO_ROS2_MULTI_TEST_PASSED` | `done (113.68s)` | 0 |
+
+复验期间发现并处理的一件事：`ros2-crossproc` 的判据窗口由固定 40 s 改为事件驱动（每秒轮询，达标继续，上限不变）。
+宿主繁忙时 DDS 发现延迟会从 ~1 s 变到 10 s 以上，固定窗口下 `three_proc_topic_service` 与 `qos_best_effort`
+出现过一次假失败（`rx=14` / `rx=7`），链路本身正常；失败轮与修复后通过的日志都在 `适配记录/日志/`
+（文件名以 `dev-e7d8bd0cf-` 开头）。

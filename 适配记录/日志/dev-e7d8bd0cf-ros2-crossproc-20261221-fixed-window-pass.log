@@ -1,0 +1,279 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.62s
+     Running `target/debug/tg-xtask starry app qemu -t ros2-crossproc --arch riscv64`
+[2026-12-21T07:47:31Z INFO  axbuild::context] Workspace root: /workspace
+[2026-12-21T07:47:31Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	ros2-crossproc	arch=riscv64
+syncing image registry from http://127.0.0.1:8765/images.toml...
+file already exists and passed checksum verification
+image archive verified at /tgosimages/rootfs-riscv64-alpine.img.tar.xz
+image archive is unchanged; keeping rootfs at /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/ros2-crossproc && bash /workspace/apps/starry/ros2-crossproc/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-12-21T07:47:39Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/ros2-crossproc/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/ros2-crossproc/qemu-riscv64.toml (timeout=900s)
+  rootfs: /workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-crossproc/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_EXCLUSIVE_CPU_POOL=
+AX_HOUSEKEEPING_CPUS=
+AX_LOG=warn
+AX_NOHZ_FULL=
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 0.73s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-crossproc/build-riscv64gc-unknown-none-elf.toml ... done (1.87s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (14.68s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (346.85ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/boot-initramfs-Xf5ovl.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 512M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/ros2-crossproc/runs/rootfs-SmeA9N/rootfs-riscv64-ros2-crossproc.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/boot-initramfs-Xf5ovl.cpio
+[2026-12-21T07:47:54Z INFO  ostool::run::attachment] qemu job 678913be-b96b-47ac-ace7-8514096574c8
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x000000009fe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080b46000 (9.27 MiB)
+  Free   0x00000080b46000 - 0x00000090200000 (246.73 MiB)
+  Initrd 0x00000090200000 - 0x000000906ae000 (4.68 MiB)
+  Rsv    0x000000906ae000 - 0x000000906af000 (4 KiB)
+  Free   0x000000906af000 - 0x000000a0000000 (249.32 MiB)
+CPU-local areas allocated at 0x80b49000 - 0x80b8a000 (1 CPUs)
+Initialize RAM allocator: 0x80b8a000..0x80d95000
+Mapping early memory regions...
+Ram                 : [0x0000000080060000, 0x00000000a0000000) -> [0x0000000080060000, 0x00000000a0000000) (511.63 MiB)
+Ram                 : [0xffffffc080060000, 0xffffffc0a0000000) -> [0x0000000080060000, 0x00000000a0000000) (511.63 MiB)
+PerCpu              : [0xffffffe080b49000, 0xffffffe080b8a000) -> [0x0000000080b49000, 0x0000000080b8a000) (260 KiB)
+KImage              : [0xffffffff80000000, 0xffffffff80946000) -> [0x0000000080200000, 0x0000000080b46000) (9.27 MiB)
+Boot page table at physical address: 0x80b8a000
+MMU Entry point at physical address: 0x80204458
+Enabling MMU and jumping to 0xffffffff80004458, sp=0xffffffe080b8a000
+MMU ok...
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080b46000 (9.27 MiB)
+  Boot   0x00000080b46000 - 0x00000080b49000 (12 KiB)
+  PerCPU 0x00000080b49000 - 0x00000080b8a000 (260 KiB)
+  Boot   0x00000080b8a000 - 0x00000080d95000 (2.04 MiB)
+  Free   0x00000080d95000 - 0x00000090200000 (244.42 MiB)
+  Initrd 0x00000090200000 - 0x000000906ae000 (4.68 MiB)
+  Rsv    0x000000906ae000 - 0x000000906af000 (4 KiB)
+  Free   0x000000906af000 - 0x000000a0000000 (249.32 MiB)
+Jumping to main entry point at 0xffffffff8031dbba with SP 0xffffffe080b8a000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-12-21 07:47:54.102397700 UTC
+
+[37m[  0.993565 0:4294967307 [37max_net::service:1119] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.996207 0:4294967307 [37max_net::service:1121] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  1.012559 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/validate-crossproc.sh
+===== net probe =====
+PROBE resolve localhost #0 AF_INET 127.0.0.1
+PROBE resolve localhost #1 AF_INET6 ::1
+PROBE lo_bind_lo ECHO_OK from=127.0.0.1 port=49154 bytes=4
+PROBE any_bind_lo ECHO_OK from=127.0.0.1 port=49155 bytes=4
+PROBE lo_bind_lo=OK any_bind_lo=OK
+PROBE eth_self NO_REPLY poll=0 errno=22
+PROBE_DONE
+===== discovery config =====
+ROS_AUTOMATIC_DISCOVERY_RANGE=LOCALHOST
+CYCLONEDDS_URI=<CycloneDDS><Domain><General><AllowMulticast>false</AllowMulticast><Interfaces><NetworkInterface name="lo" multicast="false"/></Interfaces></General><Discovery><ParticipantIndex>0</ParticipantIndex><SPDPInterval>5s</SPDPInterval><Peers><Peer address="127.0.0.1"/></Peers></Discovery></Domain></CycloneDDS>
+ROS2_CROSSPROC_CASE two_proc_topic rx=38 duration=40s
+--- listener (head 3) ---
+NODE_CONFIG role=listener reliability=reliable depth=1 keep_all=0 durability=volatile deadline_ms=0 period_ms=1000
+[INFO] [1797839296.579782800] [subscription]: Time: 1797839296
+[INFO] [1797839297.567662400] [subscription]: Time: 1797839297
+--- listener (tail 3) ---
+[INFO] [1797839332.567195800] [subscription]: Time: 1797839332
+[INFO] [1797839333.568448800] [subscription]: Time: 1797839333
+[INFO] [1797839334.382923300] [rclcpp]: signal_handler(signum=15)
+CASE two_proc_topic OK
+ROS2_CROSSPROC_CASE three_proc_topic_service rx=36 svc=35 duration=40s
+--- listener (head 3) ---
+NODE_CONFIG role=listener reliability=reliable depth=1 keep_all=0 durability=volatile deadline_ms=0 period_ms=1000
+[INFO] [1797839346.720782100] [subscription]: Time: 1797839346
+[INFO] [1797839347.709292300] [subscription]: Time: 1797839347
+--- listener (tail 3) ---
+[INFO] [1797839381.689266300] [subscription]: Time: 1797839381
+[INFO] [1797839381.737865600] [subscription]: Service responce: 1.00084
+[INFO] [1797839381.859229300] [rclcpp]: signal_handler(signum=15)
+CASE three_proc_topic_service OK
+ROS2_CROSSPROC_CASE qos_best_effort rx=17 duration=20s
+--- listener (head 3) ---
+NODE_CONFIG role=listener reliability=best_effort depth=10 keep_all=0 durability=volatile deadline_ms=0 period_ms=1000
+[INFO] [1797839394.200283500] [subscription]: Time: 1797839394
+[INFO] [1797839395.144723400] [subscription]: Time: 1797839395
+--- listener (tail 3) ---
+[INFO] [1797839409.149514600] [subscription]: Time: 1797839409
+[INFO] [1797839410.147708000] [subscription]: Time: 1797839410
+[INFO] [1797839410.974669000] [rclcpp]: signal_handler(signum=15)
+CASE qos_best_effort OK
+ROS2_CROSSPROC_CASE qos_incompatible rx=0 incompat_events=1 duration=20s
+--- listener (head 3) ---
+NODE_CONFIG role=listener reliability=reliable depth=1 keep_all=0 durability=volatile deadline_ms=0 period_ms=1000
+[INFO] [1797839422.741177600] [subscription]: INCOMPATIBLE_QOS total_count=1 last_policy=16
+[INFO] [1797839438.603532800] [rclcpp]: signal_handler(signum=15)
+--- listener (tail 3) ---
+NODE_CONFIG role=listener reliability=reliable depth=1 keep_all=0 durability=volatile deadline_ms=0 period_ms=1000
+[INFO] [1797839422.741177600] [subscription]: INCOMPATIBLE_QOS total_count=1 last_policy=16
+[INFO] [1797839438.603532800] [rclcpp]: signal_handler(signum=15)
+CASE qos_incompatible OK
+ROS2_CROSSPROC_CASE qos_deadline rx=10 deadline_events=29 duration=20s
+--- listener (head 3) ---
+NODE_CONFIG role=listener reliability=reliable depth=1 keep_all=0 durability=volatile deadline_ms=300 period_ms=1000
+[INFO] [1797839456.876209300] [subscription]: Time: 1797839456
+[INFO] [1797839457.161932800] [subscription]: DEADLINE_MISSED total_count=1
+--- listener (tail 3) ---
+[INFO] [1797839466.164530500] [subscription]: DEADLINE_MISSED total_count=28
+[INFO] [1797839466.463896700] [subscription]: DEADLINE_MISSED total_count=29
+[INFO] [1797839466.517745100] [rclcpp]: signal_handler(signum=15)
+CASE qos_deadline OK
+ROS2_CROSSPROC_CASE scale_four_proc rx=44/34/33 first=1797839475/1797839485/1797839486 duration=40s
+CASE scale_four_proc OK
+ROS2_CROSSPROC_CASE auto_index rx=19 duration=20s
+CASE auto_index OK
+===== summary =====
+ROS2_CROSSPROC_CASE two_proc_topic rx=38 duration=40s
+CASE two_proc_topic OK
+ROS2_CROSSPROC_CASE three_proc_topic_service rx=36 svc=35 duration=40s
+CASE three_proc_topic_service OK
+ROS2_CROSSPROC_CASE qos_best_effort rx=17 duration=20s
+CASE qos_best_effort OK
+ROS2_CROSSPROC_CASE qos_incompatible rx=0 incompat_events=1 duration=20s
+CASE qos_incompatible OK
+ROS2_CROSSPROC_CASE qos_deadline rx=10 deadline_events=29 duration=20s
+CASE qos_deadline OK
+ROS2_CROSSPROC_CASE scale_four_proc rx=44/34/33 first=1797839475/1797839485/1797839486 duration=40s
+CASE scale_four_proc OK
+ROS2_CROSSPROC_CASE auto_index rx=19 duration=20s
+CASE auto_index OK
+ROS2_CROSSPROC_TEST_PASSED
+root@starry:~# [6n[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ... done (276.18s)
+DOCKER_RC=0
