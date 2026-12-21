@@ -1,0 +1,168 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  binfmt-support icu-devtools libicu-dev libpfm4 libpipeline1 libxml2-dev
+  libz3-4 libz3-dev llvm-18-dev llvm-18-runtime llvm-18-tools python3-pygments
+  python3-yaml
+Suggested packages:
+  icu-doc llvm-18-doc python-pygments-doc ttf-bitstream-vera
+The following NEW packages will be installed:
+  binfmt-support icu-devtools libicu-dev libpfm4 libpipeline1 libxml2-dev
+  libz3-4 libz3-dev llvm-18 llvm-18-dev llvm-18-runtime llvm-18-tools patchelf
+  python3-pygments python3-yaml
+0 upgraded, 15 newly installed, 0 to remove and 34 not upgraded.
+Need to get 91.8 MB of archives.
+After this operation, 540 MB of additional disk space will be used.
+Get:1 http://archive.ubuntu.com/ubuntu noble/main amd64 libpipeline1 amd64 1.5.7-2 [23.6 kB]
+Get:2 http://archive.ubuntu.com/ubuntu noble/universe amd64 binfmt-support amd64 2.2.2-7 [56.2 kB]
+Get:3 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-pygments all 2.17.2+dfsg-1 [819 kB]
+Get:4 http://archive.ubuntu.com/ubuntu noble/main amd64 python3-yaml amd64 6.0.1-2build2 [123 kB]
+Get:5 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 icu-devtools amd64 74.2-1ubuntu3.1 [212 kB]
+Get:6 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libicu-dev amd64 74.2-1ubuntu3.1 [11.9 MB]
+Get:7 http://archive.ubuntu.com/ubuntu noble-updates/main amd64 libxml2-dev amd64 2.9.14+dfsg-1.3ubuntu3.10 [781 kB]
+Get:8 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 llvm-18-runtime amd64 1:18.1.3-1ubuntu1 [538 kB]
+Get:9 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 libpfm4 amd64 4.13.0+git32-g0d4ed0e-1ubuntu0.1 [408 kB]
+Get:10 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 llvm-18 amd64 1:18.1.3-1ubuntu1 [25.3 MB]
+Get:11 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 llvm-18-tools amd64 1:18.1.3-1ubuntu1 [534 kB]
+Get:12 http://archive.ubuntu.com/ubuntu noble/universe amd64 libz3-4 amd64 4.8.12-3.1build1 [5836 kB]
+Get:13 http://archive.ubuntu.com/ubuntu noble/universe amd64 libz3-dev amd64 4.8.12-3.1build1 [72.2 kB]
+Get:14 http://archive.ubuntu.com/ubuntu noble-updates/universe amd64 llvm-18-dev amd64 1:18.1.3-1ubuntu1 [45.1 MB]
+Get:15 http://archive.ubuntu.com/ubuntu noble/universe amd64 patchelf amd64 0.18.0-1.1build1 [106 kB]
+debconf: delaying package configuration, since apt-utils is not installed
+Fetched 91.8 MB in 6s (15.5 MB/s)
+Selecting previously unselected package libpipeline1:amd64.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 25405 files and directories currently installed.)
+Preparing to unpack .../00-libpipeline1_1.5.7-2_amd64.deb ...
+Unpacking libpipeline1:amd64 (1.5.7-2) ...
+Selecting previously unselected package binfmt-support.
+Preparing to unpack .../01-binfmt-support_2.2.2-7_amd64.deb ...
+Unpacking binfmt-support (2.2.2-7) ...
+Selecting previously unselected package python3-pygments.
+Preparing to unpack .../02-python3-pygments_2.17.2+dfsg-1_all.deb ...
+Unpacking python3-pygments (2.17.2+dfsg-1) ...
+Selecting previously unselected package python3-yaml.
+Preparing to unpack .../03-python3-yaml_6.0.1-2build2_amd64.deb ...
+Unpacking python3-yaml (6.0.1-2build2) ...
+Selecting previously unselected package icu-devtools.
+Preparing to unpack .../04-icu-devtools_74.2-1ubuntu3.1_amd64.deb ...
+Unpacking icu-devtools (74.2-1ubuntu3.1) ...
+Selecting previously unselected package libicu-dev:amd64.
+Preparing to unpack .../05-libicu-dev_74.2-1ubuntu3.1_amd64.deb ...
+Unpacking libicu-dev:amd64 (74.2-1ubuntu3.1) ...
+Selecting previously unselected package libxml2-dev:amd64.
+Preparing to unpack .../06-libxml2-dev_2.9.14+dfsg-1.3ubuntu3.10_amd64.deb ...
+Unpacking libxml2-dev:amd64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+Selecting previously unselected package llvm-18-runtime.
+Preparing to unpack .../07-llvm-18-runtime_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking llvm-18-runtime (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libpfm4:amd64.
+Preparing to unpack .../08-libpfm4_4.13.0+git32-g0d4ed0e-1ubuntu0.1_amd64.deb ...
+Unpacking libpfm4:amd64 (4.13.0+git32-g0d4ed0e-1ubuntu0.1) ...
+Selecting previously unselected package llvm-18.
+Preparing to unpack .../09-llvm-18_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking llvm-18 (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package llvm-18-tools.
+Preparing to unpack .../10-llvm-18-tools_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking llvm-18-tools (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package libz3-4:amd64.
+Preparing to unpack .../11-libz3-4_4.8.12-3.1build1_amd64.deb ...
+Unpacking libz3-4:amd64 (4.8.12-3.1build1) ...
+Selecting previously unselected package libz3-dev:amd64.
+Preparing to unpack .../12-libz3-dev_4.8.12-3.1build1_amd64.deb ...
+Unpacking libz3-dev:amd64 (4.8.12-3.1build1) ...
+Selecting previously unselected package llvm-18-dev.
+Preparing to unpack .../13-llvm-18-dev_1%3a18.1.3-1ubuntu1_amd64.deb ...
+Unpacking llvm-18-dev (1:18.1.3-1ubuntu1) ...
+Selecting previously unselected package patchelf.
+Preparing to unpack .../14-patchelf_0.18.0-1.1build1_amd64.deb ...
+Unpacking patchelf (0.18.0-1.1build1) ...
+Setting up libpipeline1:amd64 (1.5.7-2) ...
+Setting up python3-yaml (6.0.1-2build2) ...
+Setting up python3-pygments (2.17.2+dfsg-1) ...
+Setting up libz3-4:amd64 (4.8.12-3.1build1) ...
+Setting up libpfm4:amd64 (4.13.0+git32-g0d4ed0e-1ubuntu0.1) ...
+Setting up binfmt-support (2.2.2-7) ...
+invoke-rc.d: could not determine current runlevel
+invoke-rc.d: policy-rc.d denied execution of start.
+Setting up icu-devtools (74.2-1ubuntu3.1) ...
+Setting up patchelf (0.18.0-1.1build1) ...
+Setting up llvm-18-runtime (1:18.1.3-1ubuntu1) ...
+Setting up libicu-dev:amd64 (74.2-1ubuntu3.1) ...
+Setting up libz3-dev:amd64 (4.8.12-3.1build1) ...
+Setting up llvm-18-tools (1:18.1.3-1ubuntu1) ...
+Setting up libxml2-dev:amd64 (2.9.14+dfsg-1.3ubuntu3.10) ...
+Setting up llvm-18 (1:18.1.3-1ubuntu1) ...
+Setting up llvm-18-dev (1:18.1.3-1ubuntu1) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+--- patched line:
+65:pool/main/z/zlib/zlib1g_1.3.dfsg+really1.3.2-4_riscv64.deb c4c5ff0d6ac7ffbac12fb47135b9ce0924b638c44ff2be0b457879345c4c6b54
+--- build runtime
+/workspace/target/voice-deps/sysroot-debs/linux-libc-dev-riscv64-cross_6.8.0-25.25cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libc6-riscv64-cross_2.39-0ubuntu8cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libc6-dev-riscv64-cross_2.39-0ubuntu8cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libgcc-s1-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libstdc++6-riscv64-cross_14.2.0-4ubuntu2~24.04.1cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libgcc-13-dev-riscv64-cross_13.3.0-6ubuntu2~24.04.1cross1_all.deb: OK
+/workspace/target/voice-deps/sysroot-debs/libstdc++-13-dev-riscv64-cross_13.3.0-6ubuntu2~24.04.1cross1_all.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libonnxruntime1.21_1.21.0+dfsg-1_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libonnxruntime-dev_1.21.0+dfsg-1_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libonnx1t64_1.17.0-3+b1_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libprotobuf32t64_3.21.12-11+deb13u1_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libre2-11_20240702-3+b1_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/libabsl20240722_20240722.0-4_riscv64.deb: OK
+/workspace/target/voice-deps/ort-debian-1.21/zlib1g_1.3.dfsg+really1.3.2-4_riscv64.deb: OK
+/workspace/target/voice-riscv-runtime/build/kaldi-native-fbank-1.22.1.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/kaldi-decoder-0.2.10.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/simple-sentencepiece-0.7.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/cppjieba-sherpa-onnx-2024-04-19.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/kaldifst-1.7.17.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/openfst-sherpa-onnx-2024-06-19.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/eigen-3.4.0.tar.gz: OK
+/workspace/target/voice-riscv-runtime/build/kissfft-febd4caeed32e33ad8b2e0bb5ea77542c40f18ec.zip: OK
+SDK: /workspace/target/voice-riscv-runtime/sdk
+Run: BUNDLE/lib/ld-linux-riscv64-lp64d.so.1 --library-path BUNDLE/lib BUNDLE/bin/voice-commands ...
+--- build bundle
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /workspace/target/voice-commands-riscv64
+[1/2] Building C object CMakeFiles/voice-commands.dir/voice-commands.c.o
+[2/2] Linking C executable voice-commands
+libonnx.so.1: replaced 78 FENCE.TSO instructions
+libonnxruntime.so.1.21: replaced 1076 FENCE.TSO instructions
+libsherpa-onnx-c-api.so: replaced 588 FENCE.TSO instructions
+libstdc++.so.6: replaced 2 FENCE.TSO instructions
+Model ready: /workspace/target/voice-model
+Bundle ready: /workspace/target/voice-bundle
+--- bundle contents
+/workspace/target/voice-bundle:
+total 48
+-rw-r--r-- 1 root root 15985 Nov 30 11:20 README.md
+drwxr-xr-x 2 root root  4096 Nov 30 11:20 bin
+drwxr-xr-x 2 root root  4096 Nov 30 11:20 lib
+drwxr-xr-x 2 root root  4096 Nov 30 11:14 licenses
+-rwxr-xr-x 1 root root  1664 Nov 30 11:20 listen.sh
+drwxr-xr-x 2 root root  4096 Nov 30 11:20 model
+-rwxr-xr-x 1 root root   282 Nov 30 11:20 run.sh
+-rwxr-xr-x 1 root root  1027 Nov 30 11:20 validate.sh
+drwxr-xr-x 2 root root  4096 Nov 30 11:20 validation
+
+/workspace/target/voice-bundle/bin:
+total 20
+-rwxr-xr-x 1 root root 16616 Nov 30 11:20 voice-commands
+
+/workspace/target/voice-bundle/lib:
+total 29916
+-rwxr-xr-x 1 root root   149352 Nov 30 11:20 ld-linux-riscv64-lp64d.so.1
+-rwxr-xr-x 1 root root    18504 Nov 30 11:20 libabsl_base.so.20240722
+-rwxr-xr-x 1 root root    14240 Nov 30 11:20 libabsl_city.so.20240722
+-rwxr-xr-x 1 root root    18512 Nov 30 11:20 libabsl_debugging_internal.so.20240722
+-rwxr-xr-x 1 root root     6048 Nov 30 11:20 libabsl_decode_rust_punycode.so.20240722
+-rwxr-xr-x 1 root root    47248 Nov 30 11:20 libabsl_demangle_internal.so.20240722
+-rwxr-xr-x 1 root root    18408 Nov 30 11:20 libabsl_demangle_rust.so.20240722
+-rwxr-xr-x 1 root root    10216 Nov 30 11:20 libabsl_examine_stack.so.20240722
+-rwxr-xr-x 1 root root    18496 Nov 30 11:20 libabsl_graphcycles_internal.so.20240722
+-rwxr-xr-x 1 root root    10296 Nov 30 11:20 libabsl_hash.so.20240722
+-rwxr-xr-x 1 root root    18496 Nov 30 11:20 libabsl_int128.so.20240722
+-rwxr-xr-x 1 root root    10216 Nov 30 11:20 libabsl_kernel_timeout_internal.so.20240722
+EXIT=0

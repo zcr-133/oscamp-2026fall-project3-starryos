@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, sans-serif">
+<rect width="1000" height="470" fill="#ffffff"/>
+<text x="24" y="34" font-size="19.5" fill="#111">yolo-ros2 端到端链路时序（StarryOS QEMU，3 帧，period 20 s）</text>
+<text x="24" y="58" font-size="12.5" fill="#666">横轴为 guest 单调时钟（ms）。条带自 source 发布起，至 monitor 收到该帧检测结果止；条内为推理耗时</text>
+<line x1="158.6" y1="100" x2="158.6" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="158.6" y="348" font-size="11" fill="#888" text-anchor="middle">50s</text>
+<line x1="230.0" y1="100" x2="230.0" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="230.0" y="348" font-size="11" fill="#888" text-anchor="middle">55s</text>
+<line x1="301.4" y1="100" x2="301.4" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="301.4" y="348" font-size="11" fill="#888" text-anchor="middle">60s</text>
+<line x1="372.9" y1="100" x2="372.9" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="372.9" y="348" font-size="11" fill="#888" text-anchor="middle">65s</text>
+<line x1="444.3" y1="100" x2="444.3" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="444.3" y="348" font-size="11" fill="#888" text-anchor="middle">70s</text>
+<line x1="515.7" y1="100" x2="515.7" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="515.7" y="348" font-size="11" fill="#888" text-anchor="middle">75s</text>
+<line x1="587.1" y1="100" x2="587.1" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="587.1" y="348" font-size="11" fill="#888" text-anchor="middle">80s</text>
+<line x1="658.6" y1="100" x2="658.6" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="658.6" y="348" font-size="11" fill="#888" text-anchor="middle">85s</text>
+<line x1="730.0" y1="100" x2="730.0" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="730.0" y="348" font-size="11" fill="#888" text-anchor="middle">90s</text>
+<line x1="801.4" y1="100" x2="801.4" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="801.4" y="348" font-size="11" fill="#888" text-anchor="middle">95s</text>
+<line x1="872.9" y1="100" x2="872.9" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="872.9" y="348" font-size="11" fill="#888" text-anchor="middle">100s</text>
+<line x1="944.3" y1="100" x2="944.3" y2="330" stroke="#ececec" stroke-width="1"/>
+<text x="944.3" y="348" font-size="11" fill="#888" text-anchor="middle">105s</text>
+<rect x="130" y="106" width="800" height="48" fill="#fafafa"/>
+<text x="114" y="134" font-size="13.5" fill="#333" text-anchor="end">source</text>
+<rect x="130" y="186" width="800" height="48" fill="#fafafa"/>
+<text x="114" y="214" font-size="13.5" fill="#333" text-anchor="end">detector</text>
+<rect x="130" y="266" width="800" height="48" fill="#fafafa"/>
+<text x="114" y="294" font-size="13.5" fill="#333" text-anchor="end">monitor</text>
+<line x1="185.3" y1="115" x2="185.3" y2="145" stroke="#1f6feb" stroke-width="3"/>
+<text x="193.3" y="111" font-size="11.5" fill="#1f6feb">帧 0 · 发布 194.9 ms</text>
+<rect x="185.3" y="198" width="126.3" height="24" fill="#1f6feb" fill-opacity="0.14" stroke="#1f6feb" stroke-width="1.2"/>
+<text x="248.4" y="214.5" font-size="11.5" fill="#333" text-anchor="middle">推理 5.27 s</text>
+<text x="248.4" y="191" font-size="13" fill="#111" text-anchor="middle" font-weight="600">端到端 8.84 s</text>
+<circle cx="311.5" cy="290" r="6.5" fill="#1f6feb"/>
+<text x="298.5" y="277" font-size="11.5" fill="#1f6feb" text-anchor="end">结果 60707.1 ms</text>
+<line x1="185.3" y1="147" x2="185.3" y2="198" stroke="#1f6feb" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<line x1="311.5" y1="222" x2="311.5" y2="282" stroke="#1f6feb" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<line x1="471.1" y1="115" x2="471.1" y2="145" stroke="#0f9d58" stroke-width="3"/>
+<text x="479.1" y="111" font-size="11.5" fill="#0f9d58">帧 1 · 发布 232.1 ms</text>
+<rect x="471.1" y="198" width="118.8" height="24" fill="#0f9d58" fill-opacity="0.14" stroke="#0f9d58" stroke-width="1.2"/>
+<text x="530.5" y="214.5" font-size="11.5" fill="#333" text-anchor="middle">推理 4.96 s</text>
+<text x="530.5" y="191" font-size="13" fill="#111" text-anchor="middle" font-weight="600">端到端 8.32 s</text>
+<circle cx="589.9" cy="290" r="6.5" fill="#0f9d58"/>
+<text x="576.9" y="277" font-size="11.5" fill="#0f9d58" text-anchor="end">结果 80193.2 ms</text>
+<line x1="471.1" y1="147" x2="471.1" y2="198" stroke="#0f9d58" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<line x1="589.9" y1="222" x2="589.9" y2="282" stroke="#0f9d58" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<line x1="756.7" y1="115" x2="756.7" y2="145" stroke="#b45309" stroke-width="3"/>
+<text x="764.7" y="111" font-size="11.5" fill="#b45309">帧 2 · 发布 229.7 ms</text>
+<rect x="756.7" y="198" width="123.0" height="24" fill="#b45309" fill-opacity="0.14" stroke="#b45309" stroke-width="1.2"/>
+<text x="818.3" y="214.5" font-size="11.5" fill="#333" text-anchor="middle">推理 4.84 s</text>
+<text x="818.3" y="191" font-size="13" fill="#111" text-anchor="middle" font-weight="600">端到端 8.61 s</text>
+<circle cx="879.8" cy="290" r="6.5" fill="#b45309"/>
+<text x="866.8" y="277" font-size="11.5" fill="#b45309" text-anchor="end">结果 100484.2 ms</text>
+<line x1="756.7" y1="147" x2="756.7" y2="198" stroke="#b45309" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<line x1="879.8" y1="222" x2="879.8" y2="282" stroke="#b45309" stroke-width="1" stroke-dasharray="3,3" opacity="0.75"/>
+<rect x="140" y="352" width="640" height="84" fill="#f6f8fa" stroke="#d8dee4"/>
+<text x="156" y="378" font-size="13" fill="#111">3 帧全部完成：source_pub=3，detector_rx=3，det_lines=15，drops=0</text>
+<text x="156" y="402" font-size="13" fill="#111">三份 DET 与 yolo-detect 基线 cmp 逐字节一致 —— YOLO_ROS2_MULTI_TEST_PASSED</text>
+<text x="156" y="426" font-size="11.5" fill="#666">qemu run … done (110.28s)，EXIT=0；发布间隔 20 007.4 / 19 995.9 ms，逐帧无递增</text>
+</svg>

@@ -1,0 +1,808 @@
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded rustls-native-certs v0.8.4
+  Downloaded addr2line v0.26.1
+  Downloaded cmake v0.1.58
+  Downloaded colorchoice v1.0.5
+  Downloaded colored v3.1.1
+  Downloaded clap_lex v1.1.1
+  Downloaded rustix v0.38.44
+  Downloaded rustls v0.23.45
+  Downloaded rustix v1.1.5
+  Downloaded ryu v1.0.23
+  Downloaded serialport v4.10.1
+  Downloaded tokio-macros v2.7.2
+  Downloaded toml_parser v1.1.5+spec-1.1.0
+  Downloaded serde v1.0.229
+  Downloaded rustls-platform-verifier v0.7.1
+  Downloaded rustversion v1.0.23
+  Downloaded tower v0.5.3
+  Downloaded tokio-rustls v0.26.6
+  Downloaded scopeguard v1.2.0
+  Downloaded serde_json v1.0.152
+  Downloaded sync_wrapper v1.0.2
+  Downloaded tower-layer v0.3.3
+  Downloaded toml_datetime v0.7.5+spec-1.1.0
+  Downloaded tower-service v0.3.3
+  Downloaded tokio-serial v5.5.0
+  Downloaded tracing-core v0.1.36
+  Downloaded time-core v0.1.9
+  Downloaded stable_deref_trait v1.2.1
+  Downloaded simdutf8 v0.1.5
+  Downloaded slab v0.4.12
+  Downloaded unicase v2.10.0
+  Downloaded serde_spanned v1.1.2
+  Downloaded typed-arena v2.0.2
+  Downloaded subtle v2.6.1
+  Downloaded convert_case v0.10.0
+  Downloaded sha1 v0.11.0
+  Downloaded static_assertions v1.1.0
+  Downloaded try-lock v0.2.5
+  Downloaded serde_repr v0.1.21
+  Downloaded cmov v0.5.4
+  Downloaded same-file v1.0.6
+  Downloaded clap_derive v4.6.7
+  Downloaded cipher v0.5.2
+  Downloaded toml_datetime v1.1.2+spec-1.1.0
+  Downloaded unicode-truncate v2.0.1
+  Downloaded serde_urlencoded v0.7.1
+  Downloaded strum v0.28.0
+  Downloaded strsim v0.11.1
+  Downloaded uncased v0.9.10
+  Downloaded sha1 v0.10.7
+  Downloaded signal-hook-mio v0.2.5
+  Downloaded concurrent-queue v2.5.0
+  Downloaded siphasher v1.0.4
+  Downloaded schemars_derive v1.2.2
+  Downloaded tracing-attributes v0.1.31
+  Downloaded thiserror-impl v1.0.69
+  Downloaded sha2 v0.10.9
+  Downloaded thiserror v1.0.69
+  Downloaded thiserror v2.0.21
+  Downloaded toml_writer v1.1.3+spec-1.1.0
+  Downloaded chacha20 v0.10.2
+  Downloaded tokio-tungstenite v0.28.0
+  Downloaded tempfile v3.27.0
+  Downloaded console v0.16.6
+  Downloaded serde_derive_internals v0.30.0
+  Downloaded tftpd v0.5.3
+  Downloaded uboot-shell v0.2.10
+  Downloaded serde_path_to_error v0.1.20
+  Downloaded thiserror-impl v2.0.21
+  Downloaded strum_macros v0.28.0
+  Downloaded synstructure v0.14.0
+  Downloaded simd-adler32 v0.3.10
+  Downloaded termios v0.3.3
+  Downloaded unescaper v0.1.10
+  Downloaded signal-hook v0.3.18
+  Downloaded tinystr v0.8.4
+  Downloaded toml v0.9.12+spec-1.1.0
+  Downloaded twox-hash v2.1.5
+  Downloaded shlex v2.0.1
+  Downloaded const-oid v0.10.2
+  Downloaded sha2 v0.11.0
+  Downloaded signal-hook-registry v1.4.8
+  Downloaded clap v4.6.7
+  Downloaded unicode-ident v1.0.26
+  Downloaded compact_str v0.9.1
+  Downloaded rustls-pki-types v1.15.1
+  Downloaded terminfo v0.9.0
+  Downloaded ucd-trie v0.1.7
+  Downloaded stacker v0.1.25
+  Downloaded secret-service v5.2.0
+  Downloaded semver v1.0.28
+  Downloaded smallvec v1.16.3
+  Downloaded serde_core v1.0.229
+  Downloaded tinyvec v1.13.3
+  Downloaded tungstenite v0.28.0
+  Downloaded serde_derive v1.0.229
+  Downloaded rustls-webpki v0.103.15
+  Downloaded socket2 v0.6.5
+  Downloaded tar v0.4.46
+  Downloaded toml v1.1.8+spec-1.1.0
+  Downloaded schemars v1.2.2
+  Downloaded unicode-segmentation v1.13.3
+  Downloaded ruzstd v0.8.3
+  Downloaded toml_edit v0.25.17+spec-1.1.0
+  Downloaded typenum v1.20.1
+  Downloaded termina v0.3.3
+  Downloaded tower-http v0.6.11
+  Downloaded clap_builder v4.6.7
+  Downloaded chrono v0.4.45
+  Downloaded tokio-util v0.7.20
+  Downloaded crc-catalog v2.5.0
+  Downloaded crypto-common v0.2.2
+  Downloaded core_detect v1.0.0
+  Downloaded syn v1.0.109
+  Downloaded time v0.3.55
+  Downloaded cpufeatures v0.2.17
+  Downloaded fdt-raw v0.3.0
+  Downloaded syn v2.0.119
+  Downloaded syn v3.0.7
+  Downloaded crypto-common v0.1.7
+  Downloaded defmt v1.1.1
+  Downloaded termwiz v0.23.3
+  Downloaded fastrand v2.5.0
+  Downloaded tracing v0.1.44
+  Downloaded darling v0.21.3
+  Downloaded num-integer v0.1.47
+  Downloaded num_threads v0.1.7
+  Downloaded tokio v1.53.2
+  Downloaded cpp_demangle v0.5.1
+  Downloaded pest_meta v2.9.3
+  Downloaded phf v0.11.3
+  Downloaded pkg-config v0.3.34
+  Downloaded powerfmt v0.2.1
+  Downloaded psm v0.1.24
+  Downloaded quinn v0.11.12
+  Downloaded rand_chacha v0.3.1
+  Downloaded rand_core v0.10.1
+  Downloaded ratatui-crossterm v0.1.2
+  Downloaded document-features v0.2.12
+  Downloaded ratatui-widgets v0.3.2
+  Downloaded regex-automata v0.4.18
+  Downloaded crossterm v0.28.1
+  Downloaded digest v0.11.3
+  Downloaded fixedbitset v0.4.2
+  Downloaded rust_decimal v1.43.0
+  Downloaded unit-prefix v0.5.2
+  Downloaded vm-fdt v0.3.0
+  Downloaded crc32fast v1.5.2
+  Downloaded env_logger v0.11.11
+  Downloaded unicode-width v0.2.2
+  Downloaded wezterm-blob-leases v0.1.1
+  Downloaded unicode-width v0.1.14
+  Downloaded wezterm-bidi v0.2.3
+  Downloaded writeable v0.6.4
+  Downloaded yoke v0.8.3
+  Downloaded zbus_macros v5.19.0
+  Downloaded zerofrom v0.1.8
+  Downloaded zerovec v0.11.8
+  Downloaded futures v0.3.34
+  Downloaded zerovec-derive v0.11.6
+  Downloaded defmt-macros v1.1.1
+  Downloaded enum-map v2.7.3
+  Downloaded zlib-rs v0.6.8
+  Downloaded anstream v1.0.0
+  Downloaded anyhow v1.0.104
+  Downloaded async-channel v2.5.0
+  Downloaded cpubits v0.1.1
+  Downloaded csscolorparser v0.6.2
+  Downloaded darling_macro v0.24.1
+  Downloaded endi v1.1.1
+  Downloaded enum-map-derive v0.17.0
+  Downloaded async-process v2.5.0
+  Downloaded errno v0.3.14
+  Downloaded aws-lc-rs v1.18.1
+  Downloaded bit-vec v0.6.3
+  Downloaded base64 v0.22.1
+  Downloaded borsh-derive v1.8.1
+  Downloaded cfg-if v1.0.5
+  Downloaded getrandom v0.2.17
+  Downloaded h2 v0.4.20
+  Downloaded heck v0.5.0
+  Downloaded http-range-header v0.4.2
+  Downloaded crossterm v0.29.0
+  Downloaded heapless v0.9.3
+  Downloaded hybrid-array v0.4.15
+  Downloaded futures-lite v2.6.1
+  Downloaded ident_case v1.0.1
+  Downloaded icu_normalizer_data v2.3.0
+  Downloaded idna v1.1.0
+  Downloaded ipnet v2.12.2
+  Downloaded jiff v0.2.38
+  Downloaded jobserver v0.1.35
+  Downloaded litrs v1.0.0
+  Downloaded kasuari v0.4.12
+  Downloaded displaydoc v0.2.7
+  Downloaded jkconfig v0.2.5
+  Downloaded lru-slab v0.1.3
+  Downloaded memmem v0.1.1
+  Downloaded memoffset v0.9.1
+  Downloaded mime v0.3.17
+  Downloaded critical-section v1.2.0
+  Downloaded derive_more v2.1.1
+  Downloaded derive_more-impl v2.1.1
+  Downloaded ctutils v0.4.3
+  Downloaded enumset v1.1.14
+  Downloaded event-listener-strategy v0.5.4
+  Downloaded cpufeatures v0.3.1
+  Downloaded futures-channel v0.3.34
+  Downloaded dunce v1.0.5
+  Downloaded enum_dispatch v0.3.13
+  Downloaded figment v0.10.19
+  Downloaded futures-io v0.3.34
+  Downloaded euclid v0.22.14
+  Downloaded event-listener v5.4.2
+  Downloaded nix v0.30.1
+  Downloaded nix v0.31.3
+  Downloaded num-iter v0.1.46
+  Downloaded darling_core v0.21.3
+  Downloaded object v0.38.1
+  Downloaded os_pipe v1.2.3
+  Downloaded ostool-serial v0.2.0
+  Downloaded palette v0.7.7
+  Downloaded phf_macros v0.11.3
+  Downloaded phf_shared v0.11.3
+  Downloaded ratatui-macros v0.7.2
+  Downloaded pin-project-lite v0.2.17
+  Downloaded version_check v0.9.5
+  Downloaded piper v0.2.5
+  Downloaded quote v1.0.47
+  Downloaded ratatui-termina v0.1.0
+  Downloaded untrusted v0.9.0
+  Downloaded finl_unicode v1.5.0
+  Downloaded fnv v1.0.7
+  Downloaded form_urlencoded v1.2.2
+  Downloaded uuid v1.28.0
+  Downloaded data-encoding v2.11.1
+  Downloaded digest v0.10.7
+  Downloaded crc v3.4.0
+  Downloaded defmt-parser v1.0.0
+  Downloaded device_tree v1.1.0
+  Downloaded enumflags2_derive v0.7.12
+  Downloaded env_filter v2.0.0
+  Downloaded equivalent v1.0.2
+  Downloaded fs_extra v1.3.0
+  Downloaded darling_macro v0.21.3
+  Downloaded dyn-clone v1.0.20
+  Downloaded filedescriptor v0.8.3
+  Downloaded crossbeam-channel v0.5.17
+  Downloaded cursive-macros v0.1.0
+  Downloaded either v1.19.0
+  Downloaded fallible-iterator v0.3.0
+  Downloaded fitimage v0.1.7
+  Downloaded foldhash v0.2.0
+  Downloaded fs4 v1.1.0
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded fatfs v0.3.6
+  Downloaded futures-core v0.3.34
+  Downloaded darling_core v0.24.1
+  Downloaded vcpkg v0.2.15
+  Downloaded zcheapstr v1.1.0
+  Downloaded zerofrom-derive v0.1.8
+  Downloaded zbus v5.19.0
+  Downloaded zerocopy v0.8.62
+  Downloaded allocator-api2 v0.2.21
+  Downloaded find-msvc-tools v0.1.14
+  Downloaded approx v0.5.1
+  Downloaded arrayvec v0.7.8
+  Downloaded async-trait v0.1.92
+  Downloaded axum-core v0.5.6
+  Downloaded base64 v0.23.1
+  Downloaded cbc v0.2.1
+  Downloaded camino v1.2.6
+  Downloaded axum v0.8.9
+  Downloaded encoding_rs v0.8.42
+  Downloaded futures-util v0.3.34
+  Downloaded deltae v0.3.2
+  Downloaded cursive v0.21.1
+  Downloaded darling v0.24.1
+  Downloaded deranged v0.5.8
+  Downloaded enumflags2 v0.7.12
+  Downloaded enumset_derive v0.15.0
+  Downloaded futures-executor v0.3.34
+  Downloaded fancy-regex v0.11.0
+  Downloaded fdt-edit v0.2.3
+  Downloaded filetime v0.2.29
+  Downloaded flate2 v1.1.10
+  Downloaded cursive_core v0.4.7
+  Downloaded openssl-probe v0.2.1
+  Downloaded ostool v0.32.0
+  Downloaded palette_math v0.7.7
+  Downloaded async-recursion v1.2.0
+  Downloaded block-buffer v0.12.1
+  Downloaded byteorder v1.5.0
+  Downloaded percent-encoding v2.3.2
+  Downloaded futures-timer v3.0.4
+  Downloaded cargo_metadata v0.23.1
+  Downloaded futures-task v0.3.34
+  Downloaded iana-time-zone v0.1.65
+  Downloaded keyring v4.2.0
+  Downloaded matchit v0.8.4
+  Downloaded rand v0.8.8
+  Downloaded vtparse v0.6.2
+  Downloaded inout v0.2.2
+  Downloaded rustc-hash v2.1.3
+  Downloaded icu_properties v2.3.0
+  Downloaded hyper-util v0.1.21
+  Downloaded network-interface v2.0.5
+  Downloaded jiff-core v0.1.1
+  Downloaded lab v0.11.0
+  Downloaded litemap v0.8.3
+  Downloaded num-complex v0.4.6
+  Downloaded linux-raw-sys v0.12.1
+  Downloaded ordered-stream v0.2.0
+  Downloaded phf_codegen v0.11.3
+  Downloaded anstyle v1.0.14
+  Downloaded bit-set v0.5.3
+  Downloaded bitflags v1.3.2
+  Downloaded by_address v1.2.1
+  Downloaded hex v0.4.3
+  Downloaded ratatui v0.30.2
+  Downloaded http-body-util v0.1.5
+  Downloaded num-derive v0.4.2
+  Downloaded num-traits v0.2.19
+  Downloaded miniz_oxide v0.9.1
+  Downloaded ahash v0.8.12
+  Downloaded rand_chacha v0.9.0
+  Downloaded quinn-udp v0.5.16
+  Downloaded rand v0.10.3
+  Downloaded proc-macro2 v1.0.107
+  Downloaded is_terminal_polyfill v1.70.2
+  Downloaded quinn-proto v0.11.19
+  Downloaded bitflags v2.13.2
+  Downloaded libz-sys v1.1.29
+  Downloaded block-padding v0.4.2
+  Downloaded winnow v0.7.15
+  Downloaded block-buffer v0.10.4
+  Downloaded hash32 v0.3.1
+  Downloaded http-body v1.1.0
+  Downloaded itertools v0.14.0
+  Downloaded http v1.5.0
+  Downloaded indicatif v0.18.6
+  Downloaded mio-serial v5.0.7
+  Downloaded mio v1.2.4
+  Downloaded mac_address v1.2.1
+  Downloaded memmap2 v0.9.11
+  Downloaded rand_core v0.9.5
+  Downloaded ratatui-termwiz v0.1.2
+  Downloaded aho-corasick v1.1.5
+  Downloaded zvariant_utils v4.2.0
+  Downloaded anstyle-parse v1.0.0
+  Downloaded aes v0.9.3
+  Downloaded icu_locale_core v2.3.0
+  Downloaded icu_normalizer v2.3.0
+  Downloaded lock_api v0.4.14
+  Downloaded num v0.4.3
+  Downloaded aws-lc-sys v0.45.0
+  Downloaded hashbrown v0.17.1
+  Downloaded hmac v0.13.0
+  Downloaded httpboot-protocol v0.6.0
+  Downloaded idna_adapter v1.2.2
+  Downloaded libudev v0.3.0
+  Downloaded md5 v0.8.1
+  Downloaded memchr v2.8.3
+  Downloaded nom v7.1.3
+  Downloaded futures-sink v0.3.34
+  Downloaded generic-array v0.14.7
+  Downloaded log v0.4.34
+  Downloaded ordered-float v4.6.0
+  Downloaded num-bigint v0.4.8
+  Downloaded utf8_iter v1.0.4
+  Downloaded futures-macro v0.3.34
+  Downloaded ref-cast v1.0.27
+  Downloaded url v2.5.8
+  Downloaded utf-8 v0.7.6
+  Downloaded rustc-demangle v0.1.28
+  Downloaded rand_core v0.6.4
+  Downloaded lzma-sys v0.1.20
+  Downloaded rustc_version v0.4.1
+  Downloaded palette_derive v0.7.7
+  Downloaded xz2 v0.1.7
+  Downloaded cc v1.7.0
+  Downloaded xi-unicode v0.3.0
+  Downloaded zmij v1.0.23
+  Downloaded zerotrie v0.2.5
+  Downloaded async-io v2.6.0
+  Downloaded linux-raw-sys v0.4.15
+  Downloaded num-rational v0.4.2
+  Downloaded parking_lot_core v0.9.12
+  Downloaded potential_utf v0.1.6
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded rand v0.9.5
+  Downloaded ref-cast-impl v1.0.27
+  Downloaded xattr v1.6.1
+  Downloaded zbus-secret-service-keyring-store v1.0.1
+  Downloaded zbus_names v4.3.4
+  Downloaded adler2 v2.0.1
+  Downloaded regex v1.13.1
+  Downloaded reqwest v0.13.5
+  Downloaded regex-syntax v0.8.11
+  Downloaded async-executor v1.14.0
+  Downloaded async-task v4.7.1
+  Downloaded ring v0.17.14
+  Downloaded cargo-platform v0.3.3
+  Downloaded castaway v0.2.4
+  Downloaded getrandom v0.3.4
+  Downloaded hyper-rustls v0.27.10
+  Downloaded indexmap v2.14.2
+  Downloaded icu_collections v2.3.0
+  Downloaded keyring-core v1.0.0
+  Downloaded libudev-sys v0.1.4
+  Downloaded itoa v1.0.18
+  Downloaded lru v0.18.5
+  Downloaded lzma-rs v0.3.0
+  Downloaded num-conv v0.2.2
+  Downloaded phf_generator v0.11.3
+  Downloaded proc-macro-crate v3.5.0
+  Downloaded zvariant v5.15.0
+  Downloaded minimal-lexical v0.2.1
+  Downloaded portable-atomic v1.15.0
+  Downloaded async-broadcast v0.7.2
+  Downloaded atomic v0.6.1
+  Downloaded polling v3.11.0
+  Downloaded blocking v1.7.0
+  Downloaded httparse v1.10.1
+  Downloaded byte-unit v5.2.6
+  Downloaded bitmaps v3.2.1
+  Downloaded hashbrown v0.16.1
+  Downloaded borsh v1.8.1
+  Downloaded hkdf v0.13.0
+  Downloaded instability v0.3.14
+  Downloaded indoc v2.0.8
+  Downloaded mime_guess v2.0.5
+  Downloaded once_cell v1.21.4
+  Downloaded nix v0.29.0
+  Downloaded nix v0.26.4
+  Downloaded pest_derive v2.9.3
+  Downloaded rand_pcg v0.10.2
+  Downloaded utf8-width v0.1.9
+  Downloaded ratatui-core v0.1.2
+  Downloaded want v0.3.2
+  Downloaded wezterm-color-types v0.3.0
+  Downloaded wezterm-dynamic v0.2.1
+  Downloaded wezterm-dynamic-derive v0.1.1
+  Downloaded wezterm-input-types v0.1.0
+  Downloaded utf8parse v0.2.2
+  Downloaded walkdir v2.5.0
+  Downloaded winnow v1.0.4
+  Downloaded atomic-waker v1.1.2
+  Downloaded async-lock v3.4.2
+  Downloaded async-signal v0.2.14
+  Downloaded httpdate v1.0.3
+  Downloaded line-clipping v0.3.8
+  Downloaded multiversion_no_op v1.0.0
+  Downloaded parking v2.2.1
+  Downloaded parking_lot v0.12.5
+  Downloaded pest_generator v2.9.3
+  Downloaded pest v2.9.3
+  Downloaded hyper v1.12.0
+  Downloaded object v0.39.1
+  Downloaded zvariant_derive v5.15.0
+  Downloaded gimli v0.33.0
+  Downloaded icu_provider v2.3.1
+  Downloaded jiff-static v0.2.38
+  Downloaded autocfg v1.5.1
+  Downloaded jkconfig v0.1.8
+  Downloaded yoke-derive v0.8.4
+  Downloaded cfg_aliases v0.2.2
+  Downloaded getrandom v0.4.3
+  Downloaded bytemuck v1.25.2
+  Downloaded lazy_static v1.5.1
+  Downloaded bytes v1.12.1
+  Downloaded icu_properties_data v2.3.0
+  Downloaded libm v0.2.16
+  Downloaded libc v0.2.190
+  Downloaded zeroize v1.9.1
+  Downloaded anstyle-query v1.1.5
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 11.50s
+     Running `target/debug/tg-xtask starry app qemu -t ros2-minimal --arch riscv64`
+[2026-11-30T12:57:09Z INFO  axbuild::context] Workspace root: /workspace
+[2026-11-30T12:57:09Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	ros2-minimal	arch=riscv64
+syncing image registry from https://raw.githubusercontent.com/rcore-os/tgosimages/refs/heads/main/registry/default.toml...
+image archive verified at /tmp/tgosimages/rootfs-riscv64-alpine.img.tar.xz
+debugfs -w /workspace/target/axbuild/rootfs/.rootfs-extract-k90Z8N/rootfs-riscv64-alpine.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/target/axbuild/rootfs/.rootfs-extract-k90Z8N/rootfs-riscv64-alpine.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+image extracted to /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-skDfG7/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/ros2-minimal && bash /workspace/apps/starry/ros2-minimal/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-skDfG7/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-11-30T12:58:37Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/ros2-minimal/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/ros2-minimal/qemu-riscv64.toml (timeout=900s)
+  rootfs: /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-skDfG7/rootfs-riscv64-ros2-minimal.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-minimal/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_LOG=warn
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+ Downloading crates ...
+  Downloaded aliasable v0.1.3
+  Downloaded axerrno v0.2.2
+  Downloaded accessor v0.3.3
+  Downloaded ax-errno v0.6.3
+  Downloaded acpi v7.0.0-pre2
+  Downloaded proc-macro2-diagnostics v0.10.1
+  Downloaded spin v0.9.9
+  Downloaded num-derive v0.3.3
+  Downloaded clang-sys v1.9.1
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded const_fn v0.4.12
+  Downloaded tp-lexer v0.5.5
+  Downloaded scroll v0.13.0
+  Downloaded strum v0.27.2
+  Downloaded yaxpeax-arch v0.3.2
+  Downloaded crossbeam-queue v0.3.14
+  Downloaded ouroboros_macro v0.18.5
+  Downloaded ptr_meta_derive v0.3.2
+  Downloaded uguid v2.2.1
+  Downloaded ouroboros v0.18.5
+  Downloaded kmod-tools v0.3.0
+  Downloaded darling_macro v0.23.0
+  Downloaded crossbeam v0.8.5
+  Downloaded bitfield-struct v0.13.0
+  Downloaded glob v0.3.4
+  Downloaded fdt-parser v0.4.19
+  Downloaded xmas-elf v0.9.1
+  Downloaded int-enum v1.2.0
+  Downloaded downcast-rs v2.0.2
+  Downloaded mbarrier v0.1.3
+  Downloaded const-str v1.1.0
+  Downloaded strum_macros v0.27.2
+  Downloaded riscv-types v0.1.0
+  Downloaded convert_case v0.8.0
+  Downloaded ringbuf v0.4.8
+  Downloaded yansi v1.0.1
+  Downloaded darling_core v0.13.4
+  Downloaded sbi-spec v0.0.9
+  Downloaded cexpr v0.6.0
+  Downloaded kbpf-basic v0.6.0
+  Downloaded paste v1.0.15
+  Downloaded managed v0.8.0
+  Downloaded darling_macro v0.13.4
+  Downloaded plain v0.2.3
+  Downloaded enumn v0.1.14
+  Downloaded ptr_meta v0.3.2
+  Downloaded uefi-macros v0.19.0
+  Downloaded lru v0.16.4
+  Downloaded darling_core v0.23.0
+  Downloaded num_enum_derive v0.7.6
+  Downloaded bit v0.1.1
+  Downloaded defmt v0.3.100
+  Downloaded heck v0.4.1
+  Downloaded num-align v0.1.0
+  Downloaded riscv_goldfish v0.1.1
+  Downloaded strsim v0.10.0
+  Downloaded function_name v0.3.0
+  Downloaded prettyplease v0.2.37
+  Downloaded scroll_derive v0.13.2
+  Downloaded nb v1.1.0
+  Downloaded kapi v0.3.0
+  Downloaded clear-cache v0.1.3
+  Downloaded function_name-proc-macro v0.3.0
+  Downloaded bit_field v0.10.3
+  Downloaded ucs2 v0.3.3
+  Downloaded darling v0.13.4
+  Downloaded kprobe v0.6.0
+  Downloaded shlex v1.3.0
+  Downloaded num_enum v0.7.6
+  Downloaded darling v0.23.0
+  Downloaded smoltcp v0.13.1
+  Downloaded ddebug v0.5.5
+  Downloaded safe-mmio v0.3.2
+  Downloaded pastey v0.2.3
+  Downloaded pci_types v0.10.1
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded crossbeam-skiplist v0.1.3
+  Downloaded printf-compat v0.4.0
+  Downloaded sbi-rt v0.0.4
+  Downloaded lz4_flex v0.14.0
+  Downloaded riscv v0.16.1
+  Downloaded combine v4.6.8
+  Downloaded libloading v0.8.9
+  Downloaded static-keys v0.8.2
+  Downloaded kmod-loader v0.3.1
+  Downloaded embedded-hal v1.0.0
+  Downloaded spinning_top v0.3.0
+  Downloaded tock-registers v0.10.1
+  Downloaded prettyplease v0.3.0
+  Downloaded portable-atomic-util v0.2.8
+  Downloaded uefi-raw v0.14.0
+  Downloaded syscalls v0.8.1
+  Downloaded itertools v0.13.0
+  Downloaded rbpf v0.4.1
+  Downloaded raw-cpuid v10.7.0
+  Downloaded kernel-elf-parser v0.3.4
+  Downloaded bindgen v0.72.1
+  Downloaded uefi v0.37.0
+  Downloaded flatten_objects v0.2.4
+  Downloaded goblin v0.10.7
+  Downloaded kbindings v0.3.0
+  Downloaded kmacro-tools v0.3.0
+  Downloaded lwprintf-rs v0.3.3
+  Downloaded inherit-methods-macro v0.1.0
+  Downloaded uluru v3.1.0
+  Downloaded x2apic v0.5.1
+  Downloaded yaxpeax-x86 v2.2.0
+  Downloaded volatile v0.4.6
+  Downloaded unicode-xid v0.2.6
+  Downloaded zero v0.1.3
+  Downloaded zerocopy-derive v0.8.62
+  Downloaded xhci v0.9.2
+  Downloaded virtio-drivers v0.13.0
+  Downloaded x86_64 v0.15.5
+  Downloaded x86 v0.52.0
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded cfg-if v1.0.4
+  Downloaded addr2line v0.27.1
+  Downloaded rustc-literal-escaper v0.0.8
+  Downloaded getopts v0.2.24
+  Downloaded gimli v0.34.0
+  Downloaded libc v0.2.191
+    Finished `release` profile [optimized] target(s) in 5.81s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-minimal/build-riscv64gc-unknown-none-elf.toml ... done (7.51s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (17.92s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (385.71ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.symbols_kernel.axks.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 512M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-skDfG7/rootfs-riscv64-ros2-minimal.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x000000009fe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Free   0x00000080aa0000 - 0x00000090200000 (247.38 MiB)
+  Rsv    0x00000090200000 - 0x0000009064e000 (4.3 MiB)
+  Free   0x0000009064e000 - 0x000000a0000000 (249.7 MiB)
+Initialize RAM allocator: 0x80aa0000..0x90200000
+Reserving CPU-local areas
+CPU-local area stride: 0x41000 bytes
+Total CPU-local allocation: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x80aa0000..0x80aa3000, current: 0x80aa3000
+Flushed RAM used range to memory map: 0x80aa3000..0x80ae4000, current: 0x80ae4000
+CPU-local areas allocated at 0x80aa3000 - 0x80ae4000
+Mapping early memory regions...
+Ram                 : [0x0000000080000000, 0x00000000a0000000) -> [0x0000000080000000, 0x00000000a0000000) (512 MiB)
+Ram                 : [0xffffffc080000000, 0xffffffc0a0000000) -> [0x0000000080000000, 0x00000000a0000000) (512 MiB)
+KImage              : [0xffffffff80000000, 0xffffffff80a00000) -> [0x0000000080200000, 0x0000000080c00000) (10 MiB)
+PerCpu              : [0xffffffe080aa3000, 0xffffffe080ae4000) -> [0x0000000080aa3000, 0x0000000080ae4000) (260 KiB)
+Boot page table at physical address: 0x80ae4000
+MMU Entry point at physical address: 0x8020444c
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff8000444c, sp=0xffffffe080ae4000
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Rsv    0x00000080aa0000 - 0x00000080aa3000 (12 KiB)
+  PerCPU 0x00000080aa3000 - 0x00000080ae4000 (260 KiB)
+  Boot   0x00000080ae4000 - 0x00000080cef000 (2.04 MiB)
+  Free   0x00000080cef000 - 0x00000090200000 (245.07 MiB)
+  Rsv    0x00000090200000 - 0x0000009064e000 (4.3 MiB)
+  Free   0x0000009064e000 - 0x000000a0000000 (249.7 MiB)
+Jumping to main entry point at 0xffffffff802c9a4c with SP 0xffffffe080ae4000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-11-30 12:58:55.063427400 UTC
+
+[37m[  0.840632 0:4294967307 [37max_net::service:1099] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.842946 0:4294967307 [37max_net::service:1101] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  0.851958 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/node --help
+1796043549.093288 [0]       node: ddsi_udp_create_conn: set IP_MULTICAST_IF failed: Unsupported
+[31m[ERROR] [1796043549.119801800] [rmw_cyclonedds_cpp]: rmw_create_node: failed to create domain, error Error[0m
+libc++abi: terminating due to uncaught exception of type rclcpp::exceptions::RCLError: failed to initialize rcl node: error not set, at /home/zheng/.cache/zig/p/N-V-__8AAFn8KwCIR57mH59i2JCTbI_jEXtq-zNaqrkpFmYo/rcl/src/rcl/node.c:253
+Aborted (core dumped)
+root@starry:~# [6n

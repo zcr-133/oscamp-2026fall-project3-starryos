@@ -1,0 +1,348 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.19s
+     Running `target/debug/tg-xtask starry app qemu -t yolo-ros2 --arch riscv64`
+[2026-12-01T14:49:36Z INFO  axbuild::context] Workspace root: /workspace
+[2026-12-01T14:49:36Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	yolo-ros2	arch=riscv64
+syncing image registry from https://raw.githubusercontent.com/rcore-os/tgosimages/refs/heads/main/registry/default.toml...
+file already exists and passed checksum verification
+image archive verified at /tgosimages/rootfs-riscv64-alpine.img.tar.xz
+image archive is unchanged; keeping rootfs at /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-mnAV78/rootfs-riscv64-yolo-ros2.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/yolo-ros2 && bash /workspace/apps/starry/yolo-ros2/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-mnAV78/rootfs-riscv64-yolo-ros2.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-12-01T14:49:45Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/yolo-ros2/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/yolo-ros2/qemu-riscv64.toml (timeout=2400s)
+  rootfs: /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-mnAV78/rootfs-riscv64-yolo-ros2.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-ros2/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_LOG=warn
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 0.52s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-ros2/build-riscv64gc-unknown-none-elf.toml ... done (1.72s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (12.16s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (333.01ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.symbols_kernel.axks.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 1024M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-mnAV78/rootfs-riscv64-yolo-ros2.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x00000000bfe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Free   0x00000080aa0000 - 0x000000a0200000 (503.38 MiB)
+  Rsv    0x000000a0200000 - 0x000000a064f000 (4.31 MiB)
+  Free   0x000000a064f000 - 0x000000c0000000 (505.69 MiB)
+Initialize RAM allocator: 0x80aa0000..0xa0200000
+Reserving CPU-local areas
+CPU-local area stride: 0x41000 bytes
+Total CPU-local allocation: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x80aa0000..0x80aa3000, current: 0x80aa3000
+Flushed RAM used range to memory map: 0x80aa3000..0x80ae4000, current: 0x80ae4000
+CPU-local areas allocated at 0x80aa3000 - 0x80ae4000
+Mapping early memory regions...
+Ram                 : [0x0000000080000000, 0x00000000c0000000) -> [0x0000000080000000, 0x00000000c0000000) (1 GiB)
+Ram                 : [0xffffffc080000000, 0xffffffc0c0000000) -> [0x0000000080000000, 0x00000000c0000000) (1 GiB)
+KImage              : [0xffffffff80000000, 0xffffffff80a00000) -> [0x0000000080200000, 0x0000000080c00000) (10 MiB)
+PerCpu              : [0xffffffe080aa3000, 0xffffffe080ae4000) -> [0x0000000080aa3000, 0x0000000080ae4000) (260 KiB)
+Boot page table at physical address: 0x80ae4000
+MMU Entry point at physical address: 0x8020444c
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff8000444c, sp=0xffffffe080ae4000
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Rsv    0x00000080aa0000 - 0x00000080aa3000 (12 KiB)
+  PerCPU 0x00000080aa3000 - 0x00000080ae4000 (260 KiB)
+  Boot   0x00000080ae4000 - 0x00000080eef000 (4.04 MiB)
+  Free   0x00000080eef000 - 0x000000a0200000 (499.07 MiB)
+  Rsv    0x000000a0200000 - 0x000000a064f000 (4.31 MiB)
+  Free   0x000000a064f000 - 0x000000c0000000 (505.69 MiB)
+Jumping to main entry point at 0xffffffff802c9a4e with SP 0xffffffe080ae4000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-12-01 14:49:58.076177600 UTC
+
+[37m[  0.710511 0:4294967307 [37max_net::service:1099] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.711967 0:4294967307 [37max_net::service:1101] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  0.715709 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/validate-yolo-ros2-multi.sh
+===== yolo-ros2 multi-frame on StarryOS =====
+node:  5497904B
+frame: 2624416B  model: 5274576B
+multi:   frames=3 period=12000ms depth=1 window=600s
+backlog: frames=3 period=500ms depth=1 window=600s
+----- case multi frames=3 period=12000ms depth=1 -----
+[37m[ 23.961516 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de614, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 23.971623 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de68c, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[ 23.976082 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6b4, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[ 23.984224 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6c8, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[ 23.989266 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6f0, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[ 23.996545 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de704, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[ 24.002261 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de718, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[ 24.008919 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de72c, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[ 24.014921 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de780, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.022508 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7a8, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.028366 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.033277 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7f4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.037472 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de81c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.043849 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de844, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.047448 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de870, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.050347 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de894, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.054975 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8bc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.059205 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8e4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.062539 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de90c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.068239 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de934, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.071683 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de95c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 24.073693 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de982, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[ 24.074725 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de996, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[ 24.075504 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9aa, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[ 24.078055 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9be, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[ 24.085534 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9d2, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[ 24.090374 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9e6, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[ 24.094839 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9fa, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[ 24.101360 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea0e, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[ 24.107884 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea22, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[ 24.114899 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea36, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[ 24.121819 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea4a, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[ 24.127859 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea5e, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[ 24.131844 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea72, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[ 24.140698 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea86, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[ 24.144908 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea9a, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+WAIT DETECTOR_READY after 8s
+WAIT MONITOR_READY after 2s
+[37m[ 45.555814 0:30064771108 [37mstarry_kernel::mm::aspace:6416] [33mfailed to prepare page fault for VA:0xcd117d (MappingFlags(READ | WRITE | USER)): kernel object is in an invalid state; access=MappingFlags(WRITE | USER), request=PopulateRequest { range: VA:0xcd1000..VA:0xcd2000, preferred_leaf_size: 4096, fault_address: Some(VA:0xcd117d), fallback: BasePage }, preimage=Mapped { paddr: PA:0x80942000, flags: MappingFlags(READ | USER), page_size: 4096 }, descriptor=VmaDescriptor { mapping: MappingId(3863), source: Anonymous(AnonymousSource), page_policy: Transparent { order: PageOrder(9) }, source_offset: PageOffset(0) }, epoch=VmEpoch(1341), allocator_available_bytes=948224000[m[m
+WAIT SOURCE_READY after 4s
+WAIT SOURCE_PUB after 8s
+===== multi source =====
+YOLO_NODE_CONFIG role=source frames=3 period_ms=12000 start_delay_ms=0 conf=0.25 iou=0.45 reliability=reliable depth=1
+SOURCE_FRAME image=810x1080 bytes=2624400
+SOURCE_READY topic=camera frames=3
+SOURCE_PUB frame_id=0 bytes=2624400 pub_ms=526.2 ts=59827.0
+SOURCE_PUB frame_id=1 bytes=2624400 pub_ms=1644.4 ts=72923.7
+SOURCE_PUB frame_id=2 bytes=2624400 pub_ms=5605.0 ts=86738.5
+SOURCE_DONE frames=3
+===== multi detector =====
+YOLO_NODE_CONFIG role=detector frames=3 period_ms=3000 start_delay_ms=0 conf=0.25 iou=0.45 reliability=reliable depth=1
+DETECTOR_MODEL_LOADED load_ms=6327.7
+DETECTOR_READY topic=camera
+DETECTOR_RX frame_id=0 bytes=2624400
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=37.20 load=0.00 infer=15971.76 post=34.37 total=16043.33
+DETECTOR_PUB frame_id=0 dets=5
+DETECTOR_SUMMARY frames=1
+DETECTOR_RX frame_id=2 bytes=2624400
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=40.38 load=0.00 infer=6821.59 post=1.28 total=6863.25
+DETECTOR_PUB frame_id=2 dets=5
+DETECTOR_SUMMARY frames=2
+[INFO] [1796137286.687536900] [rclcpp]: signal_handler(signum=15)
+===== multi monitor =====
+YOLO_NODE_CONFIG role=monitor frames=3 period_ms=3000 start_delay_ms=0 conf=0.25 iou=0.45 reliability=reliable depth=1
+MONITOR_READY topic=detections
+RESULT frame_id=0 cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+RESULT frame_id=0 cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+RESULT frame_id=0 cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+RESULT frame_id=0 cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+RESULT frame_id=0 cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+RESULT_FRAME frame_id=0 dets=5 ts=82900.5
+RESULT frame_id=2 cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+RESULT frame_id=2 cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+RESULT frame_id=2 cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+RESULT frame_id=2 cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+RESULT frame_id=2 cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+RESULT_FRAME frame_id=2 dets=5 ts=106952.8
+[INFO] [1796137286.689765300] [rclcpp]: signal_handler(signum=15)
+===== multi checks =====
+CHECK multi_source_pub=3
+CHECK multi_detector_rx=2
+CHECK multi_det_lines=10
+CHECK multi_detector_pub_frames=2 all_dets5=2
+CHECK multi_monitor_frames=2 all_dets5=2
+CHECK multi_drops=1
+CHECK multi_det_matches_baseline=yes (2 x 5 lines)
+FAIL: multi: expected 3 frames, got 2
+----- case backlog frames=3 period=500ms depth=1 -----
+[37m[692.599333 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de614, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.600846 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de68c, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[692.601815 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6b4, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[692.602745 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6c8, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[692.603448 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6f0, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[692.604149 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de704, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[692.604746 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de718, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[692.605555 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de72c, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[692.606813 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de780, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.607435 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7a8, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.608087 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.608739 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7f4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.609323 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de81c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.609988 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de844, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.610646 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de870, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.611722 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de894, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.613505 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8bc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.614400 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8e4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.615029 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de90c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.615799 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de934, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.616511 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de95c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[692.617363 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de982, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[692.617927 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de996, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[692.618546 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9aa, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[692.619818 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9be, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[692.620698 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9d2, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[692.621543 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9e6, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[692.622345 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de9fa, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[692.622975 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea0e, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[692.623579 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea22, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[692.624163 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea36, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[692.624870 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea4a, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[692.625656 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea5e, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[692.626582 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea72, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[692.627861 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea86, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[692.628569 0:81604378670 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13dea9a, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+WAIT DETECTOR_READY after 2s
+WAIT MONITOR_READY after 2s
+WAIT SOURCE_READY after 2s
+WAIT SOURCE_PUB after 12s

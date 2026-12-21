@@ -1,0 +1,890 @@
+    Updating `ustc` index
+ Downloading crates ...
+  Downloaded blocking v1.7.0 (registry `ustc`)
+  Downloaded bit-set v0.5.3 (registry `ustc`)
+  Downloaded bitflags v1.3.2 (registry `ustc`)
+  Downloaded block-buffer v0.10.4 (registry `ustc`)
+  Downloaded block-buffer v0.12.1 (registry `ustc`)
+  Downloaded adler2 v2.0.1 (registry `ustc`)
+  Downloaded axum-core v0.5.6 (registry `ustc`)
+  Downloaded bitflags v2.13.2 (registry `ustc`)
+  Downloaded block-padding v0.4.2 (registry `ustc`)
+  Downloaded ahash v0.8.12 (registry `ustc`)
+  Downloaded allocator-api2 v0.2.21 (registry `ustc`)
+  Downloaded base64 v0.22.1 (registry `ustc`)
+  Downloaded base64 v0.23.1 (registry `ustc`)
+  Downloaded cargo-platform v0.3.3 (registry `ustc`)
+  Downloaded cfg-if v1.0.5 (registry `ustc`)
+  Downloaded aho-corasick v1.1.5 (registry `ustc`)
+  Downloaded chacha20 v0.10.2 (registry `ustc`)
+  Downloaded cipher v0.5.2 (registry `ustc`)
+  Downloaded by_address v1.2.1 (registry `ustc`)
+  Downloaded anstream v1.0.0 (registry `ustc`)
+  Downloaded borsh v1.8.1 (registry `ustc`)
+  Downloaded borsh-derive v1.8.1 (registry `ustc`)
+  Downloaded castaway v0.2.4 (registry `ustc`)
+  Downloaded cfg_aliases v0.2.2 (registry `ustc`)
+  Downloaded chrono v0.4.45 (registry `ustc`)
+  Downloaded clap v4.6.7 (registry `ustc`)
+  Downloaded camino v1.2.6 (registry `ustc`)
+  Downloaded anstyle v1.0.14 (registry `ustc`)
+  Downloaded cbc v0.2.1 (registry `ustc`)
+  Downloaded clap_builder v4.6.7 (registry `ustc`)
+  Downloaded cargo_metadata v0.23.1 (registry `ustc`)
+  Downloaded anstyle-parse v1.0.0 (registry `ustc`)
+  Downloaded serde_spanned v1.1.2 (registry `ustc`)
+  Downloaded siphasher v1.0.4 (registry `ustc`)
+  Downloaded bit-vec v0.6.3 (registry `ustc`)
+  Downloaded slab v0.4.12 (registry `ustc`)
+  Downloaded anstyle-query v1.1.5 (registry `ustc`)
+  Downloaded thiserror v2.0.21 (registry `ustc`)
+  Downloaded serde_repr v0.1.21 (registry `ustc`)
+  Downloaded async-broadcast v0.7.2 (registry `ustc`)
+  Downloaded async-channel v2.5.0 (registry `ustc`)
+  Downloaded async-executor v1.14.0 (registry `ustc`)
+  Downloaded async-process v2.5.0 (registry `ustc`)
+  Downloaded async-recursion v1.2.0 (registry `ustc`)
+  Downloaded async-signal v0.2.14 (registry `ustc`)
+  Downloaded async-trait v0.1.92 (registry `ustc`)
+  Downloaded anyhow v1.0.104 (registry `ustc`)
+  Downloaded arrayvec v0.7.8 (registry `ustc`)
+  Downloaded async-io v2.6.0 (registry `ustc`)
+  Downloaded async-lock v3.4.2 (registry `ustc`)
+  Downloaded async-task v4.7.1 (registry `ustc`)
+  Downloaded toml_writer v1.1.3+spec-1.1.0 (registry `ustc`)
+  Downloaded axum v0.8.9 (registry `ustc`)
+  Downloaded clap_lex v1.1.1 (registry `ustc`)
+  Downloaded cmake v0.1.58 (registry `ustc`)
+  Downloaded cmov v0.5.4 (registry `ustc`)
+  Downloaded colorchoice v1.0.5 (registry `ustc`)
+  Downloaded byteorder v1.5.0 (registry `ustc`)
+  Downloaded concurrent-queue v2.5.0 (registry `ustc`)
+  Downloaded convert_case v0.10.0 (registry `ustc`)
+  Downloaded atomic-waker v1.1.2 (registry `ustc`)
+  Downloaded core_detect v1.0.0 (registry `ustc`)
+  Downloaded toml_datetime v1.1.2+spec-1.1.0 (registry `ustc`)
+  Downloaded autocfg v1.5.1 (registry `ustc`)
+  Downloaded utf8parse v0.2.2 (registry `ustc`)
+  Downloaded cpubits v0.1.1 (registry `ustc`)
+  Downloaded cpufeatures v0.2.17 (registry `ustc`)
+  Downloaded toml_parser v1.1.5+spec-1.1.0 (registry `ustc`)
+  Downloaded socket2 v0.6.5 (registry `ustc`)
+  Downloaded bytemuck v1.25.2 (registry `ustc`)
+  Downloaded clap_derive v4.6.7 (registry `ustc`)
+  Downloaded writeable v0.6.4 (registry `ustc`)
+  Downloaded cpufeatures v0.3.1 (registry `ustc`)
+  Downloaded yoke-derive v0.8.4 (registry `ustc`)
+  Downloaded schemars_derive v1.2.2 (registry `ustc`)
+  Downloaded scopeguard v1.2.0 (registry `ustc`)
+  Downloaded crc v3.4.0 (registry `ustc`)
+  Downloaded wezterm-dynamic-derive v0.1.1 (registry `ustc`)
+  Downloaded zmij v1.0.23 (registry `ustc`)
+  Downloaded crc-catalog v2.5.0 (registry `ustc`)
+  Downloaded cc v1.7.0 (registry `ustc`)
+  Downloaded bytes v1.12.1 (registry `ustc`)
+  Downloaded bitmaps v3.2.1 (registry `ustc`)
+  Downloaded futures-timer v3.0.4 (registry `ustc`)
+  Downloaded serde_path_to_error v0.1.20 (registry `ustc`)
+  Downloaded vm-fdt v0.3.0 (registry `ustc`)
+  Downloaded time-core v0.1.9 (registry `ustc`)
+  Downloaded yoke v0.8.3 (registry `ustc`)
+  Downloaded addr2line v0.26.1 (registry `ustc`)
+  Downloaded crypto-common v0.1.7 (registry `ustc`)
+  Downloaded crypto-common v0.2.2 (registry `ustc`)
+  Downloaded rustls-pki-types v1.15.1 (registry `ustc`)
+  Downloaded rustls-platform-verifier v0.7.1 (registry `ustc`)
+  Downloaded lazy_static v1.5.1 (registry `ustc`)
+  Downloaded darling_macro v0.24.1 (registry `ustc`)
+  Downloaded filedescriptor v0.8.3 (registry `ustc`)
+  Downloaded tinystr v0.8.4 (registry `ustc`)
+  Downloaded tower v0.5.3 (registry `ustc`)
+  Downloaded byte-unit v5.2.6 (registry `ustc`)
+  Downloaded cpp_demangle v0.5.1 (registry `ustc`)
+  Downloaded crc32fast v1.5.2 (registry `ustc`)
+  Downloaded displaydoc v0.2.7 (registry `ustc`)
+  Downloaded document-features v0.2.12 (registry `ustc`)
+  Downloaded tempfile v3.27.0 (registry `ustc`)
+  Downloaded crossbeam-channel v0.5.17 (registry `ustc`)
+  Downloaded endi v1.1.1 (registry `ustc`)
+  Downloaded enum-map v2.7.3 (registry `ustc`)
+  Downloaded atomic v0.6.1 (registry `ustc`)
+  Downloaded smallvec v1.16.3 (registry `ustc`)
+  Downloaded zerovec v0.11.8 (registry `ustc`)
+  Downloaded enum_dispatch v0.3.13 (registry `ustc`)
+  Downloaded inout v0.2.2 (registry `ustc`)
+  Downloaded futures-task v0.3.34 (registry `ustc`)
+  Downloaded jobserver v0.1.35 (registry `ustc`)
+  Downloaded enum-map-derive v0.17.0 (registry `ustc`)
+  Downloaded enumflags2 v0.7.12 (registry `ustc`)
+  Downloaded wezterm-bidi v0.2.3 (registry `ustc`)
+  Downloaded tower-http v0.6.11 (registry `ustc`)
+  Downloaded derive_more v2.1.1 (registry `ustc`)
+  Downloaded icu_normalizer_data v2.3.0 (registry `ustc`)
+  Downloaded tar v0.4.46 (registry `ustc`)
+  Downloaded approx v0.5.1 (registry `ustc`)
+  Downloaded form_urlencoded v1.2.2 (registry `ustc`)
+  Downloaded hmac v0.13.0 (registry `ustc`)
+  Downloaded hybrid-array v0.4.15 (registry `ustc`)
+  Downloaded iana-time-zone v0.1.65 (registry `ustc`)
+  Downloaded matchit v0.8.4 (registry `ustc`)
+  Downloaded num_threads v0.1.7 (registry `ustc`)
+  Downloaded ordered-stream v0.2.0 (registry `ustc`)
+  Downloaded finl_unicode v1.5.0 (registry `ustc`)
+  Downloaded aes v0.9.3 (registry `ustc`)
+  Downloaded zcheapstr v1.1.0 (registry `ustc`)
+  Downloaded crossterm v0.29.0 (registry `ustc`)
+  Downloaded foldhash v0.2.0 (registry `ustc`)
+  Downloaded minimal-lexical v0.2.1 (registry `ustc`)
+  Downloaded phf v0.11.3 (registry `ustc`)
+  Downloaded phf_generator v0.11.3 (registry `ustc`)
+  Downloaded powerfmt v0.2.1 (registry `ustc`)
+  Downloaded ppv-lite86 v0.2.21 (registry `ustc`)
+  Downloaded rand_chacha v0.3.1 (registry `ustc`)
+  Downloaded fs_extra v1.3.0 (registry `ustc`)
+  Downloaded rand_core v0.10.1 (registry `ustc`)
+  Downloaded console v0.16.6 (registry `ustc`)
+  Downloaded http v1.5.0 (registry `ustc`)
+  Downloaded colored v3.1.1 (registry `ustc`)
+  Downloaded jkconfig v0.2.5 (registry `ustc`)
+  Downloaded toml_edit v0.25.17+spec-1.1.0 (registry `ustc`)
+  Downloaded const-oid v0.10.2 (registry `ustc`)
+  Downloaded ident_case v1.0.1 (registry `ustc`)
+  Downloaded palette_math v0.7.7 (registry `ustc`)
+  Downloaded percent-encoding v2.3.2 (registry `ustc`)
+  Downloaded ratatui-crossterm v0.1.2 (registry `ustc`)
+  Downloaded url v2.5.8 (registry `ustc`)
+  Downloaded compact_str v0.9.1 (registry `ustc`)
+  Downloaded miniz_oxide v0.9.1 (registry `ustc`)
+  Downloaded num-derive v0.4.2 (registry `ustc`)
+  Downloaded idna v1.1.0 (registry `ustc`)
+  Downloaded aws-lc-rs v1.18.1 (registry `ustc`)
+  Downloaded futures-util v0.3.34 (registry `ustc`)
+  Downloaded schemars v1.2.2 (registry `ustc`)
+  Downloaded shlex v2.0.1 (registry `ustc`)
+  Downloaded tokio-util v0.7.20 (registry `ustc`)
+  Downloaded phf_codegen v0.11.3 (registry `ustc`)
+  Downloaded secret-service v5.2.0 (registry `ustc`)
+  Downloaded pest_meta v2.9.3 (registry `ustc`)
+  Downloaded sha2 v0.11.0 (registry `ustc`)
+  Downloaded signal-hook v0.3.18 (registry `ustc`)
+  Downloaded thiserror v1.0.69 (registry `ustc`)
+  Downloaded mio v1.2.4 (registry `ustc`)
+  Downloaded jiff v0.2.38 (registry `ustc`)
+  Downloaded reqwest v0.13.5 (registry `ustc`)
+  Downloaded unicode-width v0.1.14 (registry `ustc`)
+  Downloaded serde_json v1.0.152 (registry `ustc`)
+  Downloaded rustix v0.38.44 (registry `ustc`)
+  Downloaded nix v0.31.3 (registry `ustc`)
+  Downloaded ratatui-widgets v0.3.2 (registry `ustc`)
+  Downloaded regex-syntax v0.8.11 (registry `ustc`)
+  Downloaded regex-automata v0.4.18 (registry `ustc`)
+  Downloaded libc v0.2.190 (registry `ustc`)
+  Downloaded ring v0.17.14 (registry `ustc`)
+  Downloaded tinyvec v1.13.3 (registry `ustc`)
+  Downloaded toml_datetime v0.7.5+spec-1.1.0 (registry `ustc`)
+  Downloaded tokio-serial v5.5.0 (registry `ustc`)
+  Downloaded strum_macros v0.28.0 (registry `ustc`)
+  Downloaded csscolorparser v0.6.2 (registry `ustc`)
+  Downloaded termina v0.3.3 (registry `ustc`)
+  Downloaded tracing-attributes v0.1.31 (registry `ustc`)
+  Downloaded serialport v4.10.1 (registry `ustc`)
+  Downloaded ucd-trie v0.1.7 (registry `ustc`)
+  Downloaded vtparse v0.6.2 (registry `ustc`)
+  Downloaded litrs v1.0.0 (registry `ustc`)
+  Downloaded lru-slab v0.1.3 (registry `ustc`)
+  Downloaded unit-prefix v0.5.2 (registry `ustc`)
+  Downloaded unicode-ident v1.0.26 (registry `ustc`)
+  Downloaded untrusted v0.9.0 (registry `ustc`)
+  Downloaded syn v3.0.7 (registry `ustc`)
+  Downloaded xz2 v0.1.7 (registry `ustc`)
+  Downloaded wezterm-color-types v0.3.0 (registry `ustc`)
+  Downloaded wezterm-input-types v0.1.0 (registry `ustc`)
+  Downloaded futures v0.3.34 (registry `ustc`)
+  Downloaded fs4 v1.1.0 (registry `ustc`)
+  Downloaded winnow v0.7.15 (registry `ustc`)
+  Downloaded memmap2 v0.9.11 (registry `ustc`)
+  Downloaded getrandom v0.2.17 (registry `ustc`)
+  Downloaded winnow v1.0.4 (registry `ustc`)
+  Downloaded xattr v1.6.1 (registry `ustc`)
+  Downloaded heck v0.5.0 (registry `ustc`)
+  Downloaded object v0.38.1 (registry `ustc`)
+  Downloaded httparse v1.10.1 (registry `ustc`)
+  Downloaded xi-unicode v0.3.0 (registry `ustc`)
+  Downloaded httpdate v1.0.3 (registry `ustc`)
+  Downloaded encoding_rs v0.8.42 (registry `ustc`)
+  Downloaded enumflags2_derive v0.7.12 (registry `ustc`)
+  Downloaded derive_more-impl v2.1.1 (registry `ustc`)
+  Downloaded either v1.19.0 (registry `ustc`)
+  Downloaded device_tree v1.1.0 (registry `ustc`)
+  Downloaded indexmap v2.14.2 (registry `ustc`)
+  Downloaded enumset v1.1.14 (registry `ustc`)
+  Downloaded instability v0.3.14 (registry `ustc`)
+  Downloaded generic-array v0.14.7 (registry `ustc`)
+  Downloaded twox-hash v2.1.5 (registry `ustc`)
+  Downloaded ipnet v2.12.2 (registry `ustc`)
+  Downloaded enumset_derive v0.15.0 (registry `ustc`)
+  Downloaded wezterm-dynamic v0.2.1 (registry `ustc`)
+  Downloaded is_terminal_polyfill v1.70.2 (registry `ustc`)
+  Downloaded env_logger v0.11.11 (registry `ustc`)
+  Downloaded libudev v0.3.0 (registry `ustc`)
+  Downloaded litemap v0.8.3 (registry `ustc`)
+  Downloaded lock_api v0.4.14 (registry `ustc`)
+  Downloaded memoffset v0.9.1 (registry `ustc`)
+  Downloaded multiversion_no_op v1.0.0 (registry `ustc`)
+  Downloaded num v0.4.3 (registry `ustc`)
+  Downloaded num-rational v0.4.2 (registry `ustc`)
+  Downloaded httpboot-protocol v0.6.0 (registry `ustc`)
+  Downloaded libudev-sys v0.1.4 (registry `ustc`)
+  Downloaded ostool-serial v0.2.0 (registry `ustc`)
+  Downloaded ref-cast v1.0.27 (registry `ustc`)
+  Downloaded phf_macros v0.11.3 (registry `ustc`)
+  Downloaded potential_utf v0.1.6 (registry `ustc`)
+  Downloaded serde_urlencoded v0.7.1 (registry `ustc`)
+  Downloaded darling_core v0.24.1 (registry `ustc`)
+  Downloaded heapless v0.9.3 (registry `ustc`)
+  Downloaded parking_lot v0.12.5 (registry `ustc`)
+  Downloaded quinn v0.11.12 (registry `ustc`)
+  Downloaded rand v0.8.8 (registry `ustc`)
+  Downloaded rand_core v0.6.4 (registry `ustc`)
+  Downloaded rustc-demangle v0.1.28 (registry `ustc`)
+  Downloaded ruzstd v0.8.3 (registry `ustc`)
+  Downloaded serde v1.0.229 (registry `ustc`)
+  Downloaded stable_deref_trait v1.2.1 (registry `ustc`)
+  Downloaded env_filter v2.0.0 (registry `ustc`)
+  Downloaded tokio-tungstenite v0.28.0 (registry `ustc`)
+  Downloaded defmt-macros v1.1.1 (registry `ustc`)
+  Downloaded openssl-probe v0.2.1 (registry `ustc`)
+  Downloaded sync_wrapper v1.0.2 (registry `ustc`)
+  Downloaded signal-hook-mio v0.2.5 (registry `ustc`)
+  Downloaded aws-lc-sys v0.45.0 (registry `ustc`)
+  Downloaded synstructure v0.14.0 (registry `ustc`)
+  Downloaded time v0.3.55 (registry `ustc`)
+  Downloaded tower-service v0.3.3 (registry `ustc`)
+  Downloaded tracing v0.1.44 (registry `ustc`)
+  Downloaded rustls v0.23.45 (registry `ustc`)
+  Downloaded utf8_iter v1.0.4 (registry `ustc`)
+  Downloaded version_check v0.9.5 (registry `ustc`)
+  Downloaded zerofrom v0.1.8 (registry `ustc`)
+  Downloaded strum v0.28.0 (registry `ustc`)
+  Downloaded walkdir v2.5.0 (registry `ustc`)
+  Downloaded zerovec-derive v0.11.6 (registry `ustc`)
+  Downloaded zvariant_derive v5.15.0 (registry `ustc`)
+  Downloaded ctutils v0.4.3 (registry `ustc`)
+  Downloaded deranged v0.5.8 (registry `ustc`)
+  Downloaded dyn-clone v1.0.20 (registry `ustc`)
+  Downloaded event-listener v5.4.2 (registry `ustc`)
+  Downloaded network-interface v2.0.5 (registry `ustc`)
+  Downloaded cursive_core v0.4.7 (registry `ustc`)
+  Downloaded fastrand v2.5.0 (registry `ustc`)
+  Downloaded fixedbitset v0.4.2 (registry `ustc`)
+  Downloaded uncased v0.9.10 (registry `ustc`)
+  Downloaded futures-core v0.3.34 (registry `ustc`)
+  Downloaded futures-macro v0.3.34 (registry `ustc`)
+  Downloaded hashbrown v0.17.1 (registry `ustc`)
+  Downloaded ratatui-core v0.1.2 (registry `ustc`)
+  Downloaded keyring v4.2.0 (registry `ustc`)
+  Downloaded hyper-util v0.1.21 (registry `ustc`)
+  Downloaded mime v0.3.17 (registry `ustc`)
+  Downloaded indicatif v0.18.6 (registry `ustc`)
+  Downloaded pest_generator v2.9.3 (registry `ustc`)
+  Downloaded libz-sys v1.1.29 (registry `ustc`)
+  Downloaded log v0.4.34 (registry `ustc`)
+  Downloaded lzma-sys v0.1.20 (registry `ustc`)
+  Downloaded jiff-core v0.1.1 (registry `ustc`)
+  Downloaded nix v0.29.0 (registry `ustc`)
+  Downloaded num-traits v0.2.19 (registry `ustc`)
+  Downloaded nix v0.30.1 (registry `ustc`)
+  Downloaded parking v2.2.1 (registry `ustc`)
+  Downloaded unicode-truncate v2.0.1 (registry `ustc`)
+  Downloaded os_pipe v1.2.3 (registry `ustc`)
+  Downloaded phf_shared v0.11.3 (registry `ustc`)
+  Downloaded pkg-config v0.3.34 (registry `ustc`)
+  Downloaded simd-adler32 v0.3.10 (registry `ustc`)
+  Downloaded psm v0.1.24 (registry `ustc`)
+  Downloaded data-encoding v2.11.1 (registry `ustc`)
+  Downloaded thiserror-impl v1.0.69 (registry `ustc`)
+  Downloaded tokio-rustls v0.26.6 (registry `ustc`)
+  Downloaded try-lock v0.2.5 (registry `ustc`)
+  Downloaded rustc-hash v2.1.3 (registry `ustc`)
+  Downloaded tracing-core v0.1.36 (registry `ustc`)
+  Downloaded semver v1.0.28 (registry `ustc`)
+  Downloaded rand v0.9.5 (registry `ustc`)
+  Downloaded rustls-webpki v0.103.15 (registry `ustc`)
+  Downloaded vcpkg v0.2.15 (registry `ustc`)
+  Downloaded sha1 v0.10.7 (registry `ustc`)
+  Downloaded unicode-segmentation v1.13.3 (registry `ustc`)
+  Downloaded strsim v0.11.1 (registry `ustc`)
+  Downloaded ratatui-termwiz v0.1.2 (registry `ustc`)
+  Downloaded zbus_macros v5.19.0 (registry `ustc`)
+  Downloaded gimli v0.33.0 (registry `ustc`)
+  Downloaded want v0.3.2 (registry `ustc`)
+  Downloaded figment v0.10.19 (registry `ustc`)
+  Downloaded rand_pcg v0.10.2 (registry `ustc`)
+  Downloaded wezterm-blob-leases v0.1.1 (registry `ustc`)
+  Downloaded zbus v5.19.0 (registry `ustc`)
+  Downloaded equivalent v1.0.2 (registry `ustc`)
+  Downloaded http-body-util v0.1.5 (registry `ustc`)
+  Downloaded futures-channel v0.3.34 (registry `ustc`)
+  Downloaded futures-sink v0.3.34 (registry `ustc`)
+  Downloaded icu_properties v2.3.0 (registry `ustc`)
+  Downloaded zbus_names v4.3.4 (registry `ustc`)
+  Downloaded zerocopy v0.8.62 (registry `ustc`)
+  Downloaded zerofrom-derive v0.1.8 (registry `ustc`)
+  Downloaded hyper-rustls v0.27.10 (registry `ustc`)
+  Downloaded terminfo v0.9.0 (registry `ustc`)
+  Downloaded hash32 v0.3.1 (registry `ustc`)
+  Downloaded polling v3.11.0 (registry `ustc`)
+  Downloaded icu_collections v2.3.0 (registry `ustc`)
+  Downloaded quinn-proto v0.11.19 (registry `ustc`)
+  Downloaded itoa v1.0.18 (registry `ustc`)
+  Downloaded rust_decimal v1.43.0 (registry `ustc`)
+  Downloaded quinn-udp v0.5.16 (registry `ustc`)
+  Downloaded mime_guess v2.0.5 (registry `ustc`)
+  Downloaded linux-raw-sys v0.4.15 (registry `ustc`)
+  Downloaded same-file v1.0.6 (registry `ustc`)
+  Downloaded num-bigint v0.4.8 (registry `ustc`)
+  Downloaded http-body v1.1.0 (registry `ustc`)
+  Downloaded simdutf8 v0.1.5 (registry `ustc`)
+  Downloaded nom v7.1.3 (registry `ustc`)
+  Downloaded syn v2.0.119 (registry `ustc`)
+  Downloaded zbus-secret-service-keyring-store v1.0.1 (registry `ustc`)
+  Downloaded uuid v1.28.0 (registry `ustc`)
+  Downloaded toml v0.9.12+spec-1.1.0 (registry `ustc`)
+  Downloaded keyring-core v1.0.0 (registry `ustc`)
+  Downloaded typed-arena v2.0.2 (registry `ustc`)
+  Downloaded zeroize v1.9.1 (registry `ustc`)
+  Downloaded zvariant_utils v4.2.0 (registry `ustc`)
+  Downloaded ostool v0.32.0 (registry `ustc`)
+  Downloaded ryu v1.0.23 (registry `ustc`)
+  Downloaded ratatui v0.30.2 (registry `ustc`)
+  Downloaded deltae v0.3.2 (registry `ustc`)
+  Downloaded fancy-regex v0.11.0 (registry `ustc`)
+  Downloaded fnv v1.0.7 (registry `ustc`)
+  Downloaded cursive v0.21.1 (registry `ustc`)
+  Downloaded getrandom v0.3.4 (registry `ustc`)
+  Downloaded errno v0.3.14 (registry `ustc`)
+  Downloaded syn v1.0.109 (registry `ustc`)
+  Downloaded md5 v0.8.1 (registry `ustc`)
+  Downloaded mac_address v1.2.1 (registry `ustc`)
+  Downloaded pest v2.9.3 (registry `ustc`)
+  Downloaded icu_locale_core v2.3.0 (registry `ustc`)
+  Downloaded unicase v2.10.0 (registry `ustc`)
+  Downloaded num-integer v0.1.47 (registry `ustc`)
+  Downloaded darling_core v0.21.3 (registry `ustc`)
+  Downloaded pin-project-lite v0.2.17 (registry `ustc`)
+  Downloaded rand_core v0.9.5 (registry `ustc`)
+  Downloaded proc-macro2 v1.0.107 (registry `ustc`)
+  Downloaded regex v1.13.1 (registry `ustc`)
+  Downloaded rustversion v1.0.23 (registry `ustc`)
+  Downloaded sha1 v0.11.0 (registry `ustc`)
+  Downloaded sha2 v0.10.9 (registry `ustc`)
+  Downloaded signal-hook-registry v1.4.8 (registry `ustc`)
+  Downloaded zlib-rs v0.6.8 (registry `ustc`)
+  Downloaded fatfs v0.3.6 (registry `ustc`)
+  Downloaded toml v1.1.8+spec-1.1.0 (registry `ustc`)
+  Downloaded tower-layer v0.3.3 (registry `ustc`)
+  Downloaded zerotrie v0.2.5 (registry `ustc`)
+  Downloaded hex v0.4.3 (registry `ustc`)
+  Downloaded defmt-parser v1.0.0 (registry `ustc`)
+  Downloaded line-clipping v0.3.8 (registry `ustc`)
+  Downloaded flate2 v1.1.10 (registry `ustc`)
+  Downloaded icu_normalizer v2.3.0 (registry `ustc`)
+  Downloaded getrandom v0.4.3 (registry `ustc`)
+  Downloaded http-range-header v0.4.2 (registry `ustc`)
+  Downloaded nix v0.26.4 (registry `ustc`)
+  Downloaded idna_adapter v1.2.2 (registry `ustc`)
+  Downloaded euclid v0.22.14 (registry `ustc`)
+  Downloaded mio-serial v5.0.7 (registry `ustc`)
+  Downloaded jkconfig v0.1.8 (registry `ustc`)
+  Downloaded fdt-raw v0.3.0 (registry `ustc`)
+  Downloaded palette v0.7.7 (registry `ustc`)
+  Downloaded parking_lot_core v0.9.12 (registry `ustc`)
+  Downloaded proc-macro-crate v3.5.0 (registry `ustc`)
+  Downloaded utf8-width v0.1.9 (registry `ustc`)
+  Downloaded serde_derive_internals v0.30.0 (registry `ustc`)
+  Downloaded termios v0.3.3 (registry `ustc`)
+  Downloaded tokio v1.53.2 (registry `ustc`)
+  Downloaded uboot-shell v0.2.10 (registry `ustc`)
+  Downloaded event-listener-strategy v0.5.4 (registry `ustc`)
+  Downloaded find-msvc-tools v0.1.14 (registry `ustc`)
+  Downloaded indoc v2.0.8 (registry `ustc`)
+  Downloaded futures-lite v2.6.1 (registry `ustc`)
+  Downloaded hyper v1.12.0 (registry `ustc`)
+  Downloaded ratatui-macros v0.7.2 (registry `ustc`)
+  Downloaded lru v0.18.5 (registry `ustc`)
+  Downloaded ordered-float v4.6.0 (registry `ustc`)
+  Downloaded linux-raw-sys v0.12.1 (registry `ustc`)
+  Downloaded num-complex v0.4.6 (registry `ustc`)
+  Downloaded zvariant v5.15.0 (registry `ustc`)
+  Downloaded object v0.39.1 (registry `ustc`)
+  Downloaded piper v0.2.5 (registry `ustc`)
+  Downloaded ratatui-termina v0.1.0 (registry `ustc`)
+  Downloaded ref-cast-impl v1.0.27 (registry `ustc`)
+  Downloaded cursive-macros v0.1.0 (registry `ustc`)
+  Downloaded serde_core v1.0.229 (registry `ustc`)
+  Downloaded subtle v2.6.1 (registry `ustc`)
+  Downloaded unicode-width v0.2.2 (registry `ustc`)
+  Downloaded digest v0.10.7 (registry `ustc`)
+  Downloaded crossterm v0.28.1 (registry `ustc`)
+  Downloaded defmt v1.1.1 (registry `ustc`)
+  Downloaded futures-io v0.3.34 (registry `ustc`)
+  Downloaded jiff-static v0.2.38 (registry `ustc`)
+  Downloaded memmem v0.1.1 (registry `ustc`)
+  Downloaded palette_derive v0.7.7 (registry `ustc`)
+  Downloaded rustls-native-certs v0.8.4 (registry `ustc`)
+  Downloaded thiserror-impl v2.0.21 (registry `ustc`)
+  Downloaded termwiz v0.23.3 (registry `ustc`)
+  Downloaded filetime v0.2.29 (registry `ustc`)
+  Downloaded libm v0.2.16 (registry `ustc`)
+  Downloaded digest v0.11.3 (registry `ustc`)
+  Downloaded hkdf v0.13.0 (registry `ustc`)
+  Downloaded icu_properties_data v2.3.0 (registry `ustc`)
+  Downloaded num-iter v0.1.46 (registry `ustc`)
+  Downloaded quote v1.0.47 (registry `ustc`)
+  Downloaded rand v0.10.3 (registry `ustc`)
+  Downloaded tokio-macros v2.7.2 (registry `ustc`)
+  Downloaded typenum v1.20.1 (registry `ustc`)
+  Downloaded lab v0.11.0 (registry `ustc`)
+  Downloaded dunce v1.0.5 (registry `ustc`)
+  Downloaded rand_chacha v0.9.0 (registry `ustc`)
+  Downloaded fdt-edit v0.2.3 (registry `ustc`)
+  Downloaded once_cell v1.21.4 (registry `ustc`)
+  Downloaded rustix v1.1.5 (registry `ustc`)
+  Downloaded tftpd v0.5.3 (registry `ustc`)
+  Downloaded tungstenite v0.28.0 (registry `ustc`)
+  Downloaded stacker v0.1.25 (registry `ustc`)
+  Downloaded critical-section v1.2.0 (registry `ustc`)
+  Downloaded futures-executor v0.3.34 (registry `ustc`)
+  Downloaded memchr v2.8.3 (registry `ustc`)
+  Downloaded crossbeam-utils v0.8.23 (registry `ustc`)
+  Downloaded serde_derive v1.0.229 (registry `ustc`)
+  Downloaded lzma-rs v0.3.0 (registry `ustc`)
+  Downloaded fitimage v0.1.7 (registry `ustc`)
+  Downloaded icu_provider v2.3.1 (registry `ustc`)
+  Downloaded portable-atomic v1.15.0 (registry `ustc`)
+  Downloaded darling_macro v0.21.3 (registry `ustc`)
+  Downloaded rustc_version v0.4.1 (registry `ustc`)
+  Downloaded hashbrown v0.16.1 (registry `ustc`)
+  Downloaded kasuari v0.4.12 (registry `ustc`)
+  Downloaded fallible-iterator v0.3.0 (registry `ustc`)
+  Downloaded num-conv v0.2.2 (registry `ustc`)
+  Downloaded static_assertions v1.1.0 (registry `ustc`)
+  Downloaded unescaper v0.1.10 (registry `ustc`)
+  Downloaded h2 v0.4.20 (registry `ustc`)
+  Downloaded utf-8 v0.7.6 (registry `ustc`)
+  Downloaded itertools v0.14.0 (registry `ustc`)
+  Downloaded darling v0.21.3 (registry `ustc`)
+  Downloaded pest_derive v2.9.3 (registry `ustc`)
+  Downloaded darling v0.24.1 (registry `ustc`)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 31.02s
+     Running `target/debug/tg-xtask starry app qemu -t yolo-detect --arch riscv64`
+[2026-12-01T12:19:10Z INFO  axbuild::context] Workspace root: /workspace
+[2026-12-01T12:19:10Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	yolo-detect	arch=riscv64
+syncing image registry from https://raw.githubusercontent.com/rcore-os/tgosimages/refs/heads/main/registry/default.toml...
+file already exists and passed checksum verification
+image archive verified at /tgosimages/rootfs-riscv64-alpine.img.tar.xz
+image archive is unchanged; keeping rootfs at /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-detect/runs/rootfs-rURG9u/rootfs-riscv64-yolo-detect.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/yolo-detect && bash /workspace/apps/starry/yolo-detect/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-detect/runs/rootfs-rURG9u/rootfs-riscv64-yolo-detect.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-12-01T12:19:19Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/yolo-detect/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/yolo-detect/qemu-riscv64.toml (timeout=900s)
+  rootfs: /workspace/tmp/axbuild/starry-app/yolo-detect/runs/rootfs-rURG9u/rootfs-riscv64-yolo-detect.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-detect/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_LOG=warn
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+ Downloading crates ...
+  Downloaded accessor v0.3.3 (registry `ustc`)
+  Downloaded acpi v7.0.0-pre2 (registry `ustc`)
+  Downloaded bit_field v0.10.3 (registry `ustc`)
+  Downloaded ax-errno v0.6.3 (registry `ustc`)
+  Downloaded axerrno v0.2.2 (registry `ustc`)
+  Downloaded bytemuck_derive v1.12.1 (registry `ustc`)
+  Downloaded cexpr v0.6.0 (registry `ustc`)
+  Downloaded bit v0.1.1 (registry `ustc`)
+  Downloaded bindgen v0.72.1 (registry `ustc`)
+  Downloaded bitfield-struct v0.13.0 (registry `ustc`)
+  Downloaded convert_case v0.8.0 (registry `ustc`)
+  Downloaded clang-sys v1.9.1 (registry `ustc`)
+  Downloaded crossbeam-epoch v0.9.21 (registry `ustc`)
+  Downloaded crossbeam-queue v0.3.14 (registry `ustc`)
+  Downloaded clear-cache v0.1.3 (registry `ustc`)
+  Downloaded crossbeam-skiplist v0.1.3 (registry `ustc`)
+  Downloaded combine v4.6.8 (registry `ustc`)
+  Downloaded const_fn v0.4.12 (registry `ustc`)
+  Downloaded darling v0.13.4 (registry `ustc`)
+  Downloaded darling v0.23.0 (registry `ustc`)
+  Downloaded darling_core v0.23.0 (registry `ustc`)
+  Downloaded ddebug v0.5.5 (registry `ustc`)
+  Downloaded darling_macro v0.13.4 (registry `ustc`)
+  Downloaded defmt v0.3.100 (registry `ustc`)
+  Downloaded darling_core v0.13.4 (registry `ustc`)
+  Downloaded darling_macro v0.23.0 (registry `ustc`)
+  Downloaded aliasable v0.1.3 (registry `ustc`)
+  Downloaded downcast-rs v2.0.2 (registry `ustc`)
+  Downloaded enumn v0.1.14 (registry `ustc`)
+  Downloaded embedded-hal v1.0.0 (registry `ustc`)
+  Downloaded function_name-proc-macro v0.3.0 (registry `ustc`)
+  Downloaded glob v0.3.4 (registry `ustc`)
+  Downloaded flatten_objects v0.2.4 (registry `ustc`)
+  Downloaded const-str v1.1.0 (registry `ustc`)
+  Downloaded fdt-parser v0.4.19 (registry `ustc`)
+  Downloaded function_name v0.3.0 (registry `ustc`)
+  Downloaded uguid v2.2.1 (registry `ustc`)
+  Downloaded crossbeam v0.8.5 (registry `ustc`)
+  Downloaded spin v0.9.9 (registry `ustc`)
+  Downloaded inherit-methods-macro v0.1.0 (registry `ustc`)
+  Downloaded strum v0.27.2 (registry `ustc`)
+  Downloaded strum_macros v0.27.2 (registry `ustc`)
+  Downloaded tock-registers v0.10.1 (registry `ustc`)
+  Downloaded strsim v0.10.0 (registry `ustc`)
+  Downloaded ucs2 v0.3.3 (registry `ustc`)
+  Downloaded static-keys v0.8.2 (registry `ustc`)
+  Downloaded tp-lexer v0.5.5 (registry `ustc`)
+  Downloaded syscalls v0.8.1 (registry `ustc`)
+  Downloaded uefi-macros v0.19.0 (registry `ustc`)
+  Downloaded goblin v0.10.7 (registry `ustc`)
+  Downloaded unicode-xid v0.2.6 (registry `ustc`)
+  Downloaded volatile v0.4.6 (registry `ustc`)
+  Downloaded heck v0.4.1 (registry `ustc`)
+  Downloaded x2apic v0.5.1 (registry `ustc`)
+  Downloaded uefi-raw v0.14.0 (registry `ustc`)
+  Downloaded uefi v0.37.0 (registry `ustc`)
+  Downloaded spinning_top v0.3.0 (registry `ustc`)
+  Downloaded x86_64 v0.15.5 (registry `ustc`)
+  Downloaded virtio-drivers v0.13.0 (registry `ustc`)
+  Downloaded yaxpeax-arch v0.3.2 (registry `ustc`)
+  Downloaded xhci v0.9.2 (registry `ustc`)
+  Downloaded yansi v1.0.1 (registry `ustc`)
+  Downloaded zerocopy-derive v0.8.62 (registry `ustc`)
+  Downloaded zero v0.1.3 (registry `ustc`)
+  Downloaded yaxpeax-x86 v2.2.0 (registry `ustc`)
+  Downloaded int-enum v1.2.0 (registry `ustc`)
+  Downloaded itertools v0.13.0 (registry `ustc`)
+  Downloaded uluru v3.1.0 (registry `ustc`)
+  Downloaded kbindings v0.3.0 (registry `ustc`)
+  Downloaded kernel-elf-parser v0.3.4 (registry `ustc`)
+  Downloaded x86 v0.52.0 (registry `ustc`)
+  Downloaded kmod-tools v0.3.0 (registry `ustc`)
+  Downloaded libloading v0.8.9 (registry `ustc`)
+  Downloaded kmacro-tools v0.3.0 (registry `ustc`)
+  Downloaded lru v0.16.4 (registry `ustc`)
+  Downloaded xmas-elf v0.9.1 (registry `ustc`)
+  Downloaded managed v0.8.0 (registry `ustc`)
+  Downloaded nb v1.1.0 (registry `ustc`)
+  Downloaded num-derive v0.3.3 (registry `ustc`)
+  Downloaded num_enum v0.7.6 (registry `ustc`)
+  Downloaded num-align v0.1.0 (registry `ustc`)
+  Downloaded kmod-loader v0.3.1 (registry `ustc`)
+  Downloaded kapi v0.3.0 (registry `ustc`)
+  Downloaded ouroboros_macro v0.18.5 (registry `ustc`)
+  Downloaded num_enum_derive v0.7.6 (registry `ustc`)
+  Downloaded paste v1.0.15 (registry `ustc`)
+  Downloaded pastey v0.2.3 (registry `ustc`)
+  Downloaded kprobe v0.6.0 (registry `ustc`)
+  Downloaded kbpf-basic v0.6.0 (registry `ustc`)
+  Downloaded sbi-rt v0.0.4 (registry `ustc`)
+  Downloaded plain v0.2.3 (registry `ustc`)
+  Downloaded proc-macro2-diagnostics v0.10.1 (registry `ustc`)
+  Downloaded mbarrier v0.1.3 (registry `ustc`)
+  Downloaded printf-compat v0.4.0 (registry `ustc`)
+  Downloaded ouroboros v0.18.5 (registry `ustc`)
+  Downloaded ptr_meta v0.3.2 (registry `ustc`)
+  Downloaded prettyplease v0.2.37 (registry `ustc`)
+  Downloaded riscv-types v0.1.0 (registry `ustc`)
+  Downloaded riscv_goldfish v0.1.1 (registry `ustc`)
+  Downloaded safe-mmio v0.3.2 (registry `ustc`)
+  Downloaded pci_types v0.10.1 (registry `ustc`)
+  Downloaded shlex v1.3.0 (registry `ustc`)
+  Downloaded ringbuf v0.4.8 (registry `ustc`)
+  Downloaded riscv v0.16.1 (registry `ustc`)
+  Downloaded portable-atomic-util v0.2.8 (registry `ustc`)
+  Downloaded raw-cpuid v10.7.0 (registry `ustc`)
+  Downloaded prettyplease v0.3.0 (registry `ustc`)
+  Downloaded lwprintf-rs v0.3.3 (registry `ustc`)
+  Downloaded scroll_derive v0.13.2 (registry `ustc`)
+  Downloaded rbpf v0.4.1 (registry `ustc`)
+  Downloaded ptr_meta_derive v0.3.2 (registry `ustc`)
+  Downloaded sbi-spec v0.0.9 (registry `ustc`)
+  Downloaded smoltcp v0.13.1 (registry `ustc`)
+  Downloaded scroll v0.13.0 (registry `ustc`)
+  Downloaded lz4_flex v0.14.0 (registry `ustc`)
+    Updating `ustc` index
+ Downloading crates ...
+  Downloaded addr2line v0.27.1 (registry `ustc`)
+  Downloaded cfg-if v1.0.4 (registry `ustc`)
+  Downloaded getopts v0.2.24 (registry `ustc`)
+  Downloaded libc v0.2.191 (registry `ustc`)
+  Downloaded rustc-literal-escaper v0.0.8 (registry `ustc`)
+  Downloaded gimli v0.34.0 (registry `ustc`)
+    Finished `release` profile [optimized] target(s) in 5.89s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-detect/build-riscv64gc-unknown-none-elf.toml ... done (7.05s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (18.86s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (332.87ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.symbols_kernel.axks.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 768M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/yolo-detect/runs/rootfs-rURG9u/rootfs-riscv64-yolo-detect.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x00000000afe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Free   0x00000080aa0000 - 0x00000098200000 (375.38 MiB)
+  Rsv    0x00000098200000 - 0x0000009864e000 (4.3 MiB)
+  Free   0x0000009864e000 - 0x000000b0000000 (377.7 MiB)
+Initialize RAM allocator: 0x80aa0000..0x98200000
+Reserving CPU-local areas
+CPU-local area stride: 0x41000 bytes
+Total CPU-local allocation: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x80aa0000..0x80aa3000, current: 0x80aa3000
+Flushed RAM used range to memory map: 0x80aa3000..0x80ae4000, current: 0x80ae4000
+CPU-local areas allocated at 0x80aa3000 - 0x80ae4000
+Mapping early memory regions...
+Ram                 : [0x0000000080000000, 0x00000000b0000000) -> [0x0000000080000000, 0x00000000b0000000) (768 MiB)
+Ram                 : [0xffffffc080000000, 0xffffffc0b0000000) -> [0x0000000080000000, 0x00000000b0000000) (768 MiB)
+KImage              : [0xffffffff80000000, 0xffffffff80a00000) -> [0x0000000080200000, 0x0000000080c00000) (10 MiB)
+PerCpu              : [0xffffffe080aa3000, 0xffffffe080ae4000) -> [0x0000000080aa3000, 0x0000000080ae4000) (260 KiB)
+Boot page table at physical address: 0x80ae4000
+MMU Entry point at physical address: 0x8020444c
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff8000444c, sp=0xffffffe080ae4000
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Rsv    0x00000080aa0000 - 0x00000080aa3000 (12 KiB)
+  PerCPU 0x00000080aa3000 - 0x00000080ae4000 (260 KiB)
+  Boot   0x00000080ae4000 - 0x00000080def000 (3.04 MiB)
+  Free   0x00000080def000 - 0x00000098200000 (372.07 MiB)
+  Rsv    0x00000098200000 - 0x0000009864e000 (4.3 MiB)
+  Free   0x0000009864e000 - 0x000000b0000000 (377.7 MiB)
+Jumping to main entry point at 0xffffffff802c9a42 with SP 0xffffffe080ae4000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-12-01 12:19:38.162259700 UTC
+
+[37m[  1.179809 0:4294967307 [37max_net::service:1099] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  1.181704 0:4294967307 [37max_net::service:1101] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  1.189191 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/validate-yolo.sh
+===== yolo-detect on StarryOS =====
+model: 24212B param / 5274576B bin
+frame: 2624416B
+[37m[ 20.899620 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058260, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.905994 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10582d8, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[ 20.911261 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058300, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[ 20.914705 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058314, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[ 20.917339 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105833c, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[ 20.919413 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058350, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[ 20.922784 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058364, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[ 20.924905 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058378, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[ 20.926276 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10583cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.927345 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10583f4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.928398 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058418, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.929214 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058440, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.930036 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058468, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.931003 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058490, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.931874 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10584bc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.932589 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10584e0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.933847 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058508, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.935389 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058530, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.936552 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058558, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.937248 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058580, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.938449 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585a8, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 20.939277 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585ce, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[ 20.940122 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585e2, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[ 20.941322 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585f6, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[ 20.942988 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105860a, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[ 20.944038 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105861e, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[ 20.945567 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058632, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[ 20.946365 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058646, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[ 20.947164 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105865a, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[ 20.948312 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105866e, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[ 20.949779 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058682, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[ 20.950891 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058696, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[ 20.952004 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586aa, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[ 20.953299 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586be, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[ 20.957048 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586d2, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[ 20.958639 0:274877906968 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586e6, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+--- run 1 (rc=0) ---
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=36.00 load=3158.33 infer=8065.08 post=17.52 total=11276.93
+CHECK det_count=5 (expect 5)
+CHECK bus_count=1 (expect 1)
+CHECK best_score=0.8352 (expect >=0.80)
+[37m[ 33.601592 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058260, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.605167 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10582d8, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[ 33.610910 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058300, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[ 33.614188 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058314, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[ 33.617935 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105833c, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[ 33.624534 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058350, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[ 33.629442 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058364, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[ 33.631411 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058378, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[ 33.639521 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10583cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.644807 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10583f4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.652596 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058418, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.657471 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058440, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.659813 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058468, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.664393 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058490, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.667216 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10584bc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.671566 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10584e0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.674780 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058508, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.677679 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058530, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.679713 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058558, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.683103 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058580, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.685223 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585a8, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 33.686390 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585ce, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[ 33.688532 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585e2, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[ 33.691156 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10585f6, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[ 33.693935 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105860a, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[ 33.698620 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105861e, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[ 33.700434 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058632, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[ 33.702324 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058646, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[ 33.705709 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105865a, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[ 33.710941 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x105866e, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[ 33.713593 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058682, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[ 33.714553 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x1058696, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[ 33.715944 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586aa, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[ 33.718693 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586be, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[ 33.720233 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586d2, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[ 33.722562 0:296352743448 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x10586e6, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+CHECK repeatable=yes
+===== timing (run 1) =====
+YOLO_TIMING pre=36.00 load=3158.33 infer=8065.08 post=17.52 total=11276.93
+YOLO_TEST_PASSED
+root@starry:~# [6n[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ... done (46.05s)
+EXIT=0

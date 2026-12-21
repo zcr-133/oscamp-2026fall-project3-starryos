@@ -1,0 +1,628 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.58s
+     Running `target/debug/tg-xtask starry app qemu -t musl-dynamic-smoke --arch riscv64`
+[2026-11-30T10:33:32Z INFO  axbuild::context] Workspace root: /workspace
+[2026-11-30T10:33:32Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	musl-dynamic-smoke	arch=riscv64
+syncing image registry from https://raw.githubusercontent.com/rcore-os/tgosimages/refs/heads/main/registry/default.toml...
+image archive verified at /tmp/tgosimages/rootfs-riscv64-alpine.img.tar.xz
+debugfs -w /workspace/target/axbuild/rootfs/.rootfs-extract-ySaBl4/rootfs-riscv64-alpine.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/target/axbuild/rootfs/.rootfs-extract-ySaBl4/rootfs-riscv64-alpine.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+image extracted to /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/musl-dynamic-smoke/runs/rootfs-TAUUZo/rootfs-riscv64-musl-dynamic-smoke.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/musl-dynamic-smoke && bash /workspace/apps/starry/musl-dynamic-smoke/prebuild.sh
+INTERP path: /lib/ld-musl-riscv64.so.1
+debugfs -w /workspace/tmp/axbuild/starry-app/musl-dynamic-smoke/runs/rootfs-TAUUZo/rootfs-riscv64-musl-dynamic-smoke.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-11-30T10:35:13Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/musl-dynamic-smoke/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/musl-dynamic-smoke/qemu-riscv64.toml (timeout=60s)
+  rootfs: /workspace/tmp/axbuild/starry-app/musl-dynamic-smoke/runs/rootfs-TAUUZo/rootfs-riscv64-musl-dynamic-smoke.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/musl-dynamic-smoke/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_LOG=warn
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/virtio-gpu,ax-driver/virtio-input,ax-driver/virtio-net,ax-driver/virtio-socket,ax-runtime/display -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+ Downloading crates ...
+  Downloaded aliasable v0.1.3
+  Downloaded ax-errno v0.6.3
+  Downloaded accessor v0.3.3
+  Downloaded acpi v7.0.0-pre2
+  Downloaded xmas-elf v0.9.1
+  Downloaded bindgen v0.72.1
+  Downloaded convert_case v0.8.0
+  Downloaded darling v0.23.0
+  Downloaded yansi v1.0.1
+  Downloaded combine v4.6.8
+  Downloaded crossbeam v0.8.5
+  Downloaded bit_field v0.10.3
+  Downloaded darling_macro v0.23.0
+  Downloaded pastey v0.2.3
+  Downloaded plain v0.2.3
+  Downloaded flatten_objects v0.2.4
+  Downloaded uguid v2.2.1
+  Downloaded crossbeam-queue v0.3.14
+  Downloaded clang-sys v1.9.1
+  Downloaded crossbeam-skiplist v0.1.3
+  Downloaded num-align v0.1.0
+  Downloaded paste v1.0.15
+  Downloaded bit v0.1.1
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded clear-cache v0.1.3
+  Downloaded lz4_flex v0.14.0
+  Downloaded yaxpeax-arch v0.3.2
+  Downloaded defmt v0.3.100
+  Downloaded cexpr v0.6.0
+  Downloaded darling v0.13.4
+  Downloaded kapi v0.3.0
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded darling_core v0.23.0
+  Downloaded fdt-parser v0.4.19
+  Downloaded glob v0.3.4
+  Downloaded ouroboros_macro v0.18.5
+  Downloaded bitfield-struct v0.13.0
+  Downloaded kmacro-tools v0.3.0
+  Downloaded downcast-rs v2.0.2
+  Downloaded function_name-proc-macro v0.3.0
+  Downloaded managed v0.8.0
+  Downloaded enumn v0.1.14
+  Downloaded heck v0.4.1
+  Downloaded const_fn v0.4.12
+  Downloaded nb v1.1.0
+  Downloaded strum v0.27.2
+  Downloaded portable-atomic-util v0.2.8
+  Downloaded syscalls v0.8.1
+  Downloaded ptr_meta_derive v0.3.2
+  Downloaded shlex v1.3.0
+  Downloaded sbi-rt v0.0.4
+  Downloaded spin v0.9.9
+  Downloaded int-enum v1.2.0
+  Downloaded riscv v0.16.1
+  Downloaded proc-macro2-diagnostics v0.10.1
+  Downloaded libloading v0.8.9
+  Downloaded ringbuf v0.4.8
+  Downloaded kmod-tools v0.3.0
+  Downloaded ptr_meta v0.3.2
+  Downloaded riscv-types v0.1.0
+  Downloaded const-str v1.1.0
+  Downloaded pci_types v0.10.1
+  Downloaded scroll v0.13.0
+  Downloaded darling_macro v0.13.4
+  Downloaded uefi-macros v0.19.0
+  Downloaded ucs2 v0.3.3
+  Downloaded scroll_derive v0.13.2
+  Downloaded strsim v0.10.0
+  Downloaded function_name v0.3.0
+  Downloaded num-derive v0.3.3
+  Downloaded mbarrier v0.1.3
+  Downloaded kprobe v0.6.0
+  Downloaded ddebug v0.5.5
+  Downloaded num_enum v0.7.6
+  Downloaded num_enum_derive v0.7.6
+  Downloaded ouroboros v0.18.5
+  Downloaded strum_macros v0.27.2
+  Downloaded tp-lexer v0.5.5
+  Downloaded kbpf-basic v0.6.0
+  Downloaded printf-compat v0.4.0
+  Downloaded safe-mmio v0.3.2
+  Downloaded tock-registers v0.10.1
+  Downloaded lru v0.16.4
+  Downloaded embedded-hal v1.0.0
+  Downloaded sbi-spec v0.0.9
+  Downloaded prettyplease v0.3.0
+  Downloaded spinning_top v0.3.0
+  Downloaded itertools v0.13.0
+  Downloaded prettyplease v0.2.37
+  Downloaded raw-cpuid v10.7.0
+  Downloaded uefi-raw v0.14.0
+  Downloaded rbpf v0.4.1
+  Downloaded kernel-elf-parser v0.3.4
+  Downloaded goblin v0.10.7
+  Downloaded kbindings v0.3.0
+  Downloaded smoltcp v0.13.1
+  Downloaded static-keys v0.8.2
+  Downloaded axerrno v0.2.2
+  Downloaded kmod-loader v0.3.1
+  Downloaded inherit-methods-macro v0.1.0
+  Downloaded lwprintf-rs v0.3.3
+  Downloaded uefi v0.37.0
+  Downloaded riscv_goldfish v0.1.1
+  Downloaded yaxpeax-x86 v2.2.0
+  Downloaded zero v0.1.3
+  Downloaded zerocopy-derive v0.8.62
+  Downloaded volatile v0.4.6
+  Downloaded xhci v0.9.2
+  Downloaded unicode-xid v0.2.6
+  Downloaded virtio-drivers v0.13.0
+  Downloaded x86_64 v0.15.5
+  Downloaded uluru v3.1.0
+  Downloaded darling_core v0.13.4
+  Downloaded x2apic v0.5.1
+  Downloaded x86 v0.52.0
+    Updating crates.io index
+ Downloading crates ...
+  Downloaded addr2line v0.27.1
+  Downloaded cfg-if v1.0.4
+  Downloaded getopts v0.2.24
+  Downloaded rustc-literal-escaper v0.0.8
+  Downloaded gimli v0.34.0
+  Downloaded libc v0.2.191
+   Compiling compiler_builtins v0.1.160 (/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+   Compiling core v0.0.0 (/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core)
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling thiserror v2.0.21
+   Compiling paste v1.0.15
+   Compiling unicode-segmentation v1.13.3
+   Compiling unicode-xid v0.2.6
+   Compiling heapless v0.9.3
+   Compiling semver v1.0.28
+   Compiling pastey v0.2.3
+   Compiling once_cell v1.21.4
+   Compiling heck v0.5.0
+   Compiling syn v1.0.109
+   Compiling ax-cpu v0.10.3 (/workspace/components/axcpu)
+   Compiling ident_case v1.0.1
+   Compiling autocfg v1.5.1
+   Compiling crossbeam-utils v0.8.23
+   Compiling cpu-local v0.4.3 (/workspace/components/cpu-local)
+   Compiling convert_case v0.10.0
+   Compiling convert_case v0.8.0
+   Compiling ax-percpu v0.4.24 (/workspace/components/percpu/percpu)
+   Compiling zerocopy v0.8.62
+   Compiling anyhow v1.0.104
+   Compiling rustversion v1.0.23
+   Compiling serde_core v1.0.229
+   Compiling serde v1.0.229
+   Compiling strsim v0.11.1
+   Compiling crossbeam-epoch v0.9.21
+   Compiling num-traits v0.2.19
+   Compiling prettyplease v0.3.0
+   Compiling rust_decimal v1.43.0
+   Compiling ax-alloc v0.9.2 (/workspace/memory/ax-alloc)
+   Compiling rockchip-soc v0.4.8 (/workspace/drivers/soc/rockchip/rockchip-soc)
+   Compiling crab-usb v0.12.1 (/workspace/drivers/usb/usb-host)
+   Compiling somehal v0.11.3 (/workspace/platforms/somehal)
+   Compiling ax-driver v0.18.1 (/workspace/drivers/ax-driver)
+   Compiling axplat-dyn v0.10.4 (/workspace/platforms/axplat-dyn)
+   Compiling libc v0.2.190
+   Compiling glob v0.3.4
+   Compiling prettyplease v0.2.37
+   Compiling strsim v0.10.0
+   Compiling fnv v1.0.7
+   Compiling syn v3.0.7
+   Compiling syn v2.0.119
+   Compiling regex-syntax v0.8.11
+   Compiling minimal-lexical v0.2.1
+   Compiling cfg-if v1.0.5
+   Compiling memchr v2.8.3
+   Compiling clang-sys v1.9.1
+   Compiling libloading v0.8.9
+   Compiling bindgen v0.72.1
+   Compiling either v1.19.0
+   Compiling shlex v1.3.0
+   Compiling log v0.4.34
+   Compiling itertools v0.13.0
+   Compiling nom v7.1.3
+   Compiling smoltcp v0.13.1
+   Compiling bitflags v2.13.2
+   Compiling syscalls v0.8.1
+   Compiling scope-local v0.6.5 (/workspace/components/scope-local)
+   Compiling rustc-hash v2.1.3
+   Compiling version_check v0.9.5
+   Compiling proc-macro2-diagnostics v0.10.1
+   Compiling regex-automata v0.4.18
+   Compiling yansi v1.0.1
+   Compiling indoc v2.0.8
+   Compiling ax-errno v0.6.3
+   Compiling axerrno v0.2.2
+   Compiling find-msvc-tools v0.1.14
+   Compiling shlex v2.0.1
+   Compiling heck v0.4.1
+   Compiling ax-tracepoint v0.6.1 (/workspace/components/ax-tracepoint)
+   Compiling cc v1.7.0
+   Compiling function_name-proc-macro v0.3.0
+   Compiling starry-signal v0.10.5 (/workspace/os/StarryOS/signal)
+   Compiling cexpr v0.6.0
+   Compiling starry-kernel v0.12.1 (/workspace/os/StarryOS/kernel)
+   Compiling starryos v0.5.39 (/workspace/os/StarryOS/starryos)
+   Compiling darling_core v0.13.4
+   Compiling regex v1.13.1
+   Compiling darling_core v0.23.0
+   Compiling num-derive v0.3.3
+   Compiling thiserror-impl v2.0.21
+   Compiling async-trait v0.1.92
+   Compiling ax-crate-interface v0.5.8 (/workspace/components/crate_interface)
+   Compiling derive_more-impl v2.1.1
+   Compiling trait-ffi-macros v0.4.0 (/workspace/components/trait-ffi/trait-ffi-macros)
+   Compiling bytemuck_derive v1.12.1
+   Compiling enum_dispatch v0.3.13
+   Compiling strum_macros v0.27.2
+   Compiling zerocopy-derive v0.8.62
+   Compiling ax-percpu-macros v0.4.12 (/workspace/components/percpu/percpu_macros)
+   Compiling rdrive-macros v0.4.3 (/workspace/drivers/rdrive-macros)
+   Compiling num_enum_derive v0.7.6
+   Compiling serde_derive v1.0.229
+   Compiling ax-plat-macros v0.3.10 (/workspace/platforms/ax-plat-macros)
+   Compiling enumn v0.1.14
+   Compiling someboot v0.7.2 (/workspace/platforms/someboot)
+   Compiling darling_macro v0.13.4
+   Compiling ax-ctor-bare-macros v0.4.10 (/workspace/components/ctor_bare/ctor_bare_macros)
+   Compiling darling v0.13.4
+   Compiling inherit-methods-macro v0.1.0
+   Compiling kmacro-tools v0.3.0
+   Compiling scroll_derive v0.13.2
+   Compiling int-enum v1.2.0
+   Compiling ouroboros_macro v0.18.5
+   Compiling strum_macros v0.28.0
+   Compiling bitfield-struct v0.13.0
+   Compiling darling_macro v0.23.0
+   Compiling darling v0.23.0
+   Compiling somehal-macros v0.1.7 (/workspace/platforms/somehal-macros)
+   Compiling ax-config v0.1.0 (/workspace/components/ax-config)
+   Compiling ax-hal v0.8.4 (/workspace/os/arceos/modules/axhal)
+   Compiling ax-runtime v0.13.5 (/workspace/os/arceos/modules/axruntime)
+   Compiling ax-posix-api v0.6.8 (/workspace/os/arceos/api/arceos_posix_api)
+   Compiling lwprintf-rs v0.3.3
+   Compiling alloc v0.0.0 (/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc)
+   Compiling byteorder v1.5.0
+   Compiling derive_more v2.1.1
+   Compiling ax-sync v0.6.0 (/workspace/os/arceos/modules/axsync)
+   Compiling stable_deref_trait v1.2.1
+   Compiling scopeguard v1.2.0
+   Compiling tock-registers v0.10.1
+   Compiling ax-lazyinit v0.5.1 (/workspace/components/ax-lazyinit)
+   Compiling rdif-def v0.4.1 (/workspace/drivers/interface/rdif-def)
+   Compiling lock_api v0.4.14
+   Compiling rdif-base v0.9.1 (/workspace/drivers/interface/rdif-base)
+   Compiling mbarrier v0.1.3
+   Compiling trait-ffi v0.3.1 (/workspace/components/trait-ffi/trait-ffi)
+   Compiling dma-api v0.10.2 (/workspace/memory/dma-api)
+   Compiling num-align v0.1.0
+   Compiling bit_field v0.10.3
+   Compiling hash32 v0.3.1
+   Compiling ax-memory-addr v0.7.1 (/workspace/memory/memory_addr)
+   Compiling irq-framework v0.5.0 (/workspace/components/irq-framework)
+   Compiling critical-section v1.2.0
+   Compiling embedded-hal v1.0.0
+   Compiling riscv-types v0.1.0
+   Compiling bytemuck v1.25.2
+   Compiling mmio-api v0.3.1 (/workspace/memory/mmio-api)
+   Compiling riscv v0.16.1
+   Compiling pci_types v0.10.1
+   Compiling smallvec v1.16.3
+   Compiling pin-project-lite v0.2.17
+   Compiling spinning_top v0.3.0
+   Compiling futures-core v0.3.34
+   Compiling static_assertions v1.1.0
+   Compiling slab v0.4.12
+   Compiling strum v0.27.2
+   Compiling futures-sink v0.3.34
+   Compiling acpi v7.0.0-pre2
+   Compiling rdif-pcie v0.3.1 (/workspace/drivers/interface/rdif-pcie)
+   Compiling rdif-msi v0.3.1 (/workspace/drivers/interface/rdif-msi)
+   Compiling rdif-clk v0.5.7 (/workspace/drivers/interface/rdif-clk)
+   Compiling futures-task v0.3.34
+   Compiling futures-channel v0.3.34
+   Compiling pcie v0.7.1 (/workspace/drivers/pci/pcie)
+   Compiling futures-util v0.3.34
+   Compiling rdif-reset v0.2.1 (/workspace/drivers/interface/rdif-reset)
+   Compiling rdif-iommu v0.1.0 (/workspace/drivers/interface/rdif-iommu)
+   Compiling rdif-power v0.9.1 (/workspace/drivers/interface/rdif-power)
+   Compiling futures-io v0.3.34
+   Compiling rdif-intc v0.16.1 (/workspace/drivers/interface/rdif-intc)
+   Compiling page-table-generic v0.9.1 (/workspace/memory/page-table-generic)
+   Compiling fdt-raw v0.3.0
+   Compiling sbi-spec v0.0.9
+   Compiling arrayvec v0.7.8
+   Compiling rdif-block v0.13.2 (/workspace/drivers/interface/rdif-block)
+   Compiling fdt-edit v0.2.3
+   Compiling sbi-rt v0.0.4
+   Compiling rdif-serial v0.10.1 (/workspace/drivers/interface/rdif-serial)
+   Compiling num_enum v0.7.6
+   Compiling const-str v1.1.0
+   Compiling ranges-ext v0.6.4 (/workspace/memory/ranges-ext)
+   Compiling crossbeam-queue v0.3.14
+   Compiling some-serial v0.7.8 (/workspace/drivers/serial/some-serial)
+   Compiling rdif-pinctrl v0.2.1 (/workspace/drivers/interface/rdif-pinctrl)
+   Compiling rdif-gpu v0.1.0 (/workspace/drivers/interface/rdif-gpu)
+   Compiling rdif-pwm v0.2.0 (/workspace/drivers/interface/rdif-pwm)
+   Compiling buddy-slab-allocator v0.6.1 (/workspace/memory/buddy-slab-allocator)
+   Compiling foldhash v0.2.0
+   Compiling utf8-width v0.1.9
+   Compiling rdrive v0.25.0 (/workspace/drivers/rdrive)
+   Compiling accessor v0.3.3
+   Compiling zeroize v1.9.1
+   Compiling xhci v0.9.2
+   Compiling rdif-eth v0.6.0 (/workspace/drivers/interface/rdif-eth)
+   Compiling byte-unit v5.2.6
+   Compiling rdif-display v0.5.0 (/workspace/drivers/interface/rdif-display)
+   Compiling crossbeam v0.8.5
+   Compiling kernutil v0.3.1 (/workspace/components/kernutil)
+   Compiling crossbeam-skiplist v0.1.3
+   Compiling rdif-input v0.3.1 (/workspace/drivers/interface/rdif-input)
+   Compiling nb v1.1.0
+   Compiling sg200x-pwm v0.1.0 (/workspace/drivers/pwm/sg200x-pwm)
+   Compiling rockchip-pwm v0.2.0 (/workspace/drivers/pwm/rockchip-pwm)
+   Compiling futures v0.3.34
+   Compiling usb-if v0.8.0 (/workspace/drivers/usb/usb-if)
+   Compiling rd-net v0.3.3 (/workspace/drivers/net/rd-net)
+   Compiling nvme-driver v0.8.2 (/workspace/drivers/blk/nvme-driver)
+   Compiling ax-plat v0.15.0 (/workspace/platforms/ax-plat)
+   Compiling axklib v0.9.1 (/workspace/components/axklib)
+   Compiling cv181x-clock v0.1.0 (/workspace/drivers/soc/cv181x-clock)
+   Compiling rdif-vsock v0.3.0 (/workspace/drivers/interface/rdif-vsock)
+   Compiling ax-riscv-plic v0.4.9 (/workspace/drivers/intc/riscv_plic)
+   Compiling riscv_goldfish v0.1.1
+   Compiling axbacktrace v0.4.12 (/workspace/components/axbacktrace)
+   Compiling safe-mmio v0.3.2
+   Compiling ax-linked-list-r4l v0.5.7 (/workspace/components/linked_list_r4l)
+   Compiling equivalent v1.0.2
+   Compiling fdt-parser v0.4.19
+   Compiling allocator-api2 v0.2.21
+   Compiling ax-sched v0.5.11 (/workspace/components/axsched)
+   Compiling virtio-drivers v0.13.0
+   Compiling ax-task v0.8.4 (/workspace/components/ax-task)
+   Compiling linux-raw-sys v0.12.1
+   Compiling hashbrown v0.16.1
+   Compiling event-listener v5.4.2
+   Compiling ax-io v0.7.2 (/workspace/components/axio)
+   Compiling event-listener-strategy v0.5.4
+   Compiling ppv-lite86 v0.2.21
+   Compiling concurrent-queue v2.5.0
+   Compiling ax-memory-set v0.8.0 (/workspace/memory/memory_set)
+   Compiling atomic-waker v1.1.2
+   Compiling rand_core v0.6.4
+   Compiling bitflags v1.3.2
+   Compiling adler2 v2.0.1
+   Compiling managed v0.8.0
+   Compiling axpoll v0.7.0 (/workspace/components/axpoll)
+   Compiling rand_chacha v0.3.1
+   Compiling miniz_oxide v0.9.1
+   Compiling ax-block v0.1.0 (/workspace/fs/ax-block)
+   Compiling axpoll-set v0.1.1 (/workspace/components/axpoll-set)
+   Compiling axfs-ng-vfs v0.8.1 (/workspace/fs/axfs-ng-vfs)
+   Compiling async-channel v2.5.0
+   Compiling lru v0.16.4
+   Compiling ringbuf v0.4.8
+   Compiling rsext4 v0.9.2 (/workspace/fs/rsext4)
+   Compiling axpanic v0.1.1 (/workspace/components/axpanic)
+   Compiling virtio-gpu v0.1.0 (/workspace/drivers/gpu/virtio-gpu)
+   Compiling itertools v0.14.0
+   Compiling ax-log v0.6.1 (/workspace/os/arceos/modules/axlog)
+   Compiling chrono v0.4.45
+   Compiling rdif-cpufreq v0.1.0 (/workspace/drivers/interface/rdif-cpufreq)
+   Compiling bitmaps v3.2.1
+   Compiling ax-ctor-bare v0.4.10 (/workspace/components/ctor_bare/ctor_bare)
+   Compiling printf-compat v0.4.0
+   Compiling ax-cpumask v0.4.1 (/workspace/components/cpumask)
+   Compiling ax-input v0.7.0 (/workspace/os/arceos/modules/axinput)
+   Compiling hashbrown v0.17.1
+   Compiling kbindings v0.3.0
+   Compiling spin v0.9.9
+   Compiling drm-kapi v0.1.0 (/workspace/components/drm-kapi)
+   Compiling ax-gpu v0.1.0 (/workspace/os/arceos/modules/axgpu)
+   Compiling ax-mm v0.8.4 (/workspace/os/arceos/modules/axmm)
+   Compiling ax-fs-ng v0.11.2 (/workspace/fs/ax-fs-ng)
+   Compiling ax-ipi v0.6.5 (/workspace/os/arceos/modules/axipi)
+   Compiling ax-net v0.13.6 (/workspace/net/ax-net)
+   Compiling kmod-tools v0.3.0
+   Compiling lru v0.18.5
+   Compiling flatten_objects v0.2.4
+   Compiling scroll v0.13.0
+   Compiling rand_core v0.10.1
+   Compiling plain v0.2.3
+   Compiling zero v0.1.3
+   Compiling xmas-elf v0.9.1
+   Compiling goblin v0.10.7
+   Compiling chacha20 v0.10.2
+   Compiling kapi v0.3.0
+   Compiling kdrm-core v0.1.0 (/workspace/components/kdrm-core)
+   Compiling combine v4.6.8
+   Compiling starry-vm v0.6.0 (/workspace/os/StarryOS/vm)
+   Compiling function_name v0.3.0
+   Compiling tp-lexer v0.5.5
+   Compiling static-keys v0.8.2
+   Compiling aliasable v0.1.3
+   Compiling ouroboros v0.18.5
+   Compiling ddebug v0.5.5
+   Compiling kmod-loader v0.3.1
+   Compiling rand v0.10.3
+   Compiling kernel-elf-parser v0.3.4
+   Compiling kbpf-basic v0.6.0
+   Compiling ax-display v0.7.0 (/workspace/os/arceos/modules/axdisplay)
+   Compiling usb-serial v0.1.4 (/workspace/drivers/usb/usb-serial)
+   Compiling uluru v3.1.0
+   Compiling kprobe v0.6.0
+   Compiling ax-cgroup v0.3.0 (/workspace/components/ax-cgroup)
+   Compiling ax-api v0.8.6 (/workspace/os/arceos/api/arceos_api)
+   Compiling rbpf v0.4.1
+   Compiling ax-drm v0.1.0 (/workspace/os/arceos/modules/axdrm)
+   Compiling axhvc v0.5.1 (/workspace/virtualization/axhvc)
+   Compiling lz4_flex v0.14.0
+   Compiling strum v0.28.0
+   Compiling downcast-rs v2.0.2
+   Compiling ax-std v0.7.5 (/workspace/os/arceos/ulib/axstd)
+    Finished `release` profile [optimized] target(s) in 8m 44s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/musl-dynamic-smoke/build-riscv64gc-unknown-none-elf.toml ... done (526.49s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (542.20s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (644.49ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.symbols_kernel.axks.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 512M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/musl-dynamic-smoke/runs/rootfs-TAUUZo/rootfs-riscv64-musl-dynamic-smoke.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x000000009fe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080adb000 (8.86 MiB)
+  Free   0x00000080adb000 - 0x00000090200000 (247.14 MiB)
+  Rsv    0x00000090200000 - 0x00000090678000 (4.47 MiB)
+  Free   0x00000090678000 - 0x000000a0000000 (249.53 MiB)
+Initialize RAM allocator: 0x80adb000..0x90200000
+Reserving CPU-local areas
+CPU-local area stride: 0x41000 bytes
+Total CPU-local allocation: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x80adb000..0x80ade000, current: 0x80ade000
+Flushed RAM used range to memory map: 0x80ade000..0x80b1f000, current: 0x80b1f000
+CPU-local areas allocated at 0x80ade000 - 0x80b1f000
+Mapping early memory regions...
+Ram                 : [0x0000000080000000, 0x00000000a0000000) -> [0x0000000080000000, 0x00000000a0000000) (512 MiB)
+Ram                 : [0xffffffc080000000, 0xffffffc0a0000000) -> [0x0000000080000000, 0x00000000a0000000) (512 MiB)
+KImage              : [0xffffffff80000000, 0xffffffff80a00000) -> [0x0000000080200000, 0x0000000080c00000) (10 MiB)
+PerCpu              : [0xffffffe080ade000, 0xffffffe080b1f000) -> [0x0000000080ade000, 0x0000000080b1f000) (260 KiB)
+Boot page table at physical address: 0x80b1f000
+MMU Entry point at physical address: 0x8020444c
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff8000444c, sp=0xffffffe080b1f000
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080adb000 (8.86 MiB)
+  Rsv    0x00000080adb000 - 0x00000080ade000 (12 KiB)
+  PerCPU 0x00000080ade000 - 0x00000080b1f000 (260 KiB)
+  Boot   0x00000080b1f000 - 0x00000080d2a000 (2.04 MiB)
+  Free   0x00000080d2a000 - 0x00000090200000 (244.84 MiB)
+  Rsv    0x00000090200000 - 0x00000090678000 (4.47 MiB)
+  Free   0x00000090678000 - 0x000000a0000000 (249.53 MiB)
+Jumping to main entry point at 0xffffffff80300c54 with SP 0xffffffe080b1f000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-11-30 10:44:26.085381200 UTC
+
+[37m[  0.753644 0:4294967296 [37max_gpu:128] [33mNo GPU device found[m[m
+[37m[  0.820454 0:4294967307 [37max_net::service:1099] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.824590 0:4294967307 [37max_net::service:1101] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  0.828677 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/dynamic-test.sh
+dynamic musl test OK
+DYNAMIC_MUSL_TEST_DONE RC=0
+root@starry:~# [6n[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ... done (26.89s)
+EXIT=0

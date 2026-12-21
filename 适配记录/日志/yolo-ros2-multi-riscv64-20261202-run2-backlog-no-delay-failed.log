@@ -1,0 +1,1694 @@
+    Updating `tuna` index
+ Downloading crates ...
+  Downloaded rustls-native-certs v0.8.4 (registry `tuna`)
+  Downloaded addr2line v0.26.1 (registry `tuna`)
+  Downloaded time-core v0.1.9 (registry `tuna`)
+  Downloaded scopeguard v1.2.0 (registry `tuna`)
+  Downloaded serde_repr v0.1.21 (registry `tuna`)
+  Downloaded siphasher v1.0.4 (registry `tuna`)
+  Downloaded tower-layer v0.3.3 (registry `tuna`)
+  Downloaded strsim v0.11.1 (registry `tuna`)
+  Downloaded sha1 v0.10.7 (registry `tuna`)
+  Downloaded sync_wrapper v1.0.2 (registry `tuna`)
+  Downloaded uncased v0.9.10 (registry `tuna`)
+  Downloaded try-lock v0.2.5 (registry `tuna`)
+  Downloaded signal-hook-mio v0.2.5 (registry `tuna`)
+  Downloaded strum v0.28.0 (registry `tuna`)
+  Downloaded tower-service v0.3.3 (registry `tuna`)
+  Downloaded unicode-truncate v2.0.1 (registry `tuna`)
+  Downloaded chacha20 v0.10.2 (registry `tuna`)
+  Downloaded same-file v1.0.6 (registry `tuna`)
+  Downloaded tokio-macros v2.7.2 (registry `tuna`)
+  Downloaded cipher v0.5.2 (registry `tuna`)
+  Downloaded sha1 v0.11.0 (registry `tuna`)
+  Downloaded stable_deref_trait v1.2.1 (registry `tuna`)
+  Downloaded serde_urlencoded v0.7.1 (registry `tuna`)
+  Downloaded subtle v2.6.1 (registry `tuna`)
+  Downloaded simd-adler32 v0.3.10 (registry `tuna`)
+  Downloaded stacker v0.1.25 (registry `tuna`)
+  Downloaded serde_spanned v1.1.2 (registry `tuna`)
+  Downloaded signal-hook-registry v1.4.8 (registry `tuna`)
+  Downloaded simdutf8 v0.1.5 (registry `tuna`)
+  Downloaded strum_macros v0.28.0 (registry `tuna`)
+  Downloaded synstructure v0.14.0 (registry `tuna`)
+  Downloaded thiserror v1.0.69 (registry `tuna`)
+  Downloaded thiserror v2.0.21 (registry `tuna`)
+  Downloaded unicase v2.10.0 (registry `tuna`)
+  Downloaded shlex v2.0.1 (registry `tuna`)
+  Downloaded sha2 v0.10.9 (registry `tuna`)
+  Downloaded thiserror-impl v2.0.21 (registry `tuna`)
+  Downloaded tinystr v0.8.4 (registry `tuna`)
+  Downloaded toml_datetime v0.7.5+spec-1.1.0 (registry `tuna`)
+  Downloaded uboot-shell v0.2.10 (registry `tuna`)
+  Downloaded static_assertions v1.1.0 (registry `tuna`)
+  Downloaded toml_writer v1.1.3+spec-1.1.0 (registry `tuna`)
+  Downloaded termios v0.3.3 (registry `tuna`)
+  Downloaded tftpd v0.5.3 (registry `tuna`)
+  Downloaded thiserror-impl v1.0.69 (registry `tuna`)
+  Downloaded tokio-tungstenite v0.28.0 (registry `tuna`)
+  Downloaded toml_datetime v1.1.2+spec-1.1.0 (registry `tuna`)
+  Downloaded unescaper v0.1.10 (registry `tuna`)
+  Downloaded tokio-rustls v0.26.6 (registry `tuna`)
+  Downloaded serde_derive_internals v0.30.0 (registry `tuna`)
+  Downloaded serde_path_to_error v0.1.20 (registry `tuna`)
+  Downloaded slab v0.4.12 (registry `tuna`)
+  Downloaded secret-service v5.2.0 (registry `tuna`)
+  Downloaded terminfo v0.9.0 (registry `tuna`)
+  Downloaded rustversion v1.0.23 (registry `tuna`)
+  Downloaded tempfile v3.27.0 (registry `tuna`)
+  Downloaded toml_parser v1.1.5+spec-1.1.0 (registry `tuna`)
+  Downloaded tokio-serial v5.5.0 (registry `tuna`)
+  Downloaded rustls-pki-types v1.15.1 (registry `tuna`)
+  Downloaded sha2 v0.11.0 (registry `tuna`)
+  Downloaded typed-arena v2.0.2 (registry `tuna`)
+  Downloaded tracing-attributes v0.1.31 (registry `tuna`)
+  Downloaded ucd-trie v0.1.7 (registry `tuna`)
+  Downloaded twox-hash v2.1.5 (registry `tuna`)
+  Downloaded unicode-ident v1.0.26 (registry `tuna`)
+  Downloaded num-integer v0.1.47 (registry `tuna`)
+  Downloaded chrono v0.4.45 (registry `tuna`)
+  Downloaded clap v4.6.7 (registry `tuna`)
+  Downloaded darling_macro v0.21.3 (registry `tuna`)
+  Downloaded clap_derive v4.6.7 (registry `tuna`)
+  Downloaded crypto-common v0.1.7 (registry `tuna`)
+  Downloaded fixedbitset v0.4.2 (registry `tuna`)
+  Downloaded schemars_derive v1.2.2 (registry `tuna`)
+  Downloaded semver v1.0.28 (registry `tuna`)
+  Downloaded serde_derive v1.0.229 (registry `tuna`)
+  Downloaded ryu v1.0.23 (registry `tuna`)
+  Downloaded socket2 v0.6.5 (registry `tuna`)
+  Downloaded tinyvec v1.13.3 (registry `tuna`)
+  Downloaded serde_core v1.0.229 (registry `tuna`)
+  Downloaded signal-hook v0.3.18 (registry `tuna`)
+  Downloaded smallvec v1.16.3 (registry `tuna`)
+  Downloaded tar v0.4.46 (registry `tuna`)
+  Downloaded toml v0.9.12+spec-1.1.0 (registry `tuna`)
+  Downloaded toml v1.1.8+spec-1.1.0 (registry `tuna`)
+  Downloaded toml_edit v0.25.17+spec-1.1.0 (registry `tuna`)
+  Downloaded tracing-core v0.1.36 (registry `tuna`)
+  Downloaded rustls-platform-verifier v0.7.1 (registry `tuna`)
+  Downloaded rustls-webpki v0.103.15 (registry `tuna`)
+  Downloaded serde v1.0.229 (registry `tuna`)
+  Downloaded serialport v4.10.1 (registry `tuna`)
+  Downloaded termina v0.3.3 (registry `tuna`)
+  Downloaded tungstenite v0.28.0 (registry `tuna`)
+  Downloaded darling_core v0.21.3 (registry `tuna`)
+  Downloaded typenum v1.20.1 (registry `tuna`)
+  Downloaded schemars v1.2.2 (registry `tuna`)
+  Downloaded tower v0.5.3 (registry `tuna`)
+  Downloaded unicode-segmentation v1.13.3 (registry `tuna`)
+  Downloaded num_threads v0.1.7 (registry `tuna`)
+  Downloaded ruzstd v0.8.3 (registry `tuna`)
+  Downloaded rustls v0.23.45 (registry `tuna`)
+  Downloaded clap_lex v1.1.1 (registry `tuna`)
+  Downloaded colorchoice v1.0.5 (registry `tuna`)
+  Downloaded cursive_core v0.4.7 (registry `tuna`)
+  Downloaded colored v3.1.1 (registry `tuna`)
+  Downloaded tokio-util v0.7.20 (registry `tuna`)
+  Downloaded compact_str v0.9.1 (registry `tuna`)
+  Downloaded serde_json v1.0.152 (registry `tuna`)
+  Downloaded tower-http v0.6.11 (registry `tuna`)
+  Downloaded rustix v0.38.44 (registry `tuna`)
+  Downloaded syn v1.0.109 (registry `tuna`)
+  Downloaded rustix v1.1.5 (registry `tuna`)
+  Downloaded time v0.3.55 (registry `tuna`)
+  Downloaded syn v2.0.119 (registry `tuna`)
+  Downloaded syn v3.0.7 (registry `tuna`)
+  Downloaded termwiz v0.23.3 (registry `tuna`)
+  Downloaded tracing v0.1.44 (registry `tuna`)
+  Downloaded openssl-probe v0.2.1 (registry `tuna`)
+  Downloaded ostool-serial v0.2.0 (registry `tuna`)
+  Downloaded parking_lot v0.12.5 (registry `tuna`)
+  Downloaded tokio v1.53.2 (registry `tuna`)
+  Downloaded clap_builder v4.6.7 (registry `tuna`)
+  Downloaded cpufeatures v0.3.1 (registry `tuna`)
+  Downloaded ctutils v0.4.3 (registry `tuna`)
+  Downloaded ostool v0.32.0 (registry `tuna`)
+  Downloaded pest_meta v2.9.3 (registry `tuna`)
+  Downloaded phf_macros v0.11.3 (registry `tuna`)
+  Downloaded pkg-config v0.3.34 (registry `tuna`)
+  Downloaded console v0.16.6 (registry `tuna`)
+  Downloaded crc v3.4.0 (registry `tuna`)
+  Downloaded digest v0.11.3 (registry `tuna`)
+  Downloaded powerfmt v0.2.1 (registry `tuna`)
+  Downloaded psm v0.1.24 (registry `tuna`)
+  Downloaded quote v1.0.47 (registry `tuna`)
+  Downloaded rand_chacha v0.3.1 (registry `tuna`)
+  Downloaded rand_core v0.10.1 (registry `tuna`)
+  Downloaded ratatui-crossterm v0.1.2 (registry `tuna`)
+  Downloaded rust_decimal v1.43.0 (registry `tuna`)
+  Downloaded unicode-width v0.1.14 (registry `tuna`)
+  Downloaded utf8parse v0.2.2 (registry `tuna`)
+  Downloaded uuid v1.28.0 (registry `tuna`)
+  Downloaded wezterm-bidi v0.2.3 (registry `tuna`)
+  Downloaded wezterm-dynamic-derive v0.1.1 (registry `tuna`)
+  Downloaded writeable v0.6.4 (registry `tuna`)
+  Downloaded xattr v1.6.1 (registry `tuna`)
+  Downloaded zbus v5.19.0 (registry `tuna`)
+  Downloaded zbus-secret-service-keyring-store v1.0.1 (registry `tuna`)
+  Downloaded zbus_macros v5.19.0 (registry `tuna`)
+  Downloaded zbus_names v4.3.4 (registry `tuna`)
+  Downloaded zcheapstr v1.1.0 (registry `tuna`)
+  Downloaded zerofrom v0.1.8 (registry `tuna`)
+  Downloaded zerofrom-derive v0.1.8 (registry `tuna`)
+  Downloaded async-process v2.5.0 (registry `tuna`)
+  Downloaded zerocopy v0.8.62 (registry `tuna`)
+  Downloaded async-trait v0.1.92 (registry `tuna`)
+  Downloaded atomic v0.6.1 (registry `tuna`)
+  Downloaded atomic-waker v1.1.2 (registry `tuna`)
+  Downloaded autocfg v1.5.1 (registry `tuna`)
+  Downloaded block-buffer v0.10.4 (registry `tuna`)
+  Downloaded block-buffer v0.12.1 (registry `tuna`)
+  Downloaded castaway v0.2.4 (registry `tuna`)
+  Downloaded cbc v0.2.1 (registry `tuna`)
+  Downloaded env_filter v2.0.0 (registry `tuna`)
+  Downloaded cpubits v0.1.1 (registry `tuna`)
+  Downloaded cpufeatures v0.2.17 (registry `tuna`)
+  Downloaded crypto-common v0.2.2 (registry `tuna`)
+  Downloaded cursive-macros v0.1.0 (registry `tuna`)
+  Downloaded darling_macro v0.24.1 (registry `tuna`)
+  Downloaded defmt-parser v1.0.0 (registry `tuna`)
+  Downloaded device_tree v1.1.0 (registry `tuna`)
+  Downloaded dunce v1.0.5 (registry `tuna`)
+  Downloaded endi v1.1.1 (registry `tuna`)
+  Downloaded fnv v1.0.7 (registry `tuna`)
+  Downloaded cargo_metadata v0.23.1 (registry `tuna`)
+  Downloaded cfg-if v1.0.5 (registry `tuna`)
+  Downloaded http-range-header v0.4.2 (registry `tuna`)
+  Downloaded icu_locale_core v2.3.0 (registry `tuna`)
+  Downloaded aws-lc-rs v1.18.1 (registry `tuna`)
+  Downloaded cfg_aliases v0.2.2 (registry `tuna`)
+  Downloaded httparse v1.10.1 (registry `tuna`)
+  Downloaded httpboot-protocol v0.6.0 (registry `tuna`)
+  Downloaded icu_collections v2.3.0 (registry `tuna`)
+  Downloaded hashbrown v0.16.1 (registry `tuna`)
+  Downloaded inout v0.2.2 (registry `tuna`)
+  Downloaded cc v1.7.0 (registry `tuna`)
+  Downloaded indicatif v0.18.6 (registry `tuna`)
+  Downloaded indoc v2.0.8 (registry `tuna`)
+  Downloaded jkconfig v0.2.5 (registry `tuna`)
+  Downloaded keyring-core v1.0.0 (registry `tuna`)
+  Downloaded lab v0.11.0 (registry `tuna`)
+  Downloaded lazy_static v1.5.1 (registry `tuna`)
+  Downloaded litrs v1.0.0 (registry `tuna`)
+  Downloaded mac_address v1.2.1 (registry `tuna`)
+  Downloaded mime v0.3.17 (registry `tuna`)
+  Downloaded lock_api v0.4.14 (registry `tuna`)
+  Downloaded filedescriptor v0.8.3 (registry `tuna`)
+  Downloaded form_urlencoded v1.2.2 (registry `tuna`)
+  Downloaded document-features v0.2.12 (registry `tuna`)
+  Downloaded dyn-clone v1.0.20 (registry `tuna`)
+  Downloaded enum-map-derive v0.17.0 (registry `tuna`)
+  Downloaded event-listener-strategy v0.5.4 (registry `tuna`)
+  Downloaded futures-core v0.3.34 (registry `tuna`)
+  Downloaded enumflags2_derive v0.7.12 (registry `tuna`)
+  Downloaded futures-io v0.3.34 (registry `tuna`)
+  Downloaded lzma-sys v0.1.20 (registry `tuna`)
+  Downloaded parking v2.2.1 (registry `tuna`)
+  Downloaded parking_lot_core v0.9.12 (registry `tuna`)
+  Downloaded percent-encoding v2.3.2 (registry `tuna`)
+  Downloaded phf_shared v0.11.3 (registry `tuna`)
+  Downloaded piper v0.2.5 (registry `tuna`)
+  Downloaded rand v0.8.8 (registry `tuna`)
+  Downloaded rand_chacha v0.9.0 (registry `tuna`)
+  Downloaded rand_core v0.6.4 (registry `tuna`)
+  Downloaded rand_core v0.9.5 (registry `tuna`)
+  Downloaded rand_pcg v0.10.2 (registry `tuna`)
+  Downloaded ratatui v0.30.2 (registry `tuna`)
+  Downloaded wezterm-dynamic v0.2.1 (registry `tuna`)
+  Downloaded pin-project-lite v0.2.17 (registry `tuna`)
+  Downloaded rand v0.9.5 (registry `tuna`)
+  Downloaded rand v0.10.3 (registry `tuna`)
+  Downloaded winnow v1.0.4 (registry `tuna`)
+  Downloaded xi-unicode v0.3.0 (registry `tuna`)
+  Downloaded xz2 v0.1.7 (registry `tuna`)
+  Downloaded yoke-derive v0.8.4 (registry `tuna`)
+  Downloaded yoke v0.8.3 (registry `tuna`)
+  Downloaded ahash v0.8.12 (registry `tuna`)
+  Downloaded async-recursion v1.2.0 (registry `tuna`)
+  Downloaded bit-set v0.5.3 (registry `tuna`)
+  Downloaded concurrent-queue v2.5.0 (registry `tuna`)
+  Downloaded const-oid v0.10.2 (registry `tuna`)
+  Downloaded crc-catalog v2.5.0 (registry `tuna`)
+  Downloaded defmt-macros v1.1.1 (registry `tuna`)
+  Downloaded fallible-iterator v0.3.0 (registry `tuna`)
+  Downloaded convert_case v0.10.0 (registry `tuna`)
+  Downloaded core_detect v1.0.0 (registry `tuna`)
+  Downloaded critical-section v1.2.0 (registry `tuna`)
+  Downloaded csscolorparser v0.6.2 (registry `tuna`)
+  Downloaded digest v0.10.7 (registry `tuna`)
+  Downloaded displaydoc v0.2.7 (registry `tuna`)
+  Downloaded either v1.19.0 (registry `tuna`)
+  Downloaded enumset_derive v0.15.0 (registry `tuna`)
+  Downloaded env_logger v0.11.11 (registry `tuna`)
+  Downloaded filetime v0.2.29 (registry `tuna`)
+  Downloaded find-msvc-tools v0.1.14 (registry `tuna`)
+  Downloaded fitimage v0.1.7 (registry `tuna`)
+  Downloaded futures-executor v0.3.34 (registry `tuna`)
+  Downloaded data-encoding v2.11.1 (registry `tuna`)
+  Downloaded deranged v0.5.8 (registry `tuna`)
+  Downloaded enum-map v2.7.3 (registry `tuna`)
+  Downloaded enum_dispatch v0.3.13 (registry `tuna`)
+  Downloaded enumflags2 v0.7.12 (registry `tuna`)
+  Downloaded enumset v1.1.14 (registry `tuna`)
+  Downloaded equivalent v1.0.2 (registry `tuna`)
+  Downloaded errno v0.3.14 (registry `tuna`)
+  Downloaded fastrand v2.5.0 (registry `tuna`)
+  Downloaded fdt-edit v0.2.3 (registry `tuna`)
+  Downloaded foldhash v0.2.0 (registry `tuna`)
+  Downloaded fs_extra v1.3.0 (registry `tuna`)
+  Downloaded cmake v0.1.58 (registry `tuna`)
+  Downloaded cmov v0.5.4 (registry `tuna`)
+  Downloaded defmt v1.1.1 (registry `tuna`)
+  Downloaded event-listener v5.4.2 (registry `tuna`)
+  Downloaded async-io v2.6.0 (registry `tuna`)
+  Downloaded async-lock v3.4.2 (registry `tuna`)
+  Downloaded base64 v0.23.1 (registry `tuna`)
+  Downloaded byte-unit v5.2.6 (registry `tuna`)
+  Downloaded heck v0.5.0 (registry `tuna`)
+  Downloaded hybrid-array v0.4.15 (registry `tuna`)
+  Downloaded iana-time-zone v0.1.65 (registry `tuna`)
+  Downloaded icu_properties_data v2.3.0 (registry `tuna`)
+  Downloaded idna_adapter v1.2.2 (registry `tuna`)
+  Downloaded ipnet v2.12.2 (registry `tuna`)
+  Downloaded is_terminal_polyfill v1.70.2 (registry `tuna`)
+  Downloaded kasuari v0.4.12 (registry `tuna`)
+  Downloaded crc32fast v1.5.2 (registry `tuna`)
+  Downloaded cursive v0.21.1 (registry `tuna`)
+  Downloaded darling v0.21.3 (registry `tuna`)
+  Downloaded fatfs v0.3.6 (registry `tuna`)
+  Downloaded fdt-raw v0.3.0 (registry `tuna`)
+  Downloaded fs4 v1.1.0 (registry `tuna`)
+  Downloaded futures v0.3.34 (registry `tuna`)
+  Downloaded futures-channel v0.3.34 (registry `tuna`)
+  Downloaded futures-lite v2.6.1 (registry `tuna`)
+  Downloaded libudev v0.3.0 (registry `tuna`)
+  Downloaded cpp_demangle v0.5.1 (registry `tuna`)
+  Downloaded crossbeam-channel v0.5.17 (registry `tuna`)
+  Downloaded crossbeam-utils v0.8.23 (registry `tuna`)
+  Downloaded crossterm v0.28.1 (registry `tuna`)
+  Downloaded crossterm v0.29.0 (registry `tuna`)
+  Downloaded darling v0.24.1 (registry `tuna`)
+  Downloaded darling_core v0.24.1 (registry `tuna`)
+  Downloaded derive_more v2.1.1 (registry `tuna`)
+  Downloaded derive_more-impl v2.1.1 (registry `tuna`)
+  Downloaded euclid v0.22.14 (registry `tuna`)
+  Downloaded fancy-regex v0.11.0 (registry `tuna`)
+  Downloaded figment v0.10.19 (registry `tuna`)
+  Downloaded finl_unicode v1.5.0 (registry `tuna`)
+  Downloaded flate2 v1.1.10 (registry `tuna`)
+  Downloaded encoding_rs v0.8.42 (registry `tuna`)
+  Downloaded ratatui-widgets v0.3.2 (registry `tuna`)
+  Downloaded lzma-rs v0.3.0 (registry `tuna`)
+  Downloaded matchit v0.8.4 (registry `tuna`)
+  Downloaded md5 v0.8.1 (registry `tuna`)
+  Downloaded memchr v2.8.3 (registry `tuna`)
+  Downloaded palette v0.7.7 (registry `tuna`)
+  Downloaded regex-automata v0.4.18 (registry `tuna`)
+  Downloaded url v2.5.8 (registry `tuna`)
+  Downloaded quinn v0.11.12 (registry `tuna`)
+  Downloaded multiversion_no_op v1.0.0 (registry `tuna`)
+  Downloaded network-interface v2.0.5 (registry `tuna`)
+  Downloaded num-conv v0.2.2 (registry `tuna`)
+  Downloaded deltae v0.3.2 (registry `tuna`)
+  Downloaded num-complex v0.4.6 (registry `tuna`)
+  Downloaded num-derive v0.4.2 (registry `tuna`)
+  Downloaded nix v0.26.4 (registry `tuna`)
+  Downloaded aho-corasick v1.1.5 (registry `tuna`)
+  Downloaded futures-macro v0.3.34 (registry `tuna`)
+  Downloaded futures-sink v0.3.34 (registry `tuna`)
+  Downloaded futures-task v0.3.34 (registry `tuna`)
+  Downloaded getrandom v0.3.4 (registry `tuna`)
+  Downloaded http v1.5.0 (registry `tuna`)
+  Downloaded num-iter v0.1.46 (registry `tuna`)
+  Downloaded num-rational v0.4.2 (registry `tuna`)
+  Downloaded num-traits v0.2.19 (registry `tuna`)
+  Downloaded phf v0.11.3 (registry `tuna`)
+  Downloaded phf_codegen v0.11.3 (registry `tuna`)
+  Downloaded phf_generator v0.11.3 (registry `tuna`)
+  Downloaded ref-cast v1.0.27 (registry `tuna`)
+  Downloaded ref-cast-impl v1.0.27 (registry `tuna`)
+  Downloaded proc-macro-crate v3.5.0 (registry `tuna`)
+  Downloaded polling v3.11.0 (registry `tuna`)
+  Downloaded quinn-udp v0.5.16 (registry `tuna`)
+  Downloaded proc-macro2 v1.0.107 (registry `tuna`)
+  Downloaded quinn-proto v0.11.19 (registry `tuna`)
+  Downloaded linux-raw-sys v0.4.15 (registry `tuna`)
+  Downloaded regex v1.13.1 (registry `tuna`)
+  Downloaded reqwest v0.13.5 (registry `tuna`)
+  Downloaded regex-syntax v0.8.11 (registry `tuna`)
+  Downloaded rustc-demangle v0.1.28 (registry `tuna`)
+  Downloaded linux-raw-sys v0.12.1 (registry `tuna`)
+  Downloaded pest_generator v2.9.3 (registry `tuna`)
+  Downloaded ratatui-termwiz v0.1.2 (registry `tuna`)
+  Downloaded wezterm-blob-leases v0.1.1 (registry `tuna`)
+  Downloaded wezterm-input-types v0.1.0 (registry `tuna`)
+  Downloaded pest v2.9.3 (registry `tuna`)
+  Downloaded pest_derive v2.9.3 (registry `tuna`)
+  Downloaded ppv-lite86 v0.2.21 (registry `tuna`)
+  Downloaded ratatui-macros v0.7.2 (registry `tuna`)
+  Downloaded ratatui-termina v0.1.0 (registry `tuna`)
+  Downloaded version_check v0.9.5 (registry `tuna`)
+  Downloaded zerotrie v0.2.5 (registry `tuna`)
+  Downloaded ratatui-core v0.1.2 (registry `tuna`)
+  Downloaded vcpkg v0.2.15 (registry `tuna`)
+  Downloaded zeroize v1.9.1 (registry `tuna`)
+  Downloaded unicode-width v0.2.2 (registry `tuna`)
+  Downloaded httpdate v1.0.3 (registry `tuna`)
+  Downloaded zerovec-derive v0.11.6 (registry `tuna`)
+  Downloaded zvariant v5.15.0 (registry `tuna`)
+  Downloaded zvariant_derive v5.15.0 (registry `tuna`)
+  Downloaded hyper-rustls v0.27.10 (registry `tuna`)
+  Downloaded zmij v1.0.23 (registry `tuna`)
+  Downloaded ident_case v1.0.1 (registry `tuna`)
+  Downloaded zvariant_utils v4.2.0 (registry `tuna`)
+  Downloaded icu_provider v2.3.1 (registry `tuna`)
+  Downloaded async-signal v0.2.14 (registry `tuna`)
+  Downloaded icu_normalizer_data v2.3.0 (registry `tuna`)
+  Downloaded hyper-util v0.1.21 (registry `tuna`)
+  Downloaded icu_properties v2.3.0 (registry `tuna`)
+  Downloaded zerovec v0.11.8 (registry `tuna`)
+  Downloaded hyper v1.12.0 (registry `tuna`)
+  Downloaded zlib-rs v0.6.8 (registry `tuna`)
+  Downloaded icu_normalizer v2.3.0 (registry `tuna`)
+  Downloaded bitflags v1.3.2 (registry `tuna`)
+  Downloaded block-padding v0.4.2 (registry `tuna`)
+  Downloaded hex v0.4.3 (registry `tuna`)
+  Downloaded mio-serial v5.0.7 (registry `tuna`)
+  Downloaded bitmaps v3.2.1 (registry `tuna`)
+  Downloaded bit-vec v0.6.3 (registry `tuna`)
+  Downloaded futures-timer v3.0.4 (registry `tuna`)
+  Downloaded line-clipping v0.3.8 (registry `tuna`)
+  Downloaded litemap v0.8.3 (registry `tuna`)
+  Downloaded bitflags v2.13.2 (registry `tuna`)
+  Downloaded keyring v4.2.0 (registry `tuna`)
+  Downloaded hkdf v0.13.0 (registry `tuna`)
+  Downloaded miniz_oxide v0.9.1 (registry `tuna`)
+  Downloaded minimal-lexical v0.2.1 (registry `tuna`)
+  Downloaded mio v1.2.4 (registry `tuna`)
+  Downloaded hashbrown v0.17.1 (registry `tuna`)
+  Downloaded heapless v0.9.3 (registry `tuna`)
+  Downloaded nix v0.29.0 (registry `tuna`)
+  Downloaded nix v0.30.1 (registry `tuna`)
+  Downloaded nix v0.31.3 (registry `tuna`)
+  Downloaded instability v0.3.14 (registry `tuna`)
+  Downloaded libz-sys v1.1.29 (registry `tuna`)
+  Downloaded want v0.3.2 (registry `tuna`)
+  Downloaded itoa v1.0.18 (registry `tuna`)
+  Downloaded idna v1.1.0 (registry `tuna`)
+  Downloaded indexmap v2.14.2 (registry `tuna`)
+  Downloaded itertools v0.14.0 (registry `tuna`)
+  Downloaded jiff v0.2.38 (registry `tuna`)
+  Downloaded anstream v1.0.0 (registry `tuna`)
+  Downloaded libudev-sys v0.1.4 (registry `tuna`)
+  Downloaded anstyle v1.0.14 (registry `tuna`)
+  Downloaded jiff-static v0.2.38 (registry `tuna`)
+  Downloaded num v0.4.3 (registry `tuna`)
+  Downloaded jiff-core v0.1.1 (registry `tuna`)
+  Downloaded adler2 v2.0.1 (registry `tuna`)
+  Downloaded anstyle-parse v1.0.0 (registry `tuna`)
+  Downloaded rustc-hash v2.1.3 (registry `tuna`)
+  Downloaded jobserver v0.1.35 (registry `tuna`)
+  Downloaded jkconfig v0.1.8 (registry `tuna`)
+  Downloaded num-bigint v0.4.8 (registry `tuna`)
+  Downloaded libm v0.2.16 (registry `tuna`)
+  Downloaded portable-atomic v1.15.0 (registry `tuna`)
+  Downloaded object v0.39.1 (registry `tuna`)
+  Downloaded object v0.38.1 (registry `tuna`)
+  Downloaded aws-lc-sys v0.45.0 (registry `tuna`)
+  Downloaded arrayvec v0.7.8 (registry `tuna`)
+  Downloaded hash32 v0.3.1 (registry `tuna`)
+  Downloaded allocator-api2 v0.2.21 (registry `tuna`)
+  Downloaded async-channel v2.5.0 (registry `tuna`)
+  Downloaded bytemuck v1.25.2 (registry `tuna`)
+  Downloaded byteorder v1.5.0 (registry `tuna`)
+  Downloaded aes v0.9.3 (registry `tuna`)
+  Downloaded async-broadcast v0.7.2 (registry `tuna`)
+  Downloaded futures-util v0.3.34 (registry `tuna`)
+  Downloaded ordered-stream v0.2.0 (registry `tuna`)
+  Downloaded generic-array v0.14.7 (registry `tuna`)
+  Downloaded http-body v1.1.0 (registry `tuna`)
+  Downloaded once_cell v1.21.4 (registry `tuna`)
+  Downloaded os_pipe v1.2.3 (registry `tuna`)
+  Downloaded getrandom v0.2.17 (registry `tuna`)
+  Downloaded hmac v0.13.0 (registry `tuna`)
+  Downloaded ordered-float v4.6.0 (registry `tuna`)
+  Downloaded palette_derive v0.7.7 (registry `tuna`)
+  Downloaded getrandom v0.4.3 (registry `tuna`)
+  Downloaded h2 v0.4.20 (registry `tuna`)
+  Downloaded libc v0.2.190 (registry `tuna`)
+  Downloaded potential_utf v0.1.6 (registry `tuna`)
+  Downloaded ring v0.17.14 (registry `tuna`)
+  Downloaded rustc_version v0.4.1 (registry `tuna`)
+  Downloaded gimli v0.33.0 (registry `tuna`)
+  Downloaded untrusted v0.9.0 (registry `tuna`)
+  Downloaded lru-slab v0.1.3 (registry `tuna`)
+  Downloaded lru v0.18.5 (registry `tuna`)
+  Downloaded memmem v0.1.1 (registry `tuna`)
+  Downloaded unit-prefix v0.5.2 (registry `tuna`)
+  Downloaded utf-8 v0.7.6 (registry `tuna`)
+  Downloaded vtparse v0.6.2 (registry `tuna`)
+  Downloaded wezterm-color-types v0.3.0 (registry `tuna`)
+  Downloaded http-body-util v0.1.5 (registry `tuna`)
+  Downloaded log v0.4.34 (registry `tuna`)
+  Downloaded memmap2 v0.9.11 (registry `tuna`)
+  Downloaded utf8-width v0.1.9 (registry `tuna`)
+  Downloaded anstyle-query v1.1.5 (registry `tuna`)
+  Downloaded utf8_iter v1.0.4 (registry `tuna`)
+  Downloaded walkdir v2.5.0 (registry `tuna`)
+  Downloaded anyhow v1.0.104 (registry `tuna`)
+  Downloaded vm-fdt v0.3.0 (registry `tuna`)
+  Downloaded winnow v0.7.15 (registry `tuna`)
+  Downloaded nom v7.1.3 (registry `tuna`)
+  Downloaded mime_guess v2.0.5 (registry `tuna`)
+  Downloaded palette_math v0.7.7 (registry `tuna`)
+  Downloaded cargo-platform v0.3.3 (registry `tuna`)
+  Downloaded memoffset v0.9.1 (registry `tuna`)
+  Downloaded approx v0.5.1 (registry `tuna`)
+  Downloaded async-executor v1.14.0 (registry `tuna`)
+  Downloaded axum-core v0.5.6 (registry `tuna`)
+  Downloaded camino v1.2.6 (registry `tuna`)
+  Downloaded async-task v4.7.1 (registry `tuna`)
+  Downloaded base64 v0.22.1 (registry `tuna`)
+  Downloaded axum v0.8.9 (registry `tuna`)
+  Downloaded borsh v1.8.1 (registry `tuna`)
+  Downloaded blocking v1.7.0 (registry `tuna`)
+  Downloaded by_address v1.2.1 (registry `tuna`)
+  Downloaded borsh-derive v1.8.1 (registry `tuna`)
+  Downloaded bytes v1.12.1 (registry `tuna`)
+   Compiling unicode-ident v1.0.26
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling libc v0.2.190
+   Compiling cfg-if v1.0.5
+   Compiling serde_core v1.0.229
+   Compiling log v0.4.34
+   Compiling pin-project-lite v0.2.17
+   Compiling futures-core v0.3.34
+   Compiling bitflags v2.13.2
+   Compiling pkg-config v0.3.34
+   Compiling memchr v2.8.3
+   Compiling itoa v1.0.18
+   Compiling find-msvc-tools v0.1.14
+   Compiling shlex v2.0.1
+   Compiling equivalent v1.0.2
+   Compiling smallvec v1.16.3
+   Compiling serde v1.0.229
+   Compiling scopeguard v1.2.0
+   Compiling futures-io v0.3.34
+   Compiling once_cell v1.21.4
+   Compiling typenum v1.20.1
+   Compiling autocfg v1.5.1
+   Compiling parking_lot_core v0.9.12
+   Compiling thiserror v2.0.21
+   Compiling lock_api v0.4.14
+   Compiling slab v0.4.12
+   Compiling version_check v0.9.5
+   Compiling winnow v1.0.4
+   Compiling futures-sink v0.3.34
+   Compiling syn v3.0.7
+   Compiling syn v2.0.119
+   Compiling bytes v1.12.1
+   Compiling stable_deref_trait v1.2.1
+   Compiling num-traits v0.2.19
+   Compiling rustix v1.1.5
+   Compiling allocator-api2 v0.2.21
+   Compiling foldhash v0.2.0
+   Compiling jobserver v0.1.35
+   Compiling futures-channel v0.3.34
+   Compiling crossbeam-utils v0.8.23
+   Compiling rustversion v1.0.23
+   Compiling ident_case v1.0.1
+   Compiling cc v1.7.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling hybrid-array v0.4.15
+   Compiling futures-task v0.3.34
+   Compiling errno v0.3.14
+   Compiling mio v1.2.4
+   Compiling signal-hook-registry v1.4.8
+   Compiling parking_lot v0.12.5
+   Compiling socket2 v0.6.5
+   Compiling hashbrown v0.17.1
+   Compiling tracing-core v0.1.36
+   Compiling parking v2.2.1
+   Compiling zmij v1.0.23
+   Compiling cmake v0.1.58
+   Compiling fnv v1.0.7
+   Compiling unicode-segmentation v1.13.3
+   Compiling fs_extra v1.3.0
+   Compiling dunce v1.0.5
+   Compiling serde_json v1.0.152
+   Compiling http v1.5.0
+   Compiling ryu v1.0.23
+   Compiling atomic-waker v1.1.2
+   Compiling toml_parser v1.1.5+spec-1.1.0
+   Compiling crypto-common v0.2.2
+   Compiling aws-lc-sys v0.45.0
+   Compiling toml_datetime v1.1.2+spec-1.1.0
+   Compiling indexmap v2.14.2
+   Compiling strsim v0.11.1
+   Compiling unicode-width v0.2.2
+   Compiling fastrand v2.5.0
+   Compiling getrandom v0.3.4
+   Compiling zerocopy v0.8.62
+   Compiling zeroize v1.9.1
+   Compiling heck v0.5.0
+   Compiling aws-lc-rs v1.18.1
+   Compiling toml_edit v0.25.17+spec-1.1.0
+   Compiling event-listener v5.4.2
+   Compiling concurrent-queue v2.5.0
+   Compiling castaway v0.2.4
+   Compiling num-integer v0.1.47
+   Compiling static_assertions v1.1.0
+   Compiling litemap v0.8.3
+   Compiling httparse v1.10.1
+   Compiling cmov v0.5.4
+   Compiling synstructure v0.14.0
+   Compiling signal-hook v0.3.18
+   Compiling writeable v0.6.4
+   Compiling ctutils v0.4.3
+   Compiling event-listener-strategy v0.5.4
+   Compiling compact_str v0.9.1
+   Compiling rustls-pki-types v1.15.1
+   Compiling proc-macro-crate v3.5.0
+   Compiling tracing-attributes v0.1.31
+   Compiling enumflags2_derive v0.7.12
+   Compiling futures-lite v2.6.1
+   Compiling http-body v1.1.0
+   Compiling block-buffer v0.12.1
+   Compiling generic-array v0.14.7
+   Compiling percent-encoding v2.3.2
+   Compiling icu_properties_data v2.3.0
+   Compiling const-oid v0.10.2
+   Compiling cfg_aliases v0.2.2
+   Compiling endi v1.1.1
+   Compiling icu_normalizer_data v2.3.0
+   Compiling utf8_iter v1.0.4
+   Compiling digest v0.11.3
+   Compiling serde_derive v1.0.229
+   Compiling thiserror-impl v2.0.21
+   Compiling zerofrom-derive v0.1.8
+   Compiling futures-macro v0.3.34
+   Compiling yoke-derive v0.8.4
+   Compiling tokio-macros v2.7.2
+   Compiling tracing v0.1.44
+   Compiling zerovec-derive v0.11.6
+   Compiling futures-util v0.3.34
+   Compiling tokio v1.53.2
+   Compiling displaydoc v0.2.7
+   Compiling zerofrom v0.1.8
+   Compiling num-bigint v0.4.8
+   Compiling yoke v0.8.3
+   Compiling darling_core v0.24.1
+   Compiling zerotrie v0.2.5
+   Compiling zerovec v0.11.8
+   Compiling async-io v2.6.0
+   Compiling either v1.19.0
+   Compiling vcpkg v0.2.15
+   Compiling tinystr v0.8.4
+   Compiling potential_utf v0.1.6
+   Compiling icu_collections v2.3.0
+   Compiling icu_locale_core v2.3.0
+   Compiling tower-service v0.3.3
+   Compiling untrusted v0.9.0
+   Compiling rustls v0.23.45
+   Compiling libz-sys v1.1.29
+   Compiling num-rational v0.4.2
+   Compiling itertools v0.14.0
+   Compiling polling v3.11.0
+   Compiling icu_provider v2.3.1
+   Compiling signal-hook-mio v0.2.5
+   Compiling zvariant_utils v4.2.0
+   Compiling enumflags2 v0.7.12
+   Compiling zcheapstr v1.1.0
+   Compiling strum_macros v0.28.0
+   Compiling num-iter v0.1.46
+   Compiling num-complex v0.4.6
+   Compiling block-padding v0.4.2
+   Compiling hashbrown v0.16.1
+   Compiling libudev-sys v0.1.4
+   Compiling ref-cast v1.0.27
+   Compiling darling_macro v0.24.1
+   Compiling subtle v2.6.1
+   Compiling async-task v4.7.1
+   Compiling utf8parse v0.2.2
+   Compiling cpufeatures v0.3.1
+   Compiling crc32fast v1.5.2
+   Compiling httpdate v1.0.3
+   Compiling byteorder v1.5.0
+   Compiling try-lock v0.2.5
+   Compiling want v0.3.2
+   Compiling darling v0.24.1
+   Compiling anstyle-parse v1.0.0
+   Compiling unicode-truncate v2.0.1
+   Compiling num v0.4.3
+   Compiling inout v0.2.2
+   Compiling icu_normalizer v2.3.0
+   Compiling zvariant_derive v5.15.0
+   Compiling icu_properties v2.3.0
+   Compiling kasuari v0.4.12
+   Compiling zvariant v5.15.0
+   Compiling ref-cast-impl v1.0.27
+   Compiling form_urlencoded v1.2.2
+   Compiling async-channel v2.5.0
+   Compiling serde_derive_internals v0.30.0
+   Compiling strum v0.28.0
+   Compiling darling_core v0.21.3
+   Compiling convert_case v0.10.0
+   Compiling lru v0.18.5
+   Compiling serde_spanned v1.1.2
+   Compiling sync_wrapper v1.0.2
+   Compiling getrandom v0.4.3
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling tower-layer v0.3.3
+   Compiling critical-section v1.2.0
+   Compiling toml_writer v1.1.3+spec-1.1.0
+   Compiling simd-adler32 v0.3.10
+   Compiling bitflags v1.3.2
+   Compiling anstyle-query v1.1.5
+   Compiling colorchoice v1.0.5
+   Compiling anstyle v1.0.14
+   Compiling adler2 v2.0.1
+   Compiling mime v0.3.17
+   Compiling unicase v2.10.0
+   Compiling indoc v2.0.8
+   Compiling anstream v1.0.0
+   Compiling miniz_oxide v0.9.1
+   Compiling mime_guess v2.0.5
+   Compiling schemars_derive v1.2.2
+   Compiling instability v0.3.14
+   Compiling idna_adapter v1.2.2
+   Compiling ratatui-core v0.1.2
+   Compiling derive_more-impl v2.1.1
+   Compiling async-signal v0.2.14
+   Compiling tokio-util v0.7.20
+   Compiling cipher v0.5.2
+   Compiling zbus_names v4.3.4
+   Compiling h2 v0.4.20
+   Compiling block-buffer v0.10.4
+   Compiling darling_macro v0.21.3
+   Compiling crypto-common v0.1.7
+   Compiling serde_repr v0.1.21
+   Compiling nix v0.31.3
+   Compiling http-body-util v0.1.5
+   Compiling async-lock v3.4.2
+   Compiling piper v0.2.5
+   Compiling aho-corasick v1.1.5
+   Compiling ipnet v2.12.2
+   Compiling litrs v1.0.0
+   Compiling deranged v0.5.8
+   Compiling base64 v0.23.1
+   Compiling dyn-clone v1.0.20
+   Compiling num-conv v0.2.2
+   Compiling camino v1.2.6
+   Compiling num_threads v0.1.7
+   Compiling hex v0.4.3
+   Compiling powerfmt v0.2.1
+   Compiling time-core v0.1.9
+   Compiling anyhow v1.0.104
+   Compiling regex-syntax v0.8.11
+   Compiling jiff-core v0.1.1
+   Compiling schemars v1.2.2
+   Compiling time v0.3.55
+   Compiling document-features v0.2.12
+   Compiling async-process v2.5.0
+   Compiling blocking v1.7.0
+   Compiling darling v0.21.3
+   Compiling digest v0.10.7
+   Compiling jiff v0.2.38
+   Compiling zbus_macros v5.19.0
+   Compiling flate2 v1.1.10
+   Compiling libudev v0.3.0
+   Compiling derive_more v2.1.1
+   Compiling tower v0.5.3
+   Compiling idna v1.1.0
+   Compiling nix v0.26.4
+   Compiling regex-automata v0.4.18
+   Compiling async-executor v1.14.0
+   Compiling ppv-lite86 v0.2.21
+   Compiling unescaper v0.1.10
+   Compiling async-trait v0.1.92
+   Compiling async-recursion v1.2.0
+   Compiling hmac v0.13.0
+   Compiling rand_core v0.9.5
+   Compiling async-broadcast v0.7.2
+   Compiling uuid v1.28.0
+   Compiling ahash v0.8.12
+   Compiling line-clipping v0.3.8
+   Compiling ordered-stream v0.2.0
+   Compiling clap_lex v1.1.1
+   Compiling heapless v0.9.3
+   Compiling cpufeatures v0.2.17
+   Compiling hyper v1.12.0
+   Compiling openssl-probe v0.2.1
+   Compiling cpubits v0.1.1
+   Compiling twox-hash v2.1.5
+   Compiling rustix v0.38.44
+   Compiling ruzstd v0.8.3
+   Compiling rustls-native-certs v0.8.4
+   Compiling aes v0.9.3
+   Compiling clap_builder v4.6.7
+   Compiling ratatui-widgets v0.3.2
+   Compiling zbus v5.19.0
+   Compiling toml v1.1.8+spec-1.1.0
+   Compiling serialport v4.10.1
+   Compiling hyper-util v0.1.21
+   Compiling regex v1.13.1
+   Compiling rand_chacha v0.9.0
+   Compiling hkdf v0.13.0
+   Compiling url v2.5.8
+   Compiling crossterm v0.29.0
+   Compiling enumset_derive v0.15.0
+   Compiling cbc v0.2.1
+   Compiling serde_urlencoded v0.7.1
+   Compiling hash32 v0.3.1
+   Compiling sha2 v0.11.0
+   Compiling clap_derive v4.6.7
+   Compiling nix v0.30.1
+   Compiling enum-map-derive v0.17.0
+   Compiling encoding_rs v0.8.42
+   Compiling semver v1.0.28
+   Compiling cargo-platform v0.3.3
+   Compiling uncased v0.9.10
+   Compiling object v0.39.1
+   Compiling rust_decimal v1.43.0
+   Compiling crc-catalog v2.5.0
+   Compiling http-range-header v0.4.2
+   Compiling linux-raw-sys v0.4.15
+   Compiling iana-time-zone v0.1.65
+   Compiling portable-atomic v1.15.0
+   Compiling chrono v0.4.45
+   Compiling tower-http v0.6.11
+   Compiling crc v3.4.0
+   Compiling cargo_metadata v0.23.1
+   Compiling enum-map v2.7.3
+   Compiling enumset v1.1.14
+   Compiling clap v4.6.7
+   Compiling ratatui-crossterm v0.1.2
+   Compiling mio-serial v5.0.7
+   Compiling rand v0.9.5
+   Compiling ratatui-macros v0.7.2
+   Compiling sha1 v0.10.7
+   Compiling futures-executor v0.3.34
+   Compiling lzma-sys v0.1.20
+   Compiling network-interface v2.0.5
+   Compiling crossbeam-channel v0.5.17
+   Compiling figment v0.10.19
+   Compiling cursive-macros v0.1.0
+   Compiling keyring-core v1.0.0
+   Compiling simdutf8 v0.1.5
+   Compiling utf-8 v0.7.6
+   Compiling multiversion_no_op v1.0.0
+   Compiling core_detect v1.0.0
+   Compiling bitmaps v3.2.1
+   Compiling lazy_static v1.5.1
+   Compiling cpp_demangle v0.5.1
+   Compiling tftpd v0.5.3
+   Compiling xi-unicode v0.3.0
+   Compiling data-encoding v2.11.1
+   Compiling arrayvec v0.7.8
+   Compiling cursive_core v0.4.7
+   Compiling fdt-raw v0.3.0
+   Compiling ax-cpumask v0.4.1 (/workspace/components/cpumask)
+   Compiling futures v0.3.34
+   Compiling ratatui v0.30.2
+   Compiling tokio-serial v5.5.0
+   Compiling crossterm v0.28.1
+   Compiling env_filter v2.0.0
+   Compiling axum-core v0.5.6
+   Compiling sha1 v0.11.0
+   Compiling httpboot-protocol v0.6.0
+   Compiling xattr v1.6.1
+   Compiling enum_dispatch v0.3.13
+   Compiling console v0.16.6
+   Compiling toml_datetime v0.7.5+spec-1.1.0
+   Compiling secret-service v5.2.0
+   Compiling serde_path_to_error v0.1.20
+   Compiling filetime v0.2.29
+   Compiling winnow v0.7.15
+   Compiling vm-fdt v0.3.0
+   Compiling device_tree v1.1.0
+   Compiling object v0.38.1
+   Compiling colored v3.1.1
+   Compiling futures-timer v3.0.4
+   Compiling md5 v0.8.1
+   Compiling unit-prefix v0.5.2
+   Compiling matchit v0.8.4
+   Compiling utf8-width v0.1.9
+   Compiling unicode-width v0.1.14
+   Compiling byte-unit v5.2.6
+   Compiling indicatif v0.18.6
+   Compiling uboot-shell v0.2.10
+   Compiling axum v0.8.9
+   Compiling fitimage v0.1.7
+   Compiling zbus-secret-service-keyring-store v1.0.1
+   Compiling keyring v4.2.0
+   Compiling axvm-types v0.7.6 (/workspace/virtualization/axvm-types)
+   Compiling tar v0.4.46
+   Compiling fdt-edit v0.2.3
+   Compiling toml v0.9.12+spec-1.1.0
+   Compiling ostool-serial v0.2.0
+   Compiling cursive v0.21.1
+   Compiling env_logger v0.11.11
+   Compiling jkconfig v0.2.5
+   Compiling lzma-rs v0.3.0
+   Compiling tempfile v3.27.0
+   Compiling fs4 v1.1.0
+   Compiling memmap2 v0.9.11
+   Compiling typed-arena v2.0.2
+   Compiling fallible-iterator v0.3.0
+   Compiling gimli v0.33.0
+   Compiling same-file v1.0.6
+   Compiling rustc-demangle v0.1.28
+   Compiling walkdir v2.5.0
+   Compiling ax-config v0.1.0 (/workspace/components/ax-config)
+   Compiling axvmconfig v0.8.9 (/workspace/virtualization/axvmconfig)
+   Compiling xz2 v0.1.7
+   Compiling fatfs v0.3.6
+   Compiling sha2 v0.10.9
+   Compiling os_pipe v1.2.3
+   Compiling jkconfig v0.1.8
+   Compiling addr2line v0.26.1
+   Compiling rustls-webpki v0.103.15
+   Compiling tokio-rustls v0.26.6
+   Compiling tungstenite v0.28.0
+   Compiling rustls-platform-verifier v0.7.1
+   Compiling hyper-rustls v0.27.10
+   Compiling reqwest v0.13.5
+   Compiling tokio-tungstenite v0.28.0
+   Compiling ostool v0.32.0
+   Compiling axbuild v0.9.1 (/workspace/scripts/axbuild)
+   Compiling tg-xtask v0.5.11 (/workspace/xtask)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2m 20s
+     Running `target/debug/tg-xtask starry app qemu -t yolo-ros2 --arch riscv64`
+[2026-12-01T14:23:57Z INFO  axbuild::context] Workspace root: /workspace
+[2026-12-01T14:23:57Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	yolo-ros2	arch=riscv64
+syncing image registry from https://raw.githubusercontent.com/rcore-os/tgosimages/refs/heads/main/registry/default.toml...
+file already exists and passed checksum verification
+image archive verified at /tgosimages/rootfs-riscv64-alpine.img.tar.xz
+image archive is unchanged; keeping rootfs at /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-gv4ff6/rootfs-riscv64-yolo-ros2.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/yolo-ros2 && bash /workspace/apps/starry/yolo-ros2/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-gv4ff6/rootfs-riscv64-yolo-ros2.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-12-01T14:24:05Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/yolo-ros2/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/yolo-ros2/qemu-riscv64.toml (timeout=2400s)
+  rootfs: /workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-gv4ff6/rootfs-riscv64-yolo-ros2.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-ros2/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_LOG=warn
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+ Downloading crates ...
+  Downloaded axerrno v0.2.2 (registry `tuna`)
+  Downloaded accessor v0.3.3 (registry `tuna`)
+  Downloaded aliasable v0.1.3 (registry `tuna`)
+  Downloaded ax-errno v0.6.3 (registry `tuna`)
+  Downloaded acpi v7.0.0-pre2 (registry `tuna`)
+  Downloaded bitfield-struct v0.13.0 (registry `tuna`)
+  Downloaded darling v0.13.4 (registry `tuna`)
+  Downloaded plain v0.2.3 (registry `tuna`)
+  Downloaded darling v0.23.0 (registry `tuna`)
+  Downloaded convert_case v0.8.0 (registry `tuna`)
+  Downloaded bytemuck_derive v1.12.1 (registry `tuna`)
+  Downloaded bit v0.1.1 (registry `tuna`)
+  Downloaded bit_field v0.10.3 (registry `tuna`)
+  Downloaded portable-atomic-util v0.2.8 (registry `tuna`)
+  Downloaded cexpr v0.6.0 (registry `tuna`)
+  Downloaded glob v0.3.4 (registry `tuna`)
+  Downloaded crossbeam v0.8.5 (registry `tuna`)
+  Downloaded heck v0.4.1 (registry `tuna`)
+  Downloaded raw-cpuid v10.7.0 (registry `tuna`)
+  Downloaded darling_macro v0.13.4 (registry `tuna`)
+  Downloaded ouroboros v0.18.5 (registry `tuna`)
+  Downloaded uguid v2.2.1 (registry `tuna`)
+  Downloaded flatten_objects v0.2.4 (registry `tuna`)
+  Downloaded function_name-proc-macro v0.3.0 (registry `tuna`)
+  Downloaded num-derive v0.3.3 (registry `tuna`)
+  Downloaded clear-cache v0.1.3 (registry `tuna`)
+  Downloaded inherit-methods-macro v0.1.0 (registry `tuna`)
+  Downloaded const_fn v0.4.12 (registry `tuna`)
+  Downloaded downcast-rs v2.0.2 (registry `tuna`)
+  Downloaded strum v0.27.2 (registry `tuna`)
+  Downloaded kmod-tools v0.3.0 (registry `tuna`)
+  Downloaded ptr_meta_derive v0.3.2 (registry `tuna`)
+  Downloaded enumn v0.1.14 (registry `tuna`)
+  Downloaded ptr_meta v0.3.2 (registry `tuna`)
+  Downloaded darling_macro v0.23.0 (registry `tuna`)
+  Downloaded kmacro-tools v0.3.0 (registry `tuna`)
+  Downloaded riscv_goldfish v0.1.1 (registry `tuna`)
+  Downloaded strsim v0.10.0 (registry `tuna`)
+  Downloaded int-enum v1.2.0 (registry `tuna`)
+  Downloaded riscv-types v0.1.0 (registry `tuna`)
+  Downloaded function_name v0.3.0 (registry `tuna`)
+  Downloaded ucs2 v0.3.3 (registry `tuna`)
+  Downloaded num-align v0.1.0 (registry `tuna`)
+  Downloaded x86_64 v0.15.5 (registry `tuna`)
+  Downloaded kapi v0.3.0 (registry `tuna`)
+  Downloaded mbarrier v0.1.3 (registry `tuna`)
+  Downloaded nb v1.1.0 (registry `tuna`)
+  Downloaded defmt v0.3.100 (registry `tuna`)
+  Downloaded scroll_derive v0.13.2 (registry `tuna`)
+  Downloaded proc-macro2-diagnostics v0.10.1 (registry `tuna`)
+  Downloaded shlex v1.3.0 (registry `tuna`)
+  Downloaded num_enum_derive v0.7.6 (registry `tuna`)
+  Downloaded x2apic v0.5.1 (registry `tuna`)
+  Downloaded xhci v0.9.2 (registry `tuna`)
+  Downloaded embedded-hal v1.0.0 (registry `tuna`)
+  Downloaded managed v0.8.0 (registry `tuna`)
+  Downloaded paste v1.0.15 (registry `tuna`)
+  Downloaded strum_macros v0.27.2 (registry `tuna`)
+  Downloaded ouroboros_macro v0.18.5 (registry `tuna`)
+  Downloaded num_enum v0.7.6 (registry `tuna`)
+  Downloaded crossbeam-queue v0.3.14 (registry `tuna`)
+  Downloaded pastey v0.2.3 (registry `tuna`)
+  Downloaded uefi-macros v0.19.0 (registry `tuna`)
+  Downloaded fdt-parser v0.4.19 (registry `tuna`)
+  Downloaded lru v0.16.4 (registry `tuna`)
+  Downloaded pci_types v0.10.1 (registry `tuna`)
+  Downloaded scroll v0.13.0 (registry `tuna`)
+  Downloaded ringbuf v0.4.8 (registry `tuna`)
+  Downloaded safe-mmio v0.3.2 (registry `tuna`)
+  Downloaded tp-lexer v0.5.5 (registry `tuna`)
+  Downloaded crossbeam-epoch v0.9.21 (registry `tuna`)
+  Downloaded sbi-rt v0.0.4 (registry `tuna`)
+  Downloaded ddebug v0.5.5 (registry `tuna`)
+  Downloaded crossbeam-skiplist v0.1.3 (registry `tuna`)
+  Downloaded kbpf-basic v0.6.0 (registry `tuna`)
+  Downloaded kmod-loader v0.3.1 (registry `tuna`)
+  Downloaded kprobe v0.6.0 (registry `tuna`)
+  Downloaded const-str v1.1.0 (registry `tuna`)
+  Downloaded libloading v0.8.9 (registry `tuna`)
+  Downloaded lz4_flex v0.14.0 (registry `tuna`)
+  Downloaded printf-compat v0.4.0 (registry `tuna`)
+  Downloaded spin v0.9.9 (registry `tuna`)
+  Downloaded static-keys v0.8.2 (registry `tuna`)
+  Downloaded sbi-spec v0.0.9 (registry `tuna`)
+  Downloaded tock-registers v0.10.1 (registry `tuna`)
+  Downloaded darling_core v0.13.4 (registry `tuna`)
+  Downloaded riscv v0.16.1 (registry `tuna`)
+  Downloaded prettyplease v0.2.37 (registry `tuna`)
+  Downloaded clang-sys v1.9.1 (registry `tuna`)
+  Downloaded darling_core v0.23.0 (registry `tuna`)
+  Downloaded prettyplease v0.3.0 (registry `tuna`)
+  Downloaded spinning_top v0.3.0 (registry `tuna`)
+  Downloaded uefi-raw v0.14.0 (registry `tuna`)
+  Downloaded rbpf v0.4.1 (registry `tuna`)
+  Downloaded syscalls v0.8.1 (registry `tuna`)
+  Downloaded combine v4.6.8 (registry `tuna`)
+  Downloaded kernel-elf-parser v0.3.4 (registry `tuna`)
+  Downloaded uluru v3.1.0 (registry `tuna`)
+  Downloaded itertools v0.13.0 (registry `tuna`)
+  Downloaded uefi v0.37.0 (registry `tuna`)
+  Downloaded bindgen v0.72.1 (registry `tuna`)
+  Downloaded goblin v0.10.7 (registry `tuna`)
+  Downloaded smoltcp v0.13.1 (registry `tuna`)
+  Downloaded kbindings v0.3.0 (registry `tuna`)
+  Downloaded lwprintf-rs v0.3.3 (registry `tuna`)
+  Downloaded zero v0.1.3 (registry `tuna`)
+  Downloaded unicode-xid v0.2.6 (registry `tuna`)
+  Downloaded volatile v0.4.6 (registry `tuna`)
+  Downloaded x86 v0.52.0 (registry `tuna`)
+  Downloaded xmas-elf v0.9.1 (registry `tuna`)
+  Downloaded yaxpeax-arch v0.3.2 (registry `tuna`)
+  Downloaded yansi v1.0.1 (registry `tuna`)
+  Downloaded virtio-drivers v0.13.0 (registry `tuna`)
+  Downloaded zerocopy-derive v0.8.62 (registry `tuna`)
+  Downloaded yaxpeax-x86 v2.2.0 (registry `tuna`)
+    Updating `tuna` index
+ Downloading crates ...
+  Downloaded cfg-if v1.0.4 (registry `tuna`)
+  Downloaded addr2line v0.27.1 (registry `tuna`)
+  Downloaded getopts v0.2.24 (registry `tuna`)
+  Downloaded libc v0.2.191 (registry `tuna`)
+  Downloaded gimli v0.34.0 (registry `tuna`)
+  Downloaded rustc-literal-escaper v0.0.8 (registry `tuna`)
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.26
+   Compiling quote v1.0.47
+   Compiling thiserror v2.0.21
+   Compiling paste v1.0.15
+   Compiling unicode-segmentation v1.13.3
+   Compiling unicode-xid v0.2.6
+   Compiling heapless v0.9.3
+   Compiling semver v1.0.28
+   Compiling log v0.4.34
+   Compiling bitflags v2.13.2
+   Compiling cfg-if v1.0.5
+   Compiling byteorder v1.5.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling scopeguard v1.2.0
+   Compiling lock_api v0.4.14
+   Compiling tock-registers v0.10.1
+   Compiling mbarrier v0.1.3
+   Compiling num-align v0.1.0
+   Compiling bit_field v0.10.3
+   Compiling riscv-types v0.1.0
+   Compiling hash32 v0.3.1
+   Compiling critical-section v1.2.0
+   Compiling embedded-hal v1.0.0
+   Compiling pastey v0.2.3
+   Compiling ident_case v1.0.1
+   Compiling convert_case v0.10.0
+   Compiling convert_case v0.8.0
+   Compiling syn v1.0.109
+   Compiling once_cell v1.21.4
+   Compiling heck v0.5.0
+   Compiling crossbeam-utils v0.8.23
+   Compiling autocfg v1.5.1
+   Compiling spinning_top v0.3.0
+   Compiling pci_types v0.10.1
+   Compiling smallvec v1.16.3
+   Compiling pin-project-lite v0.2.17
+   Compiling static_assertions v1.1.0
+   Compiling futures-core v0.3.34
+   Compiling riscv v0.16.1
+   Compiling futures-sink v0.3.34
+   Compiling slab v0.4.12
+   Compiling zerocopy v0.8.62
+   Compiling anyhow v1.0.104
+   Compiling acpi v7.0.0-pre2
+   Compiling syn v3.0.7
+   Compiling syn v2.0.119
+   Compiling num-traits v0.2.19
+   Compiling futures-task v0.3.34
+   Compiling serde_core v1.0.229
+   Compiling rustversion v1.0.23
+   Compiling futures-util v0.3.34
+   Compiling futures-channel v0.3.34
+   Compiling futures-io v0.3.34
+   Compiling crossbeam-epoch v0.9.21
+   Compiling prettyplease v0.3.0
+   Compiling strsim v0.11.1
+   Compiling serde v1.0.229
+   Compiling sbi-spec v0.0.9
+   Compiling arrayvec v0.7.8
+   Compiling rust_decimal v1.43.0
+   Compiling const-str v1.1.0
+   Compiling sbi-rt v0.0.4
+   Compiling crossbeam-queue v0.3.14
+   Compiling utf8-width v0.1.9
+   Compiling foldhash v0.2.0
+   Compiling zeroize v1.9.1
+   Compiling accessor v0.3.3
+   Compiling crossbeam v0.8.5
+   Compiling byte-unit v5.2.6
+   Compiling crossbeam-skiplist v0.1.3
+   Compiling nb v1.1.0
+   Compiling ax-riscv-plic v0.4.9 (/workspace/drivers/intc/riscv_plic)
+   Compiling riscv_goldfish v0.1.1
+   Compiling libc v0.2.190
+   Compiling axbacktrace v0.4.12 (/workspace/components/axbacktrace)
+   Compiling allocator-api2 v0.2.21
+   Compiling fdt-parser v0.4.19
+   Compiling equivalent v1.0.2
+   Compiling glob v0.3.4
+   Compiling hashbrown v0.16.1
+   Compiling futures v0.3.34
+   Compiling clang-sys v1.9.1
+   Compiling fnv v1.0.7
+   Compiling prettyplease v0.2.37
+   Compiling strsim v0.10.0
+   Compiling linux-raw-sys v0.12.1
+   Compiling memchr v2.8.3
+   Compiling darling_core v0.13.4
+   Compiling darling_core v0.23.0
+   Compiling minimal-lexical v0.2.1
+   Compiling regex-syntax v0.8.11
+   Compiling libloading v0.8.9
+   Compiling nom v7.1.3
+   Compiling num-derive v0.3.3
+   Compiling axpoll v0.7.0 (/workspace/components/axpoll)
+   Compiling thiserror-impl v2.0.21
+   Compiling async-trait v0.1.92
+   Compiling ax-crate-interface v0.5.8 (/workspace/components/crate_interface)
+   Compiling derive_more-impl v2.1.1
+   Compiling ax-sync v0.6.0 (/workspace/os/arceos/modules/axsync)
+   Compiling trait-ffi-macros v0.4.0 (/workspace/components/trait-ffi/trait-ffi-macros)
+   Compiling bytemuck_derive v1.12.1
+   Compiling enum_dispatch v0.3.13
+   Compiling strum_macros v0.27.2
+   Compiling ax-percpu-macros v0.4.12 (/workspace/components/percpu/percpu_macros)
+   Compiling zerocopy-derive v0.8.62
+   Compiling rdrive-macros v0.4.3 (/workspace/drivers/rdrive-macros)
+   Compiling rdif-def v0.4.1 (/workspace/drivers/interface/rdif-def)
+   Compiling rdif-base v0.9.1 (/workspace/drivers/interface/rdif-base)
+   Compiling irq-framework v0.5.0 (/workspace/components/irq-framework)
+   Compiling page-table-generic v0.9.1 (/workspace/memory/page-table-generic)
+   Compiling trait-ffi v0.3.1 (/workspace/components/trait-ffi/trait-ffi)
+   Compiling fdt-raw v0.3.0
+   Compiling rdif-clk v0.5.7 (/workspace/drivers/interface/rdif-clk)
+   Compiling rdif-pcie v0.3.1 (/workspace/drivers/interface/rdif-pcie)
+   Compiling bytemuck v1.25.2
+   Compiling rdif-msi v0.3.1 (/workspace/drivers/interface/rdif-msi)
+   Compiling rdif-power v0.9.1 (/workspace/drivers/interface/rdif-power)
+   Compiling fdt-edit v0.2.3
+   Compiling rdif-reset v0.2.1 (/workspace/drivers/interface/rdif-reset)
+   Compiling rdif-iommu v0.1.0 (/workspace/drivers/interface/rdif-iommu)
+   Compiling rdif-intc v0.16.1 (/workspace/drivers/interface/rdif-intc)
+   Compiling ax-cpu v0.10.3 (/workspace/components/axcpu)
+   Compiling num_enum_derive v0.7.6
+   Compiling serde_derive v1.0.229
+   Compiling darling_macro v0.23.0
+   Compiling rdif-serial v0.10.1 (/workspace/drivers/interface/rdif-serial)
+   Compiling cpu-local v0.4.3 (/workspace/components/cpu-local)
+   Compiling rdif-pinctrl v0.2.1 (/workspace/drivers/interface/rdif-pinctrl)
+   Compiling ax-percpu v0.4.24 (/workspace/components/percpu/percpu)
+   Compiling strum v0.27.2
+   Compiling num_enum v0.7.6
+   Compiling ax-plat-macros v0.3.10 (/workspace/platforms/ax-plat-macros)
+   Compiling usb-if v0.8.0 (/workspace/drivers/usb/usb-if)
+   Compiling some-serial v0.7.8 (/workspace/drivers/serial/some-serial)
+   Compiling darling v0.23.0
+   Compiling rdif-pwm v0.2.0 (/workspace/drivers/interface/rdif-pwm)
+   Compiling ranges-ext v0.6.4 (/workspace/memory/ranges-ext)
+   Compiling buddy-slab-allocator v0.6.1 (/workspace/memory/buddy-slab-allocator)
+   Compiling someboot v0.7.2 (/workspace/platforms/someboot)
+   Compiling kernutil v0.3.1 (/workspace/components/kernutil)
+   Compiling somehal-macros v0.1.7 (/workspace/platforms/somehal-macros)
+   Compiling rdif-input v0.3.1 (/workspace/drivers/interface/rdif-input)
+   Compiling xhci v0.9.2
+   Compiling enumn v0.1.14
+   Compiling rdif-vsock v0.3.0 (/workspace/drivers/interface/rdif-vsock)
+   Compiling ax-task v0.8.4 (/workspace/components/ax-task)
+   Compiling darling_macro v0.13.4
+   Compiling regex-automata v0.4.18
+   Compiling either v1.19.0
+   Compiling bindgen v0.72.1
+   Compiling itertools v0.13.0
+   Compiling darling v0.13.4
+   Compiling cexpr v0.6.0
+   Compiling regex v1.13.1
+   Compiling ax-config v0.1.0 (/workspace/components/ax-config)
+   Compiling event-listener v5.4.2
+   Compiling smoltcp v0.13.1
+   Compiling ax-hal v0.8.4 (/workspace/os/arceos/modules/axhal)
+   Compiling version_check v0.9.5
+   Compiling derive_more v2.1.1
+   Compiling rustc-hash v2.1.3
+   Compiling dma-api v0.10.2 (/workspace/memory/dma-api)
+   Compiling mmio-api v0.3.1 (/workspace/memory/mmio-api)
+   Compiling syscalls v0.8.1
+   Compiling shlex v1.3.0
+   Compiling pcie v0.7.1 (/workspace/drivers/pci/pcie)
+   Compiling rockchip-pwm v0.2.0 (/workspace/drivers/pwm/rockchip-pwm)
+   Compiling cv181x-clock v0.1.0 (/workspace/drivers/soc/cv181x-clock)
+   Compiling rdif-block v0.13.2 (/workspace/drivers/interface/rdif-block)
+   Compiling rdif-eth v0.6.0 (/workspace/drivers/interface/rdif-eth)
+   Compiling rdrive v0.25.0 (/workspace/drivers/rdrive)
+   Compiling rd-net v0.3.3 (/workspace/drivers/net/rd-net)
+   Compiling nvme-driver v0.8.2 (/workspace/drivers/blk/nvme-driver)
+   Compiling crab-usb v0.12.1 (/workspace/drivers/usb/usb-host)
+   Compiling rockchip-soc v0.4.8 (/workspace/drivers/soc/rockchip/rockchip-soc)
+   Compiling sg200x-pwm v0.1.0 (/workspace/drivers/pwm/sg200x-pwm)
+   Compiling proc-macro2-diagnostics v0.10.1
+   Compiling event-listener-strategy v0.5.4
+   Compiling inherit-methods-macro v0.1.0
+   Compiling ax-io v0.7.2 (/workspace/components/axio)
+   Compiling safe-mmio v0.3.2
+   Compiling ppv-lite86 v0.2.21
+   Compiling virtio-drivers v0.13.0
+   Compiling ax-memory-set v0.8.0 (/workspace/memory/memory_set)
+   Compiling concurrent-queue v2.5.0
+   Compiling adler2 v2.0.1
+   Compiling ax-plat v0.15.0 (/workspace/platforms/ax-plat)
+   Compiling somehal v0.11.3 (/workspace/platforms/somehal)
+   Compiling bitflags v1.3.2
+   Compiling atomic-waker v1.1.2
+   Compiling rand_core v0.6.4
+   Compiling managed v0.8.0
+   Compiling ax-alloc v0.9.2 (/workspace/memory/ax-alloc)
+   Compiling axklib v0.9.1 (/workspace/components/axklib)
+   Compiling rand_chacha v0.3.1
+   Compiling ax-block v0.1.0 (/workspace/fs/ax-block)
+   Compiling miniz_oxide v0.9.1
+   Compiling async-channel v2.5.0
+   Compiling axfs-ng-vfs v0.8.1 (/workspace/fs/axfs-ng-vfs)
+   Compiling scope-local v0.6.5 (/workspace/components/scope-local)
+   Compiling ax-runtime v0.13.5 (/workspace/os/arceos/modules/axruntime)
+   Compiling ax-driver v0.18.1 (/workspace/drivers/ax-driver)
+   Compiling rsext4 v0.9.2 (/workspace/fs/rsext4)
+   Compiling axpoll-set v0.1.1 (/workspace/components/axpoll-set)
+   Compiling ax-ctor-bare-macros v0.4.10 (/workspace/components/ctor_bare/ctor_bare_macros)
+   Compiling lru v0.16.4
+   Compiling ringbuf v0.4.8
+   Compiling axplat-dyn v0.10.4 (/workspace/platforms/axplat-dyn)
+   Compiling ax-mm v0.8.4 (/workspace/os/arceos/modules/axmm)
+   Compiling yansi v1.0.1
+   Compiling ax-log v0.6.1 (/workspace/os/arceos/modules/axlog)
+   Compiling ax-ipi v0.6.5 (/workspace/os/arceos/modules/axipi)
+   Compiling ax-net v0.13.6 (/workspace/net/ax-net)
+   Compiling itertools v0.14.0
+   Compiling ax-ctor-bare v0.4.10 (/workspace/components/ctor_bare/ctor_bare)
+   Compiling ax-input v0.7.0 (/workspace/os/arceos/modules/axinput)
+   Compiling rdif-cpufreq v0.1.0 (/workspace/drivers/interface/rdif-cpufreq)
+   Compiling chrono v0.4.45
+   Compiling bitmaps v3.2.1
+   Compiling indoc v2.0.8
+   Compiling printf-compat v0.4.0
+   Compiling rdif-gpu v0.1.0 (/workspace/drivers/interface/rdif-gpu)
+   Compiling ax-errno v0.6.3
+   Compiling shlex v2.0.1
+   Compiling axerrno v0.2.2
+   Compiling find-msvc-tools v0.1.14
+   Compiling cc v1.7.0
+   Compiling rdif-display v0.5.0 (/workspace/drivers/interface/rdif-display)
+   Compiling ax-cpumask v0.4.1 (/workspace/components/cpumask)
+   Compiling ax-posix-api v0.6.8 (/workspace/os/arceos/api/arceos_posix_api)
+   Compiling kmacro-tools v0.3.0
+   Compiling ax-fs-ng v0.11.2 (/workspace/fs/ax-fs-ng)
+   Compiling scroll_derive v0.13.2
+   Compiling hashbrown v0.17.1
+   Compiling spin v0.9.9
+   Compiling kbindings v0.3.0
+   Compiling lru v0.18.5
+   Compiling drm-kapi v0.1.0 (/workspace/components/drm-kapi)
+   Compiling lwprintf-rs v0.3.3
+   Compiling scroll v0.13.0
+   Compiling ax-gpu v0.1.0 (/workspace/os/arceos/modules/axgpu)
+   Compiling flatten_objects v0.2.4
+   Compiling int-enum v1.2.0
+   Compiling plain v0.2.3
+   Compiling zero v0.1.3
+   Compiling rand_core v0.10.1
+   Compiling heck v0.4.1
+   Compiling function_name-proc-macro v0.3.0
+   Compiling chacha20 v0.10.2
+   Compiling ouroboros_macro v0.18.5
+   Compiling function_name v0.3.0
+   Compiling xmas-elf v0.9.1
+   Compiling goblin v0.10.7
+   Compiling kdrm-core v0.1.0 (/workspace/components/kdrm-core)
+   Compiling kmod-tools v0.3.0
+   Compiling kapi v0.3.0
+   Compiling starry-vm v0.6.0 (/workspace/os/StarryOS/vm)
+   Compiling strum_macros v0.28.0
+   Compiling bitfield-struct v0.13.0
+   Compiling combine v4.6.8
+   Compiling ax-api v0.8.6 (/workspace/os/arceos/api/arceos_api)
+   Compiling static-keys v0.8.2
+   Compiling aliasable v0.1.3
+   Compiling tp-lexer v0.5.5
+   Compiling ouroboros v0.18.5
+   Compiling ddebug v0.5.5
+   Compiling ax-tracepoint v0.6.1 (/workspace/components/ax-tracepoint)
+   Compiling strum v0.28.0
+   Compiling starry-signal v0.10.5 (/workspace/os/StarryOS/signal)
+   Compiling kmod-loader v0.3.1
+   Compiling ax-drm v0.1.0 (/workspace/os/arceos/modules/axdrm)
+   Compiling kernel-elf-parser v0.3.4
+   Compiling rand v0.10.3
+   Compiling kbpf-basic v0.6.0
+   Compiling ax-display v0.7.0 (/workspace/os/arceos/modules/axdisplay)
+   Compiling usb-serial v0.1.4 (/workspace/drivers/usb/usb-serial)
+   Compiling ax-cgroup v0.3.0 (/workspace/components/ax-cgroup)
+   Compiling axhvc v0.5.1 (/workspace/virtualization/axhvc)
+   Compiling uluru v3.1.0
+   Compiling kprobe v0.6.0
+   Compiling downcast-rs v2.0.2
+   Compiling lz4_flex v0.14.0
+   Compiling rbpf v0.4.1
+   Compiling ax-std v0.7.5 (/workspace/os/arceos/ulib/axstd)
+   Compiling starry-kernel v0.12.1 (/workspace/os/StarryOS/kernel)
+   Compiling starryos v0.5.39 (/workspace/os/StarryOS/starryos)
+    Finished `release` profile [optimized] target(s) in 5m 41s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/yolo-ros2/build-riscv64gc-unknown-none-elf.toml ... done (342.63s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (352.68s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (322.78ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.symbols_kernel.axks.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 1024M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/yolo-ros2/runs/rootfs-gv4ff6/rootfs-riscv64-yolo-ros2.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/starryos.initramfs.cpio
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x00000000bfe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Free   0x00000080aa0000 - 0x000000a0200000 (503.38 MiB)
+  Rsv    0x000000a0200000 - 0x000000a064f000 (4.31 MiB)
+  Free   0x000000a064f000 - 0x000000c0000000 (505.69 MiB)
+Initialize RAM allocator: 0x80aa0000..0xa0200000
+Reserving CPU-local areas
+CPU-local area stride: 0x41000 bytes
+Total CPU-local allocation: 0x41000 bytes (1 CPUs)
+Flushed RAM used range to memory map: 0x80aa0000..0x80aa3000, current: 0x80aa3000
+Flushed RAM used range to memory map: 0x80aa3000..0x80ae4000, current: 0x80ae4000
+CPU-local areas allocated at 0x80aa3000 - 0x80ae4000
+Mapping early memory regions...
+Ram                 : [0x0000000080000000, 0x00000000c0000000) -> [0x0000000080000000, 0x00000000c0000000) (1 GiB)
+Ram                 : [0xffffffc080000000, 0xffffffc0c0000000) -> [0x0000000080000000, 0x00000000c0000000) (1 GiB)
+KImage              : [0xffffffff80000000, 0xffffffff80a00000) -> [0x0000000080200000, 0x0000000080c00000) (10 MiB)
+PerCpu              : [0xffffffe080aa3000, 0xffffffe080ae4000) -> [0x0000000080aa3000, 0x0000000080ae4000) (260 KiB)
+Boot page table at physical address: 0x80ae4000
+MMU Entry point at physical address: 0x8020444c
+Enabling MMU...
+MMU enabled, jumping to 0xffffffff8000444c, sp=0xffffffe080ae4000
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080aa0000 (8.63 MiB)
+  Rsv    0x00000080aa0000 - 0x00000080aa3000 (12 KiB)
+  PerCPU 0x00000080aa3000 - 0x00000080ae4000 (260 KiB)
+  Boot   0x00000080ae4000 - 0x00000080eef000 (4.04 MiB)
+  Free   0x00000080eef000 - 0x000000a0200000 (499.07 MiB)
+  Rsv    0x000000a0200000 - 0x000000a064f000 (4.31 MiB)
+  Free   0x000000a064f000 - 0x000000c0000000 (505.69 MiB)
+Jumping to main entry point at 0xffffffff802c9a4e with SP 0xffffffe080ae4000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-12-01 14:30:10.069539600 UTC
+
+[37m[  0.719377 0:4294967307 [37max_net::service:1099] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.720424 0:4294967307 [37max_net::service:1101] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  0.723942 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/validate-yolo-ros2-multi.sh
+===== yolo-ros2 multi-frame on StarryOS =====
+node:  5497624B
+frame: 2624416B  model: 5274576B
+multi:   frames=3 period=12000ms depth=1 window=600s
+backlog: frames=3 period=500ms depth=1 window=600s
+----- case multi frames=3 period=12000ms depth=1 -----
+[37m[ 16.782956 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de484, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.787112 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de4fc, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[ 16.790652 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de524, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[ 16.791789 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de538, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[ 16.793840 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de560, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[ 16.796227 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de574, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[ 16.797665 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de588, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[ 16.798709 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de59c, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[ 16.799755 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de5f0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.802160 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de618, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.805453 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de63c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.807348 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de664, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.810085 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de68c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.811458 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6b4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.812466 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6e0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.814045 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de704, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.816395 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de72c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.817759 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de754, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.818815 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de77c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.819652 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7a4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.820441 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[ 16.821575 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7f2, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[ 16.822293 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de806, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[ 16.823126 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de81a, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[ 16.823793 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de82e, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[ 16.824511 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de842, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[ 16.825170 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de856, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[ 16.825758 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de86a, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[ 16.827128 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de87e, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[ 16.828515 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de892, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[ 16.829536 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8a6, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[ 16.830715 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8ba, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[ 16.831667 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8ce, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[ 16.832540 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8e2, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[ 16.833303 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8f6, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[ 16.834083 0:279172874264 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de90a, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+WAIT DETECTOR_READY after 4s
+WAIT MONITOR_READY after 2s
+WAIT SOURCE_READY after 2s
+WAIT SOURCE_PUB after 12s
+===== multi source =====
+YOLO_NODE_CONFIG role=source frames=3 period_ms=12000 conf=0.25 iou=0.45 reliability=reliable depth=1
+SOURCE_FRAME image=810x1080 bytes=2624400
+SOURCE_READY topic=camera frames=3
+SOURCE_PUB frame_id=0 bytes=2624400 pub_ms=320.1 ts=46235.7
+SOURCE_PUB frame_id=1 bytes=2624400 pub_ms=388.0 ts=58487.7
+SOURCE_PUB frame_id=2 bytes=2624400 pub_ms=1427.5 ts=70611.0
+SOURCE_DONE frames=3
+===== multi detector =====
+YOLO_NODE_CONFIG role=detector frames=3 period_ms=3000 conf=0.25 iou=0.45 reliability=reliable depth=1
+DETECTOR_MODEL_LOADED load_ms=2326.9
+DETECTOR_READY topic=camera
+DETECTOR_RX frame_id=0 bytes=2624400
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=36.01 load=0.00 infer=6146.27 post=17.57 total=6199.85
+DETECTOR_PUB frame_id=0 dets=5
+DETECTOR_SUMMARY frames=1
+DETECTOR_RX frame_id=1 bytes=2624400
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=36.57 load=0.00 infer=9446.93 post=6.02 total=9489.52
+DETECTOR_PUB frame_id=1 dets=5
+DETECTOR_SUMMARY frames=2
+DETECTOR_RX frame_id=2 bytes=2624400
+YOLO_INPUT image=810x1080
+YOLO_OUTPUT w=2100 h=84 c=1 nc=80
+YOLO_STATS raw_det=42 best=0.8352 best_cls=5
+DET cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+DET cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+DET cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+DET cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+DET cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+YOLO_DETECT_COUNT 5
+YOLO_TIMING pre=43.61 load=0.00 infer=5710.71 post=3.72 total=5758.04
+DETECTOR_PUB frame_id=2 dets=5
+DETECTOR_SUMMARY frames=3
+===== multi monitor =====
+YOLO_NODE_CONFIG role=monitor frames=3 period_ms=3000 conf=0.25 iou=0.45 reliability=reliable depth=1
+MONITOR_READY topic=detections
+RESULT frame_id=0 cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+RESULT frame_id=0 cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+RESULT frame_id=0 cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+RESULT frame_id=0 cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+RESULT frame_id=0 cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+RESULT_FRAME frame_id=0 dets=5 ts=58379.4
+RESULT frame_id=1 cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+RESULT frame_id=1 cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+RESULT frame_id=1 cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+RESULT frame_id=1 cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+RESULT frame_id=1 cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+RESULT_FRAME frame_id=1 dets=5 ts=73685.8
+RESULT frame_id=2 cls=5 score=0.8352 x1=17.87 y1=227.28 x2=805.81 y2=749.47
+RESULT frame_id=2 cls=0 score=0.8252 x1=54.05 y1=398.80 x2=222.68 y2=879.85
+RESULT frame_id=2 cls=0 score=0.6749 x1=666.85 y1=413.11 x2=809.25 y2=871.13
+RESULT frame_id=2 cls=0 score=0.6618 x1=216.69 y1=398.56 x2=346.51 y2=854.05
+RESULT frame_id=2 cls=0 score=0.2839 x1=-4.20 y1=549.58 x2=91.80 y2=881.60
+RESULT_FRAME frame_id=2 dets=5 ts=92807.7
+MONITOR_SUMMARY frames=3
+===== multi checks =====
+CHECK multi_source_pub=3
+CHECK multi_detector_rx=3
+CHECK multi_det_lines=15
+CHECK multi_detector_pub_frames=3 all_dets5=3
+CHECK multi_monitor_frames=3 all_dets5=3
+CHECK multi_drops=0
+CHECK multi_det_matches_baseline=yes (3 x 5 lines)
+----- case backlog frames=3 period=500ms depth=1 -----
+[37m[102.247032 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de484, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.249762 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de4fc, fault_addr=0x8a54533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 145048883 }[m[m
+[37m[102.251007 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de524, fault_addr=0x28a52533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 681911603 }[m[m
+[37m[102.251802 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de538, fault_addr=0x9d75, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 40309 }[m[m
+[37m[102.253791 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de560, fault_addr=0x44807053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1149268051 }[m[m
+[37m[102.254889 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de574, fault_addr=0x4007053, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 67137619 }[m[m
+[37m[102.255595 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de588, fault_addr=0xe4000553, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3825206611 }[m[m
+[37m[102.256460 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de59c, fault_addr=0xea55533, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 245716275 }[m[m
+[37m[102.257267 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de5f0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.257880 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de618, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.258559 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de63c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.259531 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de664, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.261011 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de68c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.262788 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6b4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.263780 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de6e0, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.264472 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de704, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.265039 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de72c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.265682 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de754, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.266286 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de77c, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.268219 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7a4, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.269304 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7cc, fault_addr=0xf02573, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 15738227 }[m[m
+[37m[102.270067 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de7f2, fault_addr=0xa5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 10818827 }[m[m
+[37m[102.270701 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de806, fault_addr=0x1005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 268768523 }[m[m
+[37m[102.271433 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de81a, fault_addr=0x8805150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2282034443 }[m[m
+[37m[102.272209 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de82e, fault_addr=0x40a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084560651 }[m[m
+[37m[102.275451 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de842, fault_addr=0x40a1650b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 1084318987 }[m[m
+[37m[102.276864 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de856, fault_addr=0xc005150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3221558539 }[m[m
+[37m[102.277692 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de86a, fault_addr=0x20a5150b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 547689739 }[m[m
+[37m[102.278433 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de87e, fault_addr=0x1801450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 402736395 }[m[m
+[37m[102.280808 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de892, fault_addr=0xe0a1450b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3768665355 }[m[m
+[37m[102.282399 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8a6, fault_addr=0x180000b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 25165835 }[m[m
+[37m[102.283353 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8ba, fault_addr=0x32052557, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 839198039 }[m[m
+[37m[102.284382 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8ce, fault_addr=0x8200600b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 2181062667 }[m[m
+[37m[102.285053 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8e2, fault_addr=0xe200312b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3791663403 }[m[m
+[37m[102.285679 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de8f6, fault_addr=0xe600b12b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3858805035 }[m[m
+[37m[102.286980 0:214748364847 [37mstarry_kernel::task::user:399] [33muser exception: ip=0x13de90a, fault_addr=0xea00012b, kind=IllegalInstruction, esr=0x0, ec=0x2, iss=0x0, info=ExceptionInfo { e: IllegalInstruction, stval: 3925868843 }[m[m
+WAIT DETECTOR_READY after 4s
+WAIT MONITOR_READY after 2s
+WAIT SOURCE_READY after 4s
+WAIT SOURCE_PUB after 2s
+===== backlog source =====
+YOLO_NODE_CONFIG role=source frames=3 period_ms=500 conf=0.25 iou=0.45 reliability=reliable depth=1
+SOURCE_FRAME image=810x1080 bytes=2624400
+SOURCE_READY topic=camera frames=3
+SOURCE_PUB frame_id=0 bytes=2624400 pub_ms=3568.6 ts=125694.1
+SOURCE_PUB frame_id=1 bytes=2624400 pub_ms=3842.5 ts=130159.8
+SOURCE_PUB frame_id=2 bytes=2624400 pub_ms=3387.6 ts=135328.4
+SOURCE_DONE frames=3
+===== backlog detector =====
+YOLO_NODE_CONFIG role=detector frames=3 period_ms=3000 conf=0.25 iou=0.45 reliability=reliable depth=1
+DETECTOR_MODEL_LOADED load_ms=2563.9
+DETECTOR_READY topic=camera
+[INFO] [1796136162.348055600] [rclcpp]: signal_handler(signum=15)
+===== backlog monitor =====
+YOLO_NODE_CONFIG role=monitor frames=3 period_ms=3000 conf=0.25 iou=0.45 reliability=reliable depth=1
+MONITOR_READY topic=detections
+[INFO] [1796136162.355515700] [rclcpp]: signal_handler(signum=15)
+===== backlog checks =====
+CHECK backlog_source_pub=3
+CHECK backlog_detector_rx=0
+CHECK backlog_det_lines=0
+CHECK backlog_detector_pub_frames=0 all_dets5=0
+CHECK backlog_monitor_frames=0 all_dets5=0
+CHECK backlog_drops=3
+FAIL: backlog: detector never received a camera frame
+===== links =====
+SOURCE_PUB frame_id=0 bytes=2624400 pub_ms=320.1 ts=46235.7
+SOURCE_PUB frame_id=1 bytes=2624400 pub_ms=388.0 ts=58487.7
+SOURCE_PUB frame_id=2 bytes=2624400 pub_ms=1427.5 ts=70611.0
+RESULT_FRAME frame_id=0 dets=5 ts=58379.4
+RESULT_FRAME frame_id=1 dets=5 ts=73685.8
+RESULT_FRAME frame_id=2 dets=5 ts=92807.7
+SOURCE_PUB frame_id=0 bytes=2624400 pub_ms=3568.6 ts=125694.1
+SOURCE_PUB frame_id=1 bytes=2624400 pub_ms=3842.5 ts=130159.8
+SOURCE_PUB frame_id=2 bytes=2624400 pub_ms=3387.6 ts=135328.4
+YOLO_ROS2_MULTI_TEST_FAILED
+root@starry:~# [6n

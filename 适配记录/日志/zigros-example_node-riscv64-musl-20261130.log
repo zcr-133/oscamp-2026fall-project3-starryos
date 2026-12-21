@@ -1,0 +1,4 @@
+EXIT=0
+total 4996
+-rwxr-xr-x 1 zheng zheng 5112376 Nov 30 19:15 node
+zig-out/bin/node: ELF 64-bit LSB executable, UCB RISC-V, RVC, double-float ABI, version 1 (SYSV), statically linked, stripped
