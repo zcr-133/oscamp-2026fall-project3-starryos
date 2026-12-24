@@ -96,6 +96,15 @@ bool load_ppm(const char * path, Image & img)
     fclose(f);
     return false;
   }
+  // P6 spec: a single whitespace byte separates maxval from the raster.
+  // fscanf stops before it, so consume it explicitly -- otherwise the pixel
+  // buffer starts one byte early (channels rotate, last byte cut).
+  int ws = fgetc(f);
+  if (ws == EOF) {
+    printf("error: truncated ppm header\n");
+    fclose(f);
+    return false;
+  }
   img.w = vals[0];
   img.h = vals[1];
   img.rgb.resize((size_t)img.w * img.h * 3);
