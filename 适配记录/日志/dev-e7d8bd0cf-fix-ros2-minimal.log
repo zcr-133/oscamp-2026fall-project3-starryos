@@ -1,0 +1,208 @@
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.93s
+     Running `target/debug/tg-xtask starry app qemu -t ros2-minimal --arch riscv64`
+[2026-12-24T20:24:10Z INFO  axbuild::context] Workspace root: /workspace
+[2026-12-24T20:24:10Z INFO  axbuild::context] Cargo target directory: /workspace/target
+RUN	1/1	ros2-minimal	arch=riscv64
+syncing image registry from http://127.0.0.1:8765/images.toml...
+file already exists and passed checksum verification
+image archive verified at /tgosimages/rootfs-riscv64-alpine.img.tar.xz
+image archive is unchanged; keeping rootfs at /workspace/target/axbuild/rootfs/rootfs-riscv64-alpine.img
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+cd /workspace/apps/starry/ros2-minimal && bash /workspace/apps/starry/ros2-minimal/prebuild.sh
+debugfs -w /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img
+debugfs 1.47.0 (5-Feb-2023)
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+rm: File not found by ext2_lookup while trying to resolve filename
+[2026-12-24T20:24:16Z INFO  ostool::run::qemu] Using QEMU config file: /workspace/apps/starry/ros2-minimal/qemu-riscv64.toml
+  prepare assets: 0ns (pipeline=plain, cache=miss)
+  qemu config: /workspace/apps/starry/ros2-minimal/qemu-riscv64.toml (timeout=420s)
+  rootfs: /workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ...
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-minimal/build-riscv64gc-unknown-none-elf.toml ...
+AX_ARCH=riscv64
+AX_EXCLUSIVE_CPU_POOL=
+AX_HOUSEKEEPING_CPUS=
+AX_LOG=warn
+AX_NOHZ_FULL=
+AX_SCHEDULER_TICK_MS=10
+AX_TARGET=riscv64gc-unknown-none-elf
+AX_TASK_STACK_SIZE=262144
+CARGO_UNSTABLE_JSON_TARGET_SPEC=true
+SMP=16
+cargo build -p starryos --target scripts/targets/bare/riscv64gc-unknown-none-elf.json -Z unstable-options --target-dir /workspace/target --features ax-driver/nvme,ax-driver/serial,ax-driver/virtio-net,ax-runtime/rtc -Z json-target-spec -Z build-std=core,alloc --config target.riscv64gc-unknown-none-elf.rustflags=["-Zstack-protector=strong", "-Crelocation-model=pic", "-Clink-args=-pie", "-Clink-args=--no-relax", "-Clink-args=--gc-sections", "-Clink-args=-znorelro", "-Clink-args=-znostart-stop-gc", "-Clink-args=-Tlinker.x", "-Clink-args=-u _head", "-Cdebuginfo=2", "-Cstrip=none", "-Cforce-frame-pointers=yes", "-D", "warnings"] --bin starryos --release --message-format json-render-diagnostics
+    Finished `release` profile [optimized] target(s) in 1.39s
+Converting ELF to BIN format...
+  elf: /workspace/target/riscv64gc-unknown-none-elf/release/starryos
+  bin: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+/opt/rustup/toolchains/nightly-2026-11-13-x86_64-unknown-linux-gnu/lib/rustlib/x86_64-unknown-linux-gnu/bin/llvm-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json config=/workspace/apps/starry/ros2-minimal/build-riscv64gc-unknown-none-elf.toml ... done (2.28s)
+[axbuild] AXBT map: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.axbt
+rust-objcopy --strip-all -O binary /workspace/target/riscv64gc-unknown-none-elf/release/starryos /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] cargo build bin=/workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+[axbuild] cargo build artifact_dir=/workspace/target/riscv64gc-unknown-none-elf/release
+[axbuild] starry build package=starryos target=riscv64gc-unknown-none-elf arch=riscv64 ... done (13.79s)
+[axbuild] starry artifact elf=/workspace/target/riscv64gc-unknown-none-elf/release/starryos
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ...
+[axbuild] starry bin refresh /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin ... done (222.94ms)
+[axbuild] validated RISC-V Image header: /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin
+host initramfs: /workspace/target/riscv64gc-unknown-none-elf/release/boot-initramfs-d2KipL.cpio
+[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ...
+qemu-system-riscv64 -nographic -m 512M -cpu rv64 -device nvme,drive=disk0,serial=tgoskits,max_ioqpairs=64,msix_qsize=65 -drive id=disk0,if=none,format=raw,file=/workspace/tmp/axbuild/starry-app/ros2-minimal/runs/rootfs-AMsEki/rootfs-riscv64-ros2-minimal.img,snapshot=on -device virtio-net-pci,netdev=net0 -netdev user,id=net0 -machine virt -kernel /workspace/target/riscv64gc-unknown-none-elf/release/starryos.bin -initrd /workspace/target/riscv64gc-unknown-none-elf/release/boot-initramfs-d2KipL.cpio
+[2026-12-24T20:24:30Z INFO  ostool::run::attachment] qemu job efce30e9-b85b-4937-965e-b44e47836549
+
+OpenSBI v1.8.1
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name               : riscv-virtio,qemu
+Platform Features           : medeleg
+Platform HART Count         : 1
+Platform HART Protection    : pmp
+Platform IPI Device         : aclint-mswi
+Platform Timer Device       : aclint-mtimer @ 10000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : ---
+Platform PMU Device         : ---
+Platform Reboot Device      : syscon-reboot
+Platform Shutdown Device    : syscon-poweroff
+Platform Suspend Device     : ---
+Platform CPPC Device        : ---
+Firmware Base               : 0x80000000
+Firmware Size               : 321 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 65 KB
+Firmware Heap Offset        : 0x47000
+Firmware Heap Size          : 37 KB (total), 0 KB (reserved), 12 KB (used), 23 KB (free)
+Firmware Scratch Size       : 4096 B (total), 1464 B (used), 2632 B (free)
+Runtime SBI Version         : 3.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,srst,pmu,dbcn,fwft,legacy,dbtr,sse
+Experimental SBI Extensions : none
+
+Domain0 Name                : root
+Domain0 Boot HART           : 0
+Domain0 HARTs               : 0*
+Domain0 Region00            : 0x0000000080040000-0x000000008005ffff M: (F,R,W) S/U: ()
+Domain0 Region01            : 0x0000000080000000-0x000000008003ffff M: (F,R,X) S/U: ()
+Domain0 Region02            : 0x0000000000100000-0x0000000000100fff M: (I,R,W) S/U: (R,W)
+Domain0 Region03            : 0x0000000010000000-0x0000000010000fff M: (I,R,W) S/U: (R,W)
+Domain0 Region04            : 0x0000000002000000-0x000000000200ffff M: (I,R,W) S/U: ()
+Domain0 Region05            : 0x000000000c400000-0x000000000c5fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0x000000000c000000-0x000000000c3fffff M: (I,R,W) S/U: (R,W)
+Domain0 Region07            : 0x0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x0000000080200000
+Domain0 Next Arg1           : 0x000000009fe00000
+Domain0 Next Mode           : S-mode
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+
+Boot HART ID                : 0
+Boot HART Domain            : root
+Boot HART Priv Version      : v1.12
+Boot HART Base ISA          : rv64imafdch
+Boot HART ISA Extensions    : sstc,zicntr,zihpm,zicboz,zicbom,sdtrig,svadu
+Boot HART PMP Count         : 16
+Boot HART PMP Granularity   : 2 bits
+Boot HART PMP Address Bits  : 54
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 2 triggers
+Boot HART MIDELEG           : 0x0000000000001666
+Boot HART MEDELEG           : 0x0000000000f4b509
+RISC-V64 SBI kernel entry.
+Boot entropy source: FDT /chosen/rng-seed
+VM Load @PA:0x80200000
+VM Load Offset: 0x100200000
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080b46000 (9.27 MiB)
+  Free   0x00000080b46000 - 0x00000090200000 (246.73 MiB)
+  Initrd 0x00000090200000 - 0x000000906ae000 (4.68 MiB)
+  Rsv    0x000000906ae000 - 0x000000906af000 (4 KiB)
+  Free   0x000000906af000 - 0x000000a0000000 (249.32 MiB)
+CPU-local areas allocated at 0x80b49000 - 0x80b8a000 (1 CPUs)
+Initialize RAM allocator: 0x80b8a000..0x80d95000
+Mapping early memory regions...
+Ram                 : [0x0000000080060000, 0x00000000a0000000) -> [0x0000000080060000, 0x00000000a0000000) (511.63 MiB)
+Ram                 : [0xffffffc080060000, 0xffffffc0a0000000) -> [0x0000000080060000, 0x00000000a0000000) (511.63 MiB)
+PerCpu              : [0xffffffe080b49000, 0xffffffe080b8a000) -> [0x0000000080b49000, 0x0000000080b8a000) (260 KiB)
+KImage              : [0xffffffff80000000, 0xffffffff80946000) -> [0x0000000080200000, 0x0000000080b46000) (9.27 MiB)
+Boot page table at physical address: 0x80b8a000
+MMU Entry point at physical address: 0x80204458
+Enabling MMU and jumping to 0xffffffff80004458, sp=0xffffffe080b8a000
+MMU ok...
+Trap vector at 0xffffffff800040d4
+Memory Map:
+  Rsv    0x00000080000000 - 0x00000080060000 (384 KiB)
+  Free   0x00000080060000 - 0x00000080200000 (1.63 MiB)
+  KImg   0x00000080200000 - 0x00000080b46000 (9.27 MiB)
+  Boot   0x00000080b46000 - 0x00000080b49000 (12 KiB)
+  PerCPU 0x00000080b49000 - 0x00000080b8a000 (260 KiB)
+  Boot   0x00000080b8a000 - 0x00000080d95000 (2.04 MiB)
+  Free   0x00000080d95000 - 0x00000090200000 (244.42 MiB)
+  Initrd 0x00000090200000 - 0x000000906ae000 (4.68 MiB)
+  Rsv    0x000000906ae000 - 0x000000906af000 (4 KiB)
+  Free   0x000000906af000 - 0x000000a0000000 (249.32 MiB)
+Jumping to main entry point at 0xffffffff8031dbba with SP 0xffffffe080b8a000
+
+       d8888                            .d88888b.   .d8888b.
+      d88888                           d88P" "Y88b d88P  Y88b
+     d88P888                           888     888 Y88b.
+    d88P 888 888d888  .d8888b  .d88b.  888     888  "Y888b.
+   d88P  888 888P"   d88P"    d8P  Y8b 888     888     "Y88b.
+  d88P   888 888     888      88888888 888     888       "888
+ d8888888888 888     Y88b.    Y8b.     Y88b. .d88P Y88b  d88P
+d88P     888 888      "Y8888P  "Y8888   "Y88888P"   "Y8888P"
+
+arch = riscv64
+platform = riscv-virtio,qemu
+target = riscv64gc-unknown-none-elf
+build_mode = 
+log_level = warn
+backtrace = true
+smp = 1
+
+Boot at 2026-12-24 20:24:31.068578900 UTC
+
+[37m[  0.595171 0:4294967307 [37max_net::service:1119] [33meth0: DHCP acquired address 10.0.2.15/24[m[m
+[37m[  0.596351 0:4294967307 [37max_net::service:1121] [33meth0: DHCP router 10.0.2.2[m[m
+[37m[  0.599534 0:4294967296 [37max_net:720] [33m  No vsock device found![m[m
+Initialized 13 tracepoints
+kmod subsystem initialized
+
+   OpenRC 0.63 is starting up Linux 10.0.0 (riscv64)
+
+ * /proc is already mounted
+ * Mounting /run ... [ ok ]
+ * /run/openrc: creating directory
+ * /run/lock: creating directory
+ * /run/lock: correcting owner
+ * Caching service dependencies ... [ ok ]
+ * Preparing Starry runtime ... [ ok ]
+Welcome to Starry OS!
+root@starry:~# [6n/usr/bin/validate.sh
+WAIT time>=10 service>=8 after 9s
+[37m[ 22.223169 0:4294967299 [37max_runtime::thread::resources:309] [33mtask stack retained in kernel virtual quarantine: bad memory address[m[m
+ROS2_MINIMAL_COUNTS time=10 service=9
+[INFO] [1798143883.576621500] [subscription]: Time: 1798143883
+[INFO] [1798143884.569055200] [subscription]: Time: 1798143884
+[INFO] [1798143884.596030600] [subscription]: Service responce: 0.998782
+[INFO] [1798143891.570524800] [subscription]: Service responce: 0.999591
+[INFO] [1798143892.570125500] [subscription]: Time: 1798143892
+[INFO] [1798143892.573369400] [subscription]: Service responce: 1.00113
+[INFO] [1798143892.729466800] [rclcpp]: signal_handler(signum=15)
+ROS2_MINIMAL_TEST_PASSED
+root@starry:~# [6n[axbuild] qemu run package=starryos target=scripts/targets/bare/riscv64gc-unknown-none-elf.json ... done (25.14s)
+DOCKER_RC=0
